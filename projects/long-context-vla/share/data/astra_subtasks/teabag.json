@@ -1,0 +1,55 @@
+{
+ "task": "teabag",
+ "training_sentence": "Place the teabag into the teapot",
+ "sweep_sentence": "put the tea bag in the teapot",
+ "steps": [
+  {
+   "sentence": "Reach the teabag on the blue plate",
+   "cue": "The open gripper is positioned over the teabag."
+  },
+  {
+   "sentence": "Grasp the teabag",
+   "cue": "The gripper closes around the teabag on the plate."
+  },
+  {
+   "sentence": "Lift the teabag clear of the plate",
+   "cue": "The teabag is held above the empty blue plate."
+  },
+  {
+   "sentence": "Reach the teapot lid on the table",
+   "cue": "The other open gripper is positioned over the lid."
+  },
+  {
+   "sentence": "Grasp the teapot lid by its knob",
+   "cue": "The gripper closes around the lid's knob."
+  },
+  {
+   "sentence": "Lift the teapot lid clear of the table",
+   "cue": "The lid is held above the tabletop."
+  },
+  {
+   "sentence": "Move the teabag over the teapot opening",
+   "cue": "The teabag is aligned above the open teapot."
+  },
+  {
+   "sentence": "Lower the teabag into the teapot",
+   "cue": "The teabag enters the teapot opening."
+  },
+  {
+   "sentence": "Release the teabag inside the teapot",
+   "cue": "The teabag remains inside as the gripper withdraws."
+  },
+  {
+   "sentence": "Move the teapot lid over the teapot opening",
+   "cue": "The held lid is aligned above the teapot."
+  },
+  {
+   "sentence": "Lower the teapot lid onto the teapot",
+   "cue": "The lid rests on the teapot opening."
+  },
+  {
+   "sentence": "Release the teapot lid",
+   "cue": "The gripper withdraws, leaving the teapot closed."
+  }
+ ]
+}

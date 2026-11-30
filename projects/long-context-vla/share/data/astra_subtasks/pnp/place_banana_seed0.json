@@ -1,0 +1,43 @@
+{
+ "task": "place_banana",
+ "seed": 0,
+ "sweep_sentence": "put the banana on the plate",
+ "arm": "right",
+ "steps": [
+  {
+   "sentence": "Reach the banana",
+   "cue": "The right gripper is positioned above the banana.",
+   "motor": "Left arm: hold position; right arm: reach above the banana"
+  },
+  {
+   "sentence": "Grasp the banana",
+   "cue": "The right gripper holds the banana securely.",
+   "motor": "Left arm: hold position; right arm: close the gripper around the banana"
+  },
+  {
+   "sentence": "Lift the banana clear of the table",
+   "cue": "The banana is held above the table.",
+   "motor": "Left arm: hold position; right arm: lift the banana clear of the table"
+  },
+  {
+   "sentence": "Move the banana over the plate",
+   "cue": "The banana is centered above the plate.",
+   "motor": "Left arm: hold position; right arm: move the banana over the plate"
+  },
+  {
+   "sentence": "Lower the banana onto the plate",
+   "cue": "The banana rests on the plate while still grasped.",
+   "motor": "Left arm: hold position; right arm: lower the banana onto the plate"
+  },
+  {
+   "sentence": "Release the banana on the plate",
+   "cue": "The banana rests on the plate with the gripper open.",
+   "motor": "Left arm: hold position; right arm: open the gripper to release the banana"
+  },
+  {
+   "sentence": "Withdraw from the banana",
+   "cue": "The right gripper is clear of the banana and plate.",
+   "motor": "Left arm: hold position; right arm: withdraw upward from the banana"
+  }
+ ]
+}

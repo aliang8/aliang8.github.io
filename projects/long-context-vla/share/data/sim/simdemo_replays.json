@@ -1,0 +1,146 @@
+{
+ "coffee_01": {
+  "task": "coffee",
+  "config": "kde-id-01",
+  "demo": "russet_2026-10-07T19-10-55.414433",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 28.0
+ },
+ "coffee_02": {
+  "task": "coffee",
+  "config": "kde-id-02",
+  "demo": "russet_2026-08-31T14-19-55.117592",
+  "final_stage": 3,
+  "success": false,
+  "success_tick": null,
+  "seconds": 81.0
+ },
+ "hang_mugs_01": {
+  "task": "hang_mugs",
+  "config": "kde-id-01",
+  "demo": "russet_2026-09-02T10-23-37.388769",
+  "final_stage": 1,
+  "success": false,
+  "success_tick": null,
+  "seconds": 101.0
+ },
+ "hang_mugs_02": {
+  "task": "hang_mugs",
+  "config": "kde-id-02",
+  "demo": "russet_2026-09-02T10-23-37.388769",
+  "final_stage": 1,
+  "success": false,
+  "success_tick": null,
+  "seconds": 101.0
+ },
+ "rotor_01": {
+  "task": "rotor",
+  "config": "kde-id-01",
+  "demo": "russet_2026-10-19T17-38-26.013924",
+  "final_stage": 2,
+  "success": false,
+  "success_tick": null,
+  "seconds": 32.0
+ },
+ "rotor_02": {
+  "task": "rotor",
+  "config": "kde-id-02",
+  "demo": "russet_2026-11-04T07-45-48.035418",
+  "final_stage": 4,
+  "success": true,
+  "success_tick": 185,
+  "seconds": 25.0
+ },
+ "spill_01": {
+  "task": "spill",
+  "config": "kde-id-01",
+  "demo": "taro_2026-09-17T14-33-19.974711",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 19.0
+ },
+ "spill_02": {
+  "task": "spill",
+  "config": "kde-id-02",
+  "demo": "taro_2026-09-17T14-49-31.270657",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 35.0
+ },
+ "sprinkler_01": {
+  "task": "sprinkler",
+  "config": "kde-id-01",
+  "demo": "taro_2026-10-08T08-30-31.562272",
+  "final_stage": 2,
+  "success": false,
+  "success_tick": null,
+  "seconds": 63.0
+ },
+ "sprinkler_02": {
+  "task": "sprinkler",
+  "config": "kde-id-02",
+  "demo": "taro_2026-10-05T15-21-39.426980",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 70.0
+ },
+ "sweep_01": {
+  "task": "sweep",
+  "config": "kde-id-01",
+  "demo": "taro_2026-09-10T10-12-52.722370",
+  "final_stage": 2,
+  "success": false,
+  "success_tick": null,
+  "seconds": 53.0
+ },
+ "sweep_02": {
+  "task": "sweep",
+  "config": "kde-id-02",
+  "demo": "taro_2026-09-10T09-33-56.803538",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 33.0
+ },
+ "teabag_01": {
+  "task": "teabag",
+  "config": "kde-id-01",
+  "demo": "taro_2026-09-01T18-19-04.441433",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 12.0
+ },
+ "teabag_02": {
+  "task": "teabag",
+  "config": "kde-id-02",
+  "demo": "taro_2026-09-01T18-03-48.410419",
+  "final_stage": 1,
+  "success": false,
+  "success_tick": null,
+  "seconds": 11.0
+ },
+ "toast_01": {
+  "task": "toast",
+  "config": "kde-id-01",
+  "demo": "taro_2026-09-03T13-43-53.109579",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 23.0
+ },
+ "toast_02": {
+  "task": "toast",
+  "config": "kde-id-02",
+  "demo": "taro_2026-09-03T13-30-54.332285",
+  "final_stage": 0,
+  "success": false,
+  "success_tick": null,
+  "seconds": 26.0
+ }
+}

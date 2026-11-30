@@ -1,0 +1,43 @@
+{
+ "task": "banana_board",
+ "seed": 0,
+ "sweep_sentence": "put the banana on the cutting board",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the banana",
+   "cue": "The left gripper is poised beside the banana.",
+   "motor": "Left arm: reach the banana; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the banana",
+   "cue": "The left gripper holds the banana securely.",
+   "motor": "Left arm: grasp the banana; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the banana clear of the table",
+   "cue": "The banana is held above the table.",
+   "motor": "Left arm: lift the banana clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the banana over the cutting board",
+   "cue": "The banana is suspended over the cutting board.",
+   "motor": "Left arm: move the banana over the cutting board; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the banana onto the cutting board",
+   "cue": "The banana rests on the cutting board, still grasped.",
+   "motor": "Left arm: lower the banana onto the cutting board; right arm: hold position"
+  },
+  {
+   "sentence": "Release the banana on the cutting board",
+   "cue": "The open left gripper no longer holds the banana.",
+   "motor": "Left arm: release the banana on the cutting board; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the banana",
+   "cue": "The left gripper is clear of the banana on the cutting board.",
+   "motor": "Left arm: withdraw from the banana; right arm: hold position"
+  }
+ ]
+}

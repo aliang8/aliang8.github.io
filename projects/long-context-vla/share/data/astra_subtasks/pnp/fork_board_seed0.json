@@ -1,0 +1,43 @@
+{
+ "task": "fork_board",
+ "seed": 0,
+ "sweep_sentence": "put the blue fork on the cutting board",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the blue fork handle",
+   "cue": "The left gripper is aligned with the blue fork handle.",
+   "motor": "Left arm: reach the blue fork handle; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the blue fork by its handle",
+   "cue": "The left gripper is closed around the blue fork handle.",
+   "motor": "Left arm: grasp the blue fork by its handle; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the blue fork clear of the table",
+   "cue": "The blue fork is held above the table.",
+   "motor": "Left arm: lift the blue fork clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the blue fork over the cutting board",
+   "cue": "The blue fork is entirely above the cutting board.",
+   "motor": "Left arm: move the blue fork over the cutting board; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the blue fork onto the cutting board",
+   "cue": "The blue fork rests on the cutting board, still grasped.",
+   "motor": "Left arm: lower the blue fork onto the cutting board; right arm: hold position"
+  },
+  {
+   "sentence": "Release the blue fork on the cutting board",
+   "cue": "The gripper is open and the blue fork remains on the cutting board.",
+   "motor": "Left arm: release the blue fork on the cutting board; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the blue fork",
+   "cue": "The left gripper is clear of the blue fork and cutting board.",
+   "motor": "Left arm: withdraw from the blue fork; right arm: hold position"
+  }
+ ]
+}

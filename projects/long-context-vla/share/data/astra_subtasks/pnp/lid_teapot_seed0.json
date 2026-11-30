@@ -1,0 +1,43 @@
+{
+ "task": "lid_teapot",
+ "seed": 0,
+ "sweep_sentence": "put the teapot lid on the teapot",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the teapot lid",
+   "cue": "The left gripper is positioned at the teapot lid.",
+   "motor": "Left arm: reach the teapot lid; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the teapot lid",
+   "cue": "The left gripper securely holds the teapot lid.",
+   "motor": "Left arm: grasp the teapot lid; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the teapot lid clear of the table",
+   "cue": "The teapot lid is held above the table.",
+   "motor": "Left arm: lift the teapot lid clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the teapot lid over the teapot opening",
+   "cue": "The teapot lid is centered above the teapot opening.",
+   "motor": "Left arm: move the teapot lid over the teapot opening; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the teapot lid onto the teapot",
+   "cue": "The teapot lid sits flush on the teapot opening.",
+   "motor": "Left arm: lower the teapot lid onto the teapot; right arm: hold position"
+  },
+  {
+   "sentence": "Release the teapot lid",
+   "cue": "The open left gripper leaves the teapot lid seated.",
+   "motor": "Left arm: release the teapot lid; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the teapot lid",
+   "cue": "The left gripper is clear of the seated teapot lid.",
+   "motor": "Left arm: withdraw from the teapot lid; right arm: hold position"
+  }
+ ]
+}

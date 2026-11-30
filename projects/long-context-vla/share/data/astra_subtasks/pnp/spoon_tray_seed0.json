@@ -1,0 +1,43 @@
+{
+ "task": "spoon_tray",
+ "seed": 0,
+ "sweep_sentence": "put the blue spoon in the utensil tray",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the blue spoon handle",
+   "cue": "The left gripper is poised at the blue spoon handle.",
+   "motor": "Left arm: reach the blue spoon handle; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the blue spoon by its handle",
+   "cue": "The left gripper is closed around the blue spoon handle.",
+   "motor": "Left arm: grasp the blue spoon by its handle; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the blue spoon clear of the table",
+   "cue": "The blue spoon is held above the table.",
+   "motor": "Left arm: lift the blue spoon clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the blue spoon over the utensil tray",
+   "cue": "The blue spoon is centered above the utensil tray.",
+   "motor": "Left arm: move the blue spoon over the utensil tray; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the blue spoon into the utensil tray",
+   "cue": "The blue spoon rests inside the utensil tray, still grasped.",
+   "motor": "Left arm: lower the blue spoon into the utensil tray; right arm: hold position"
+  },
+  {
+   "sentence": "Release the blue spoon in the utensil tray",
+   "cue": "The gripper is open and the blue spoon remains in the utensil tray.",
+   "motor": "Left arm: release the blue spoon in the utensil tray; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the blue spoon and utensil tray",
+   "cue": "The left gripper is clear of the utensil tray and blue spoon.",
+   "motor": "Left arm: withdraw from the blue spoon and utensil tray; right arm: hold position"
+  }
+ ]
+}

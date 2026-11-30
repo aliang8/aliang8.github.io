@@ -1,0 +1,55 @@
+{
+ "task": "toast",
+ "training_sentence": "Place the slice of bread in the toaster then place it on the plate when it is done",
+ "sweep_sentence": "put the bread in the toaster",
+ "steps": [
+  {
+   "sentence": "Reach the bread slice on the cutting board",
+   "cue": "The open gripper is positioned at the bread slice."
+  },
+  {
+   "sentence": "Grasp the bread slice by its edge",
+   "cue": "The gripper holds the bread along its edge."
+  },
+  {
+   "sentence": "Lift the bread slice clear of the cutting board",
+   "cue": "The bread is suspended above the empty cutting board."
+  },
+  {
+   "sentence": "Rotate the bread upright above the toaster's left slot",
+   "cue": "The bread is vertical and aligned with the left slot."
+  },
+  {
+   "sentence": "Lower the bread into the toaster's left slot",
+   "cue": "The bread sits inside the left slot with its edge exposed."
+  },
+  {
+   "sentence": "Release the bread inside the toaster",
+   "cue": "The gripper opens and leaves the bread in the slot."
+  },
+  {
+   "sentence": "Press the toaster lever down",
+   "cue": "The gripper depresses the lever at the back of the toaster."
+  },
+  {
+   "sentence": "Grasp the bread's exposed edge when toasting finishes",
+   "cue": "The gripper holds the exposed edge of the finished bread."
+  },
+  {
+   "sentence": "Lift the bread clear of the toaster",
+   "cue": "The bread is suspended above the empty toaster slot."
+  },
+  {
+   "sentence": "Move the bread over the plate",
+   "cue": "The bread is held directly above the plate."
+  },
+  {
+   "sentence": "Lower the bread flat onto the plate",
+   "cue": "The bread rests flat on the plate."
+  },
+  {
+   "sentence": "Release the bread on the plate",
+   "cue": "The gripper is clear of the bread resting on the plate."
+  }
+ ]
+}

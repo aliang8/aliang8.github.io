@@ -1,0 +1,24 @@
+{
+ "hang_mugs_01": {
+  "task": "hang_mugs",
+  "config": "kde-id-01",
+  "demo": "russet_2026-09-02T10-23-37.388769",
+  "mug": "mug_red",
+  "arm": "left",
+  "final_stage": 4,
+  "success": true,
+  "success_tick": 358,
+  "seconds": 15.033333333333333
+ },
+ "hang_mugs_02": {
+  "task": "hang_mugs",
+  "config": "kde-id-02",
+  "demo": "russet_2026-09-02T10-23-37.388769",
+  "mug": "mug_brown",
+  "arm": "right",
+  "final_stage": 4,
+  "success": true,
+  "success_tick": 326,
+  "seconds": 14.266666666666667
+ }
+}

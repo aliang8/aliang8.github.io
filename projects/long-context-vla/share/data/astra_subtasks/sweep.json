@@ -1,0 +1,59 @@
+{
+ "task": "sweep",
+ "training_sentence": "Sweep up the beans using the hand broom and dustpan then return the tools back to the table",
+ "sweep_sentence": "sweep the beans into the dustpan",
+ "steps": [
+  {
+   "sentence": "Grasp the dustpan by its handle",
+   "cue": "The gripper holds the dustpan handle."
+  },
+  {
+   "sentence": "Lift the dustpan clear of the table",
+   "cue": "The dustpan is suspended above the mat."
+  },
+  {
+   "sentence": "Grasp the hand broom by its handle",
+   "cue": "The other gripper holds the broom handle."
+  },
+  {
+   "sentence": "Rotate the dustpan opening toward the beans",
+   "cue": "The dustpan lip faces the scattered beans."
+  },
+  {
+   "sentence": "Lower the dustpan lip onto the table beside the beans",
+   "cue": "The dustpan lip rests flush against the mat beside the beans."
+  },
+  {
+   "sentence": "Lower the hand broom bristles beside the beans",
+   "cue": "The broom bristles touch the mat opposite the dustpan."
+  },
+  {
+   "sentence": "Sweep the beans into the dustpan with the hand broom",
+   "cue": "Most beans have moved into the dustpan."
+  },
+  {
+   "sentence": "Sweep the remaining beans into the dustpan",
+   "cue": "The scattered beans are collected inside the dustpan."
+  },
+  {
+   "sentence": "Lift the hand broom clear of the table",
+   "cue": "The broom bristles are raised above the mat."
+  },
+  {
+   "sentence": "Place the filled dustpan on the table",
+   "cue": "The filled dustpan rests at the left side of the mat."
+  },
+  {
+   "sentence": "Release the dustpan handle",
+   "cue": "The dustpan rests freely with beans inside."
+  },
+  {
+   "sentence": "Place the hand broom on the table",
+   "cue": "The broom rests on the right side of the mat."
+  },
+  {
+   "sentence": "Release the hand broom handle",
+   "cue": "Both tools rest on the table with grippers withdrawn."
+  }
+ ]
+}

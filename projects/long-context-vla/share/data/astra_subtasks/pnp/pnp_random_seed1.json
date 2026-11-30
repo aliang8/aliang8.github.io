@@ -1,0 +1,43 @@
+{
+ "task": "pnp_random",
+ "seed": 1,
+ "sweep_sentence": "put the slice of bread on the blue plate",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the slice of bread",
+   "cue": "The left gripper is aligned beside the slice of bread.",
+   "motor": "Left arm: reach the slice of bread; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the slice of bread",
+   "cue": "The left gripper securely holds the slice of bread.",
+   "motor": "Left arm: grasp the slice of bread; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the slice of bread clear of the table",
+   "cue": "The slice of bread is held above the table.",
+   "motor": "Left arm: lift the slice of bread clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the slice of bread over the blue plate",
+   "cue": "The slice of bread is centered above the blue plate.",
+   "motor": "Left arm: move the slice of bread over the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the slice of bread onto the blue plate",
+   "cue": "The slice of bread touches the blue plate while still grasped.",
+   "motor": "Left arm: lower the slice of bread onto the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Release the slice of bread on the blue plate",
+   "cue": "The open left gripper no longer holds the slice of bread.",
+   "motor": "Left arm: release the slice of bread on the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the slice of bread",
+   "cue": "The left gripper is clear, leaving the slice of bread on the blue plate.",
+   "motor": "Left arm: withdraw from the slice of bread; right arm: hold position"
+  }
+ ]
+}

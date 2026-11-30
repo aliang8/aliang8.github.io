@@ -1,0 +1,43 @@
+{
+ "task": "mug_plate",
+ "seed": 0,
+ "sweep_sentence": "put the red mug on the blue plate",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the red mug handle",
+   "cue": "The left gripper is aligned with the red mug handle.",
+   "motor": "Left arm: reach the red mug handle; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the red mug by its handle",
+   "cue": "The left gripper is closed around the red mug handle.",
+   "motor": "Left arm: grasp the red mug by its handle; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the red mug clear of the table",
+   "cue": "The red mug is upright and clear of the table.",
+   "motor": "Left arm: lift the red mug clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the red mug over the blue plate",
+   "cue": "The red mug is upright above the center of the blue plate.",
+   "motor": "Left arm: move the red mug over the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the red mug onto the blue plate",
+   "cue": "The red mug base rests on the blue plate.",
+   "motor": "Left arm: lower the red mug onto the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Release the red mug on the blue plate",
+   "cue": "The left gripper is open and the red mug stands on the blue plate.",
+   "motor": "Left arm: release the red mug on the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the red mug",
+   "cue": "The left gripper is clear of the red mug, which remains on the blue plate.",
+   "motor": "Left arm: withdraw from the red mug; right arm: hold position"
+  }
+ ]
+}

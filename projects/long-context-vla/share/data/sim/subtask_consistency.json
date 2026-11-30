@@ -1,0 +1,56 @@
+{
+ "spill": {
+  "plans": 47,
+  "task_consistent": 47,
+  "run_on": 42,
+  "stationary": 0
+ },
+ "rotor": {
+  "plans": 48,
+  "task_consistent": 37,
+  "run_on": 0,
+  "stationary": 0
+ },
+ "coffee": {
+  "plans": 74,
+  "task_consistent": 34,
+  "run_on": 40,
+  "stationary": 0
+ },
+ "sweep": {
+  "plans": 44,
+  "task_consistent": 40,
+  "run_on": 0,
+  "stationary": 0
+ },
+ "toast": {
+  "plans": 68,
+  "task_consistent": 29,
+  "run_on": 0,
+  "stationary": 0
+ },
+ "sprinkler": {
+  "plans": 11,
+  "task_consistent": 2,
+  "run_on": 0,
+  "stationary": 0
+ },
+ "hang_mugs": {
+  "plans": 48,
+  "task_consistent": 48,
+  "run_on": 20,
+  "stationary": 0
+ },
+ "teabag": {
+  "plans": 7,
+  "task_consistent": 1,
+  "run_on": 7,
+  "stationary": 0
+ },
+ "all": {
+  "plans": 347,
+  "task_consistent": 238,
+  "run_on": 109,
+  "stationary": 0
+ }
+}

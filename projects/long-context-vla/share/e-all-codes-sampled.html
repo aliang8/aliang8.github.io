@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zero-shot: sampling every action code is the one decoding that moves the arm</title><style>
+body { margin: 0; background: #fcfcfb; color: #2c2c28; font-family: 'TeX Gyre Pagella', Palatino, Georgia, serif; }
+main { max-width: 980px; margin: 0 auto; padding: 40px 24px 64px; }
+h1 { font-size: 26px; line-height: 1.3; margin: 0 0 10px; font-weight: 700; }
+p.verdict { font-size: 16px; line-height: 1.5; color: #52514e; font-style: italic; margin: 0 0 14px; }
+ul.res { margin: 0 0 22px 18px; padding: 0; font-size: 15px; line-height: 1.55; }
+ul.res li { margin: 4px 0; }
+.embed { width: 100%; border: 0; display: block; height: var(--h, 900px); }
+</style></head><body><main><h1>Zero-shot: sampling every action code is the one decoding that moves the arm</h1><p class="verdict">Zheyuan&#x27;s note of 2026-11-26 (“sampling instead of argmax, temperature 1.0”) read as every code, not only each arm&#x27;s first; his page default had made contact in 3 of 32 rollouts.</p><ul class="res"><li><b style="color:#00796B">Every code sampled</b> zero-shot: contact in <b>4 of 16</b>, grasp in <b>2</b>, done in <b>0</b>.</li><li>With the demo in context: task done in <b>0 of 2</b>.</li></ul><iframe class="embed" src="artifacts/lcv-sim.html?clean=1" allow="fullscreen" allowfullscreen title="Zero-shot: sampling every action code is the one decoding that moves the arm"></iframe></main><script>
+window.addEventListener('message', e => { if (e.data && e.data.type === 'rt-height' && e.data.h > 40) { const f = document.querySelector('iframe.embed'); if (f) f.style.height = (e.data.h + 2) + 'px'; } });
+</script></body></html>

@@ -1,0 +1,55 @@
+{
+ "task": "sprinkler",
+ "training_sentence": "Assemble the sprinkler and place it back on the table",
+ "sweep_sentence": "put the cap on the sprinkler body",
+ "steps": [
+  {
+   "sentence": "Grasp the sprinkler body around its black housing",
+   "cue": "The black sprinkler housing is held securely."
+  },
+  {
+   "sentence": "Lift the sprinkler body and turn its opening upward",
+   "cue": "The housing is suspended with its opening facing upward."
+  },
+  {
+   "sentence": "Grasp the sprinkler insert by its upper end",
+   "cue": "The spring-loaded insert is held above the table."
+  },
+  {
+   "sentence": "Align the sprinkler insert with the body opening",
+   "cue": "The insert is positioned directly over the housing opening."
+  },
+  {
+   "sentence": "Push the sprinkler insert into the body",
+   "cue": "The insert is seated inside the housing."
+  },
+  {
+   "sentence": "Grasp the black retaining cap from the table",
+   "cue": "The loose black ring-shaped cap is held securely."
+  },
+  {
+   "sentence": "Lift the retaining cap toward the sprinkler opening",
+   "cue": "The cap is held above the exposed end of the insert."
+  },
+  {
+   "sentence": "Fit the retaining cap over the sprinkler insert",
+   "cue": "The cap rests around the insert at the housing opening."
+  },
+  {
+   "sentence": "Twist the retaining cap onto the sprinkler body",
+   "cue": "The cap is threaded onto the housing."
+  },
+  {
+   "sentence": "Regrasp the retaining cap and twist it tight",
+   "cue": "The cap sits securely against the sprinkler body."
+  },
+  {
+   "sentence": "Lower the assembled sprinkler sideways onto the table",
+   "cue": "The assembled sprinkler lies horizontally on the tabletop."
+  },
+  {
+   "sentence": "Release the assembled sprinkler",
+   "cue": "The sprinkler remains on the table with both grippers clear."
+  }
+ ]
+}

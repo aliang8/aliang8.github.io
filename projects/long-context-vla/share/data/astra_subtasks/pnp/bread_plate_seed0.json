@@ -1,0 +1,43 @@
+{
+ "task": "bread_plate",
+ "seed": 0,
+ "sweep_sentence": "put the slice of bread on the plate",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the slice of bread",
+   "cue": "The left gripper is beside the slice of bread.",
+   "motor": "Left arm: reach the slice of bread; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the slice of bread",
+   "cue": "The left gripper holds the slice of bread at its edge.",
+   "motor": "Left arm: grasp the slice of bread at its edge; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the slice of bread clear of the table",
+   "cue": "The slice of bread is held above the table.",
+   "motor": "Left arm: lift the slice of bread clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the slice of bread over the plate",
+   "cue": "The slice of bread is centered above the plate.",
+   "motor": "Left arm: move the slice of bread over the plate; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the slice of bread onto the plate",
+   "cue": "The slice of bread rests on the plate while still grasped.",
+   "motor": "Left arm: lower the slice of bread onto the plate; right arm: hold position"
+  },
+  {
+   "sentence": "Release the slice of bread on the plate",
+   "cue": "The open left gripper no longer holds the slice of bread.",
+   "motor": "Left arm: release the slice of bread on the plate; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the slice of bread",
+   "cue": "The left gripper is clear of the slice of bread and plate.",
+   "motor": "Left arm: withdraw from the slice of bread; right arm: hold position"
+  }
+ ]
+}

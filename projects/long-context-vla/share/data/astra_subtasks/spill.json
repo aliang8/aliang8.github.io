@@ -1,0 +1,59 @@
+{
+ "task": "spill",
+ "training_sentence": "Pick up the mug and place it off to the side then use the towel to clean up the spill, return the towel to the side when done",
+ "sweep_sentence": "wipe the spill with the towel",
+ "steps": [
+  {
+   "sentence": "Reach the mug on the mat",
+   "cue": "The gripper is positioned beside the tipped mug."
+  },
+  {
+   "sentence": "Grasp the mug around its body",
+   "cue": "The mug is secured between the gripper fingers."
+  },
+  {
+   "sentence": "Lift the mug clear of the mat",
+   "cue": "The mug is raised above the spill."
+  },
+  {
+   "sentence": "Place the mug upright at the mat's right edge",
+   "cue": "The mug rests upright at the right edge of the mat."
+  },
+  {
+   "sentence": "Release the mug",
+   "cue": "The gripper is open and clear of the upright mug."
+  },
+  {
+   "sentence": "Reach the towel on the left side",
+   "cue": "The gripper is positioned over the towel."
+  },
+  {
+   "sentence": "Grasp the towel",
+   "cue": "The towel is pinched securely in the gripper."
+  },
+  {
+   "sentence": "Lift the towel off the table",
+   "cue": "The towel hangs clear of the tabletop."
+  },
+  {
+   "sentence": "Lower the towel onto the spill",
+   "cue": "The towel contacts the spilled liquid near the mat's center."
+  },
+  {
+   "sentence": "Wipe the spill with the towel using back-and-forth strokes",
+   "cue": "The towel has swept across the spill and no liquid remains visible."
+  },
+  {
+   "sentence": "Lift the towel clear of the mat",
+   "cue": "The towel is raised above the cleaned mat."
+  },
+  {
+   "sentence": "Place the towel on the table's left side",
+   "cue": "The towel rests on the wooden tabletop left of the mat."
+  },
+  {
+   "sentence": "Release the towel",
+   "cue": "The gripper is clear of the towel on the left side."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "task": "flip_cup",
+ "seed": 0,
+ "sweep_sentence": "flip the pink cup upright",
+ "arm": "right",
+ "steps": [
+  {
+   "sentence": "Reach toward the pink cup",
+   "cue": "The right gripper is beside the pink cup.",
+   "motor": "Left arm: hold position; right arm: reach toward the pink cup"
+  },
+  {
+   "sentence": "Grasp the pink cup by its sides",
+   "cue": "The right gripper securely holds the pink cup by its sides.",
+   "motor": "Left arm: hold position; right arm: grasp the pink cup by its sides"
+  },
+  {
+   "sentence": "Lift the pink cup clear of the table",
+   "cue": "The pink cup is held above the table.",
+   "motor": "Left arm: hold position; right arm: lift the pink cup clear of the table"
+  },
+  {
+   "sentence": "Rotate the pink cup upright",
+   "cue": "The pink cup's opening faces upward and its base faces downward.",
+   "motor": "Left arm: hold position; right arm: rotate the pink cup until its opening faces upward"
+  },
+  {
+   "sentence": "Move the pink cup over its original spot",
+   "cue": "The upright pink cup is above its original spot on the table.",
+   "motor": "Left arm: hold position; right arm: move the upright pink cup over its original spot"
+  },
+  {
+   "sentence": "Lower the pink cup onto its base",
+   "cue": "The pink cup's base rests flat on the table.",
+   "motor": "Left arm: hold position; right arm: lower the pink cup until its base rests on the table"
+  },
+  {
+   "sentence": "Release the pink cup",
+   "cue": "The pink cup stands upright without gripper support.",
+   "motor": "Left arm: hold position; right arm: open the gripper to release the pink cup"
+  },
+  {
+   "sentence": "Withdraw from the pink cup",
+   "cue": "The right gripper is clear of the upright pink cup.",
+   "motor": "Left arm: hold position; right arm: withdraw the gripper from the pink cup"
+  }
+ ]
+}

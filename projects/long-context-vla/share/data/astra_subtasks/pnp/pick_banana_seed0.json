@@ -1,0 +1,23 @@
+{
+ "task": "pick_banana",
+ "seed": 0,
+ "sweep_sentence": "pick up the banana",
+ "arm": "right",
+ "steps": [
+  {
+   "sentence": "Reach the banana",
+   "cue": "The right gripper is positioned around the banana, open.",
+   "motor": "Left arm: hold position; right arm: reach the banana with the gripper open"
+  },
+  {
+   "sentence": "Grasp the banana",
+   "cue": "The right gripper is closed securely around the banana.",
+   "motor": "Left arm: hold position; right arm: close the gripper around the banana"
+  },
+  {
+   "sentence": "Lift the banana clear of the table",
+   "cue": "The banana is held above the table in the right gripper.",
+   "motor": "Left arm: hold position; right arm: lift the banana clear of the table"
+  }
+ ]
+}

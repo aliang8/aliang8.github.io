@@ -1,0 +1,55 @@
+{
+ "task": "rotor",
+ "training_sentence": "Use the supplied tool to tighten the lock ring onto the bike rotor",
+ "sweep_sentence": "place the tool on the rotor",
+ "steps": [
+  {
+   "sentence": "Reach the supplied tool beside the wheel",
+   "cue": "The gripper is positioned above the tool on the tabletop."
+  },
+  {
+   "sentence": "Grasp the supplied tool",
+   "cue": "The tool is secured between the gripper fingers."
+  },
+  {
+   "sentence": "Lift the tool clear of the table",
+   "cue": "The tool is suspended above the tabletop."
+  },
+  {
+   "sentence": "Regrasp the tool by its shaft",
+   "cue": "The shaft is held with the socket end exposed."
+  },
+  {
+   "sentence": "Align the tool socket with the rotor lock ring",
+   "cue": "The socket is directly above the lock ring at the hub."
+  },
+  {
+   "sentence": "Seat the tool socket onto the lock ring",
+   "cue": "The socket engages the lock ring at the rotor center."
+  },
+  {
+   "sentence": "Grasp the wheel by its tire",
+   "cue": "The tire is gripped while the tool remains engaged."
+  },
+  {
+   "sentence": "Rotate the wheel against the tool to tighten the lock ring",
+   "cue": "The wheel turns while the engaged tool is held steady."
+  },
+  {
+   "sentence": "Release the wheel after tightening the lock ring",
+   "cue": "The wheel rests flat with the lock ring tightened."
+  },
+  {
+   "sentence": "Lift the tool off the lock ring",
+   "cue": "The socket clears the hub and rotor."
+  },
+  {
+   "sentence": "Place the tool on the table beside the wheel",
+   "cue": "The tool rests on the tabletop to the wheel's right."
+  },
+  {
+   "sentence": "Release the tool",
+   "cue": "The gripper opens and leaves the tool resting on the table."
+  }
+ ]
+}

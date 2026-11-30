@@ -106,9 +106,11 @@ def vault(report_dir, slug, password=None, out_dir=None, kind=None):
         sys.exit(f"pages reference {len(missing)} missing files, e.g. {sorted(missing)[:5]}")
 
     out = out_dir or os.path.join(SITE, kind, slug)
-    if os.path.isdir(out):
-        shutil.rmtree(out)
-    os.makedirs(out)
+    if os.path.isdir(out):   # clear only this vault's own files; a nested vault (e.g. <slug>/share/) keeps its directory
+        for name in os.listdir(out):
+            path = os.path.join(out, name)
+            if os.path.isfile(path): os.remove(path)
+    os.makedirs(out, exist_ok=True)
     if "salt" not in pw[slug]:
         pw[slug]["salt"] = base64.b64encode(os.urandom(16)).decode()
         save_passwords(pw)

@@ -1,0 +1,43 @@
+{
+ "task": "teabag_mug",
+ "seed": 0,
+ "sweep_sentence": "put the tea bag in the white mug",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach toward the tea bag",
+   "cue": "The left gripper is positioned beside the tea bag.",
+   "motor": "Left arm: reach toward the tea bag; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the tea bag",
+   "cue": "The tea bag is secured between the left gripper's fingers.",
+   "motor": "Left arm: grasp the tea bag; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the tea bag clear of the table",
+   "cue": "The tea bag is held above the tabletop.",
+   "motor": "Left arm: lift the tea bag clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the tea bag over the white mug",
+   "cue": "The tea bag is centered above the white mug's opening.",
+   "motor": "Left arm: move the tea bag over the white mug; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the tea bag into the white mug",
+   "cue": "The tea bag is inside the white mug, below its rim.",
+   "motor": "Left arm: lower the tea bag into the white mug; right arm: hold position"
+  },
+  {
+   "sentence": "Release the tea bag inside the white mug",
+   "cue": "The gripper is open and the tea bag remains inside the white mug.",
+   "motor": "Left arm: release the tea bag inside the white mug; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the tea bag and white mug",
+   "cue": "The left gripper is clear of the white mug.",
+   "motor": "Left arm: withdraw upward and away from the white mug; right arm: hold position"
+  }
+ ]
+}

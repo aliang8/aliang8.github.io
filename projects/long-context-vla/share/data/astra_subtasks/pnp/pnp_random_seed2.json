@@ -1,0 +1,43 @@
+{
+ "task": "pnp_random",
+ "seed": 2,
+ "sweep_sentence": "put the banana in the dust pan",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the banana",
+   "cue": "The left gripper is positioned beside the banana.",
+   "motor": "Left arm: reach the banana; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the banana around its middle",
+   "cue": "The left gripper is closed securely around the banana's middle.",
+   "motor": "Left arm: grasp the banana around its middle; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the banana clear of the table",
+   "cue": "The banana is held above the table.",
+   "motor": "Left arm: lift the banana clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the banana over the dust pan",
+   "cue": "The banana is suspended over the dust pan's collection tray.",
+   "motor": "Left arm: move the banana over the dust pan; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the banana into the dust pan",
+   "cue": "The banana rests inside the dust pan while still grasped.",
+   "motor": "Left arm: lower the banana into the dust pan; right arm: hold position"
+  },
+  {
+   "sentence": "Release the banana in the dust pan",
+   "cue": "The gripper is open and the banana remains inside the dust pan.",
+   "motor": "Left arm: release the banana in the dust pan; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the banana",
+   "cue": "The left gripper is clear of the banana and dust pan.",
+   "motor": "Left arm: withdraw from the banana; right arm: hold position"
+  }
+ ]
+}

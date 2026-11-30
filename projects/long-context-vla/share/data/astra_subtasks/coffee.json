@@ -1,0 +1,59 @@
+{
+ "task": "coffee",
+ "training_sentence": "Place the cup into the coffee maker, close the lid and place the mug underneath the spout",
+ "sweep_sentence": "put the coffee pod in the machine",
+ "steps": [
+  {
+   "sentence": "Grasp the coffee maker body to steady it",
+   "cue": "The coffee maker is held securely at its side."
+  },
+  {
+   "sentence": "Grasp the coffee maker lid handle",
+   "cue": "The gripper holds the lid handle."
+  },
+  {
+   "sentence": "Lift the coffee maker lid fully open",
+   "cue": "The lid stands upright, exposing the cup holder."
+  },
+  {
+   "sentence": "Grasp the cup on the table",
+   "cue": "The small cup is secured between the gripper fingers."
+  },
+  {
+   "sentence": "Lift the cup clear of the table",
+   "cue": "The cup is suspended above the tabletop."
+  },
+  {
+   "sentence": "Lower the cup into the coffee maker holder",
+   "cue": "The cup sits inside the open coffee maker."
+  },
+  {
+   "sentence": "Release the cup inside the holder",
+   "cue": "The cup remains seated as the gripper withdraws."
+  },
+  {
+   "sentence": "Push the coffee maker lid closed",
+   "cue": "The lid rests fully closed over the cup holder."
+  },
+  {
+   "sentence": "Grasp the mug by its handle",
+   "cue": "The mug handle is secured in the gripper."
+  },
+  {
+   "sentence": "Lift the mug clear of the table",
+   "cue": "The mug is raised beside the coffee maker."
+  },
+  {
+   "sentence": "Place the mug on the tray beneath the spout",
+   "cue": "The mug sits upright on the tray beneath the spout."
+  },
+  {
+   "sentence": "Release the mug handle",
+   "cue": "The mug remains beneath the spout without gripper support."
+  },
+  {
+   "sentence": "Release the coffee maker body",
+   "cue": "Both grippers are clear of the coffee maker and mug."
+  }
+ ]
+}

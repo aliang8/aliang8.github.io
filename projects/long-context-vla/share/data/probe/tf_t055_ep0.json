@@ -1,0 +1,272 @@
+{
+ "episode": "abc130k_t055_put_the_screwdriver_in_the_bin/episode_000000",
+ "frames": 415,
+ "rows": [
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 0,
+   "anchor": 0,
+   "real_span": 0.06542825698852539,
+   "pred_span": 0.0006656050682067871,
+   "err_pred": 0.007662269531690984,
+   "err_hold": 0.007744639975866047,
+   "grip_pred": [
+    0.9841066002845764,
+    0.9945000410079956
+   ],
+   "grip_real": [
+    0.985332727432251,
+    0.9948485493659973
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 1,
+   "anchor": 30,
+   "real_span": 1.0050814151763916,
+   "pred_span": 0.8456490635871887,
+   "err_pred": 0.09226418616340702,
+   "err_hold": 0.24898967590868576,
+   "grip_pred": [
+    0.9903354048728943,
+    0.9974582195281982
+   ],
+   "grip_real": [
+    0.9878501892089844,
+    0.994088351726532
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 2,
+   "anchor": 60,
+   "real_span": 0.6348710060119629,
+   "pred_span": 0.5718637108802795,
+   "err_pred": 0.05903550927372028,
+   "err_hold": 0.20645419410171195,
+   "grip_pred": [
+    0.9896027445793152,
+    0.9903229475021362
+   ],
+   "grip_real": [
+    0.9873515367507935,
+    0.9971017241477966
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 3,
+   "anchor": 90,
+   "real_span": 0.08686316013336182,
+   "pred_span": 0.0765906572341919,
+   "err_pred": 0.02089365986499211,
+   "err_hold": 0.02936419627124754,
+   "grip_pred": [
+    0.9883445501327515,
+    0.28363344073295593
+   ],
+   "grip_real": [
+    0.9872831106185913,
+    0.3566439151763916
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 4,
+   "anchor": 120,
+   "real_span": 1.034775733947754,
+   "pred_span": 0.2724647521972656,
+   "err_pred": 0.12391438432451751,
+   "err_hold": 0.135666141886678,
+   "grip_pred": [
+    0.990649402141571,
+    0.12512481212615967
+   ],
+   "grip_real": [
+    0.9884432554244995,
+    0.03148021176457405
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 5,
+   "anchor": 150,
+   "real_span": 0.6105325222015381,
+   "pred_span": 0.5267080366611481,
+   "err_pred": 0.11579089365485641,
+   "err_hold": 0.2432651889613933,
+   "grip_pred": [
+    0.7997400164604187,
+    0.09268778562545776
+   ],
+   "grip_real": [
+    0.47148391604423523,
+    0.0
+   ],
+   "subtask": "Transfer the screwdriver to the left gripper"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 6,
+   "anchor": 180,
+   "real_span": 0.21136730909347534,
+   "pred_span": 0.06134843826293945,
+   "err_pred": 0.019954409905605847,
+   "err_hold": 0.03281787869830926,
+   "grip_pred": [
+    0.0025636281352490187,
+    0.7141440510749817
+   ],
+   "grip_real": [
+    0.0,
+    0.8364284038543701
+   ],
+   "subtask": "Transfer the screwdriver to the left gripper"
+  },
+  {
+   "window": "episode start (as a closed-loop rollout starts)",
+   "start": 0,
+   "block": 7,
+   "anchor": 210,
+   "real_span": 1.3494288921356201,
+   "pred_span": 0.9949532747268677,
+   "err_pred": 0.11093633680963345,
+   "err_hold": 0.22246300355683263,
+   "grip_pred": [
+    -0.003618482267484069,
+    0.9937877655029297
+   ],
+   "grip_real": [
+    0.0,
+    0.995311975479126
+   ],
+   "subtask": "Transfer the screwdriver to the left gripper"
+  },
+  {
+   "window": "mid-episode window (the arm already moving)",
+   "start": 90,
+   "block": 0,
+   "anchor": 90,
+   "real_span": 0.08686316013336182,
+   "pred_span": 0.14004898071289062,
+   "err_pred": 0.025162508585102234,
+   "err_hold": 0.02936419627124754,
+   "grip_pred": [
+    0.9912758469581604,
+    0.5240486264228821
+   ],
+   "grip_real": [
+    0.9872831106185913,
+    0.3566439151763916
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "mid-episode window (the arm already moving)",
+   "start": 90,
+   "block": 1,
+   "anchor": 120,
+   "real_span": 1.034775733947754,
+   "pred_span": 0.24778294563293457,
+   "err_pred": 0.1295103364934524,
+   "err_hold": 0.135666141886678,
+   "grip_pred": [
+    0.9885824918746948,
+    0.1333436518907547
+   ],
+   "grip_real": [
+    0.9884432554244995,
+    0.03148021176457405
+   ],
+   "subtask": "Grasp the screwdriver"
+  },
+  {
+   "window": "mid-episode window (the arm already moving)",
+   "start": 90,
+   "block": 2,
+   "anchor": 150,
+   "real_span": 0.6105325222015381,
+   "pred_span": 0.6768114566802979,
+   "err_pred": 0.11266663699514336,
+   "err_hold": 0.2432651889613933,
+   "grip_pred": [
+    0.8232528567314148,
+    0.09552186727523804
+   ],
+   "grip_real": [
+    0.47148391604423523,
+    0.0
+   ],
+   "subtask": "Transfer the screwdriver to the left gripper"
+  },
+  {
+   "window": "mid-episode window (the arm already moving)",
+   "start": 90,
+   "block": 3,
+   "anchor": 180,
+   "real_span": 0.21136730909347534,
+   "pred_span": 0.036197125911712646,
+   "err_pred": 0.022837182672487365,
+   "err_hold": 0.03281787869830926,
+   "grip_pred": [
+    0.005550687666982412,
+    0.738712728023529
+   ],
+   "grip_real": [
+    0.0,
+    0.8364284038543701
+   ],
+   "subtask": "Transfer the screwdriver to the left gripper"
+  },
+  {
+   "window": "mid-episode window (the arm already moving)",
+   "start": 90,
+   "block": 4,
+   "anchor": 210,
+   "real_span": 1.3494288921356201,
+   "pred_span": 1.209459900856018,
+   "err_pred": 0.10127922496289507,
+   "err_hold": 0.22246300355683263,
+   "grip_pred": [
+    -0.003422203939408064,
+    0.9949005842208862
+   ],
+   "grip_real": [
+    0.0,
+    0.995311975479126
+   ],
+   "subtask": "Transfer the screwdriver to the left gripper"
+  },
+  {
+   "window": "mid-episode window (the arm already moving)",
+   "start": 90,
+   "block": 5,
+   "anchor": 240,
+   "real_span": 0.4336426258087158,
+   "pred_span": 0.5330772399902344,
+   "err_pred": 0.04525846700287527,
+   "err_hold": 0.12505233062224255,
+   "grip_pred": [
+    0.001028747297823429,
+    0.9978097677230835
+   ],
+   "grip_real": [
+    0.0,
+    0.9950140118598938
+   ],
+   "subtask": "Place the screwdriver in the blue bin"
+  }
+ ]
+}

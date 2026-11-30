@@ -1,0 +1,43 @@
+{
+ "task": "pod_plate",
+ "seed": 0,
+ "sweep_sentence": "put the coffee pod on the blue plate",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the coffee pod",
+   "cue": "The left gripper is positioned beside the coffee pod.",
+   "motor": "Left arm: reach the coffee pod; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the coffee pod",
+   "cue": "The left gripper securely holds the coffee pod.",
+   "motor": "Left arm: grasp the coffee pod; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the coffee pod clear of the table",
+   "cue": "The coffee pod is held above the table.",
+   "motor": "Left arm: lift the coffee pod clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the coffee pod over the blue plate",
+   "cue": "The coffee pod is centered above the blue plate.",
+   "motor": "Left arm: move the coffee pod over the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the coffee pod onto the blue plate",
+   "cue": "The coffee pod rests on the blue plate while still grasped.",
+   "motor": "Left arm: lower the coffee pod onto the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Release the coffee pod on the blue plate",
+   "cue": "The open left gripper no longer holds the coffee pod.",
+   "motor": "Left arm: release the coffee pod on the blue plate; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the coffee pod",
+   "cue": "The left gripper is clear of the coffee pod on the blue plate.",
+   "motor": "Left arm: withdraw from the coffee pod; right arm: hold position"
+  }
+ ]
+}

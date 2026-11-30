@@ -1,0 +1,23 @@
+{
+ "task": "pick_cube",
+ "seed": 0,
+ "sweep_sentence": "pick up the red cube",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the red cube",
+   "cue": "The left gripper is aligned around the red cube.",
+   "motor": "Left arm: reach the red cube; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the red cube",
+   "cue": "The left gripper closes securely around the red cube.",
+   "motor": "Left arm: grasp the red cube; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the red cube clear of the table",
+   "cue": "The red cube is held above the table in the left gripper.",
+   "motor": "Left arm: lift the red cube clear of the table; right arm: hold position"
+  }
+ ]
+}

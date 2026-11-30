@@ -1,0 +1,43 @@
+{
+ "task": "brush_dustpan",
+ "seed": 0,
+ "sweep_sentence": "put the brush in the dust pan",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the brush handle",
+   "cue": "The left gripper is positioned at the brush handle.",
+   "motor": "Left arm: reach the brush handle; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the brush by its handle",
+   "cue": "The left gripper is closed around the brush handle.",
+   "motor": "Left arm: grasp the brush by its handle; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the brush clear of the table",
+   "cue": "The brush is held above the table.",
+   "motor": "Left arm: lift the brush clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the brush over the dust pan",
+   "cue": "The brush head is aligned above the dust pan basin.",
+   "motor": "Left arm: move the brush over the dust pan with its head aligned above the basin; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the brush into the dust pan",
+   "cue": "The brush head rests inside the dust pan basin.",
+   "motor": "Left arm: lower the brush into the dust pan; right arm: hold position"
+  },
+  {
+   "sentence": "Release the brush in the dust pan",
+   "cue": "The gripper is open and the brush rests in the dust pan.",
+   "motor": "Left arm: release the brush in the dust pan; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the brush and dust pan",
+   "cue": "The left gripper is clear of the brush and dust pan.",
+   "motor": "Left arm: withdraw from the brush and dust pan; right arm: hold position"
+  }
+ ]
+}

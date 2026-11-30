@@ -1,0 +1,43 @@
+{
+ "task": "tumbler_plate",
+ "seed": 0,
+ "sweep_sentence": "put the pink cup on the plate",
+ "arm": "left",
+ "steps": [
+  {
+   "sentence": "Reach the pink cup",
+   "cue": "The left gripper is beside the pink cup.",
+   "motor": "Left arm: reach the pink cup; right arm: hold position"
+  },
+  {
+   "sentence": "Grasp the pink cup",
+   "cue": "The left gripper is closed around the pink cup.",
+   "motor": "Left arm: grasp the pink cup; right arm: hold position"
+  },
+  {
+   "sentence": "Lift the pink cup clear of the table",
+   "cue": "The pink cup is held upright above the table.",
+   "motor": "Left arm: lift the pink cup clear of the table; right arm: hold position"
+  },
+  {
+   "sentence": "Move the pink cup over the plate",
+   "cue": "The pink cup is upright above the center of the plate.",
+   "motor": "Left arm: move the pink cup over the plate; right arm: hold position"
+  },
+  {
+   "sentence": "Lower the pink cup onto the plate",
+   "cue": "The base of the pink cup rests on the plate.",
+   "motor": "Left arm: lower the pink cup onto the plate; right arm: hold position"
+  },
+  {
+   "sentence": "Release the pink cup on the plate",
+   "cue": "The gripper is open and the pink cup stands on the plate.",
+   "motor": "Left arm: release the pink cup on the plate; right arm: hold position"
+  },
+  {
+   "sentence": "Withdraw from the pink cup",
+   "cue": "The left gripper is clear of the pink cup on the plate.",
+   "motor": "Left arm: withdraw from the pink cup; right arm: hold position"
+  }
+ ]
+}
