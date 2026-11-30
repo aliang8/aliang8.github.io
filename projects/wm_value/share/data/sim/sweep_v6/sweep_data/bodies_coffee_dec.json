@@ -1,0 +1,39 @@
+{
+ "robot_bodies": [
+  "left/arm",
+  "left/link_1",
+  "left/link_2",
+  "left/link_3",
+  "left/link_4",
+  "left/link_5",
+  "left/link_6",
+  "left/link_left_finger",
+  "left/lf_rot",
+  "left/lf_down",
+  "left/link_right_finger",
+  "left/rf_rot",
+  "left/rf_down",
+  "right/arm",
+  "right/link_1",
+  "right/link_2",
+  "right/link_3",
+  "right/link_4",
+  "right/link_5",
+  "right/link_6",
+  "right/link_left_finger",
+  "right/lf_rot",
+  "right/lf_down",
+  "right/link_right_finger",
+  "right/rf_rot",
+  "right/rf_down"
+ ],
+ "objects": [
+  "keurig",
+  "pod",
+  "mug"
+ ],
+ "eef_sites": [
+  "left/grasp_site",
+  "right/grasp_site"
+ ]
+}

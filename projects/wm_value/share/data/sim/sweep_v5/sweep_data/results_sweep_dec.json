@@ -1,0 +1,42 @@
+[
+ {
+  "task": "sweep",
+  "seed": 92,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 2,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "decision_mode": true,
+  "median_s_per_plan": 9.966624424094334,
+  "instruction": "sweep the beans into the dustpan",
+  "episode_id": "a3797c3206ad4c43a05a1867c013c21d",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml"
+ },
+ {
+  "task": "sweep",
+  "seed": 93,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 2,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "decision_mode": true,
+  "median_s_per_plan": 10.133063988061622,
+  "instruction": "sweep the beans into the dustpan",
+  "episode_id": "77f74d7c3aba4db6a0d7559ef84a703b",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml"
+ }
+]

@@ -1,0 +1,70 @@
+{
+ "task": "Wipe the spill with the towel.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T17:21:51-08:00",
+ "bank": {
+  "task": "Wipe the spill with the towel.",
+  "main_object": "tan towel",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach towel (tan towel)",
+    "when": "The tan towel is on the table and the {arm} gripper is not yet above it."
+   },
+   {
+    "step": "{arm} arm: lower fingers around towel (tan towel)",
+    "when": "The open {arm} gripper is above the tan towel but the towel is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp towel (tan towel)",
+    "when": "The tan towel sits between the open {arm} fingers, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift towel (tan towel)",
+    "when": "The {arm} gripper is closed on the tan towel and the towel is still resting on the table."
+   },
+   {
+    "step": "{arm} arm: carry towel over tray (black tray)",
+    "when": "The {arm} gripper holds the lifted tan towel but it is not above the black tray yet."
+   },
+   {
+    "step": "{arm} arm: lower towel onto spill (tan towel)",
+    "when": "The held tan towel is above the spill on the black tray but not touching the tray yet."
+   },
+   {
+    "step": "{arm} arm: wipe spill with towel (tan towel)",
+    "when": "The tan towel is pressed against the black tray at the spill but hasn't moved across it yet."
+   },
+   {
+    "step": "{arm} arm: lift towel from tray (black tray)",
+    "when": "The tan towel is on the black tray and the {arm} arm has finished the wiping motion."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to towel (tan towel)",
+    "when": "The {arm} arm moved toward the tray with an empty gripper while the tan towel is still on the table."
+   },
+   {
+    "step": "{arm} arm: reposition towel on spill (tan towel)",
+    "when": "The tan towel is on the black tray but has not been placed on the spill patch yet."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (tan towel)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the tan towel is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (tan towel)",
+    "when": "The tan towel fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Wipe the spill with the towel) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

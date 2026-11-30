@@ -1,0 +1,70 @@
+{
+ "task": "Place the tool on the rotor.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:26:29-08:00",
+ "bank": {
+  "task": "Place the tool on the rotor.",
+  "main_object": "silver tool",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach tool (silver tool)",
+    "when": "The silver tool is on the table near the outer edge of the wheel, nearer the {arm} arm, and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around tool (silver tool)",
+    "when": "The open {arm} gripper is above the silver tool on the table, but the tool is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp tool (silver tool)",
+    "when": "The silver tool sits between the open {arm} fingers, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift tool off table (silver tool)",
+    "when": "The {arm} gripper is closed with the silver tool between its fingers and the tool is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry tool over rotor (center rotor)",
+    "when": "The {arm} gripper holds the lifted silver tool clear of the table, but it is not above the center rotor yet."
+   },
+   {
+    "step": "{arm} arm: lower tool onto rotor (silver tool)",
+    "when": "The held silver tool is positioned above the center rotor at the middle of the wheel."
+   },
+   {
+    "step": "{arm} arm: release tool (silver tool)",
+    "when": "The held silver tool is down in contact with the center rotor while the {arm} gripper is still closed."
+   },
+   {
+    "step": "{arm} arm: withdraw from rotor (center rotor)",
+    "when": "The silver tool rests on the center rotor and the open {arm} gripper is still right around or just above it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to tool on table (silver tool)",
+    "when": "The {arm} arm moved toward the center of the wheel with an empty gripper while the silver tool is still on the table by the rim."
+   },
+   {
+    "step": "{arm} arm: pull tool clear of rim (silver tool)",
+    "when": "The {arm} gripper is closed on the silver tool at the side of the wheel and the tip of the tool is caught under the tire or spokes."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (silver tool)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the silver tool is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (silver tool)",
+    "when": "The silver tool fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Place the tool on the rotor) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "task": "Put the coffee pod in the machine.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T17:28:22-08:00",
+ "bank": {
+  "task": "Put the coffee pod in the machine.",
+  "main_object": "orange coffee pod",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach lever (black coffee machine)",
+    "when": "The silver lever on the black coffee machine is down and the {arm} gripper is not yet near it."
+   },
+   {
+    "step": "{arm} arm: lift lever (black coffee machine)",
+    "when": "The {arm} gripper is at the silver lever but the black coffee machine has not been opened yet."
+   },
+   {
+    "step": "{arm} arm: approach pod (orange coffee pod)",
+    "when": "The machine is open and the orange coffee pod is on the table, but the {arm} gripper is not over it."
+   },
+   {
+    "step": "{arm} arm: grasp pod (orange coffee pod)",
+    "when": "The orange coffee pod sits between the open fingers of the {arm} gripper."
+   },
+   {
+    "step": "{arm} arm: lift pod (orange coffee pod)",
+    "when": "The {arm} gripper is closed on the orange coffee pod and the pod is still on the table surface."
+   },
+   {
+    "step": "{arm} arm: carry pod to machine (orange coffee pod)",
+    "when": "The {arm} arm holds the orange coffee pod but it is not yet positioned over the machine opening."
+   },
+   {
+    "step": "{arm} arm: release pod into opening (orange coffee pod)",
+    "when": "The orange coffee pod is held by the {arm} gripper directly above or inside the open slot of the machine."
+   },
+   {
+    "step": "{arm} arm: push down lever (black coffee machine)",
+    "when": "The orange coffee pod has been dropped and the {arm} gripper is empty and open above the raised lever."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to pod on table (orange coffee pod)",
+    "when": "The {arm} arm moved toward the machine with an empty gripper while the orange coffee pod remains on the table."
+   },
+   {
+    "step": "{arm} arm: nudge pod into machine (orange coffee pod)",
+    "when": "The orange coffee pod is resting on the rim of the opening instead of having fallen inside."
+   },
+   {
+    "step": "{arm} arm: re-open lever (black coffee machine)",
+    "when": "The silver lever has fallen shut or was pushed down before the orange coffee pod was placed in the machine."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (orange coffee pod)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the orange coffee pod is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (orange coffee pod)",
+    "when": "The orange coffee pod fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the coffee pod in the machine) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

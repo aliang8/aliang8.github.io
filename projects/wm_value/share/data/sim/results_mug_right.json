@@ -1,0 +1,15 @@
+[
+ {
+  "task": "mug",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 0,
+  "median_s_per_plan": 5.841702924459241,
+  "instruction": "use the right arm to hang the mug on the mug tree",
+  "episode_id": "11cd6cf2fc6a4927936ee5da03241332"
+ }
+]

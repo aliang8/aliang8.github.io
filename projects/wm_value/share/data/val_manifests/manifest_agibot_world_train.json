@@ -1,0 +1,101 @@
+[
+ {
+  "name": "agibot_world_train_0",
+  "setup": "agibot_world",
+  "split": "train",
+  "repo_id": "agibot_ImitationLearning_CommercialSpaces_task_3402_373661_375235",
+  "episode": 22,
+  "start_frame": 2929,
+  "slot_texts": [
+   "Place the blue bottled floral water held into the shopping cart with the left arm.",
+   "left arm: move second bottle down into cart (second yellow-green floral-water bottle)",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.32099968877547297,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "agibot_world_train_1",
+  "setup": "agibot_world",
+  "split": "train",
+  "repo_id": "agibot_ImitationLearning_CommercialSpaces_task_3402_375260_377477",
+  "episode": 14,
+  "start_frame": 2763,
+  "slot_texts": [
+   "Use the left arm to pick up the gray rubber band from the shopping cart.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.7319993209296037,
+   0.0
+  ]
+ },
+ {
+  "name": "agibot_world_train_2",
+  "setup": "agibot_world",
+  "split": "train",
+  "repo_id": "agibot_RichInteraction_CommercialSpaces_task_4962_559058_559739",
+  "episode": 78,
+  "start_frame": 2532,
+  "slot_texts": [
+   "At random, interact with any object in the field of view.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.05199995652350768,
+   0.9999990000010001
+  ]
+ }
+]

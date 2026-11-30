@@ -1,0 +1,101 @@
+[
+ {
+  "name": "abc_train_0",
+  "setup": "abc",
+  "split": "train",
+  "repo_id": "abc_130k",
+  "episode": 30159,
+  "start_frame": 1842,
+  "slot_texts": [
+   "install the water faucets",
+   "right arm: reorient wrist and approach faucet",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.4734265838396515,
+   0.9819012002010032
+  ]
+ },
+ {
+  "name": "abc_train_1",
+  "setup": "abc",
+  "split": "train",
+  "repo_id": "abc_130k",
+  "episode": 33065,
+  "start_frame": 1037,
+  "slot_texts": [
+   "load the mixed dishes into the dish rack",
+   "left arm: Approach opposite plate edge (watermelon plate); right arm: Approach watermelon plate",
+   "left arm: Guide plate as it tilts (watermelon plate); right arm: Grasp and tilt plate upright (watermelon plate)",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.990961216356136,
+   0.9078314166734357
+  ]
+ },
+ {
+  "name": "abc_train_2",
+  "setup": "abc",
+  "split": "train",
+  "repo_id": "abc_130k",
+  "episode": 37810,
+  "start_frame": 2311,
+  "slot_texts": [
+   "organize the chemistry lab equipment",
+   "left arm: Grip and adjust rack-side area (test tube rack); right arm: Approach lid edge (storage tub lid)",
+   "left arm: Release and withdraw (test tube rack); right arm: Grasp lid edge (storage tub lid)",
+   "left arm: Reach to opposite lid edge (storage tub lid); right arm: Lift lid vertically (storage tub lid)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.6498588381515684,
+   0.9977959549285019
+  ]
+ }
+]

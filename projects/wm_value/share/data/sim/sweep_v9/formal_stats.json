@@ -1,0 +1,154 @@
+{
+ "per_task": {
+  "coffee": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.0667,
+   "progress_ci95": [
+    0.0,
+    0.133
+   ]
+  },
+  "hang_mugs": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.4834,
+   "progress_ci95": [
+    0.217,
+    0.667
+   ]
+  },
+  "rotor": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.2,
+   "progress_ci95": [
+    0.2,
+    0.2
+   ]
+  },
+  "spill": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.04,
+   "progress_ci95": [
+    0.0,
+    0.12
+   ]
+  },
+  "sprinkler": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.1334,
+   "progress_ci95": [
+    0.067,
+    0.167
+   ]
+  },
+  "sweep": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.04,
+   "progress_ci95": [
+    0.0,
+    0.12
+   ]
+  },
+  "teabag": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.04,
+   "progress_ci95": [
+    0.0,
+    0.12
+   ]
+  },
+  "toast": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.08,
+   "progress_ci95": [
+    0.0,
+    0.24
+   ]
+  },
+  "utensils": {
+   "n": 5,
+   "successes": 0,
+   "success_rate": 0.0,
+   "success_ci95": [
+    0.004,
+    0.459
+   ],
+   "success_posterior_mean": 0.14285714285714285,
+   "progress_mean": 0.3666,
+   "progress_ci95": [
+    0.333,
+    0.433
+   ]
+  }
+ },
+ "overall": {
+  "n": 45,
+  "successes": 0,
+  "success_rate": 0.0,
+  "success_ci95": [
+   0.001,
+   0.077
+  ],
+  "success_posterior_mean": 0.02127659574468085,
+  "progress_mean": 0.1611,
+  "progress_ci95": [
+   0.108,
+   0.219
+  ]
+ }
+}

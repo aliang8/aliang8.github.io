@@ -1,0 +1,77 @@
+{
+ "task": "Pick up the blue bottle with the right arm and hand it to the left arm.",
+ "accepted": false,
+ "written_by": "gemini-4-argon (pilot from October taro frames)",
+ "written_at": "2026-11-14T18:10:19-05:00",
+ "bank": {
+  "task": "Pick up the blue bottle with the right arm and hand it to the left arm.",
+  "main_object": "blue water bottle",
+  "arms": [
+   "both"
+  ],
+  "happy_path": [
+   {
+    "step": "right arm: approach bottle (blue water bottle)",
+    "when": "The blue water bottle stands upright on the table and the right gripper is away from it."
+   },
+   {
+    "step": "right arm: position fingers around bottle (blue water bottle)",
+    "when": "The open right gripper is right beside or above the upright blue water bottle, but the bottle is not between its fingers yet."
+   },
+   {
+    "step": "right arm: grasp bottle (blue water bottle)",
+    "when": "The blue water bottle sits between the open right fingers while the bottle is still on the table."
+   },
+   {
+    "step": "right arm: lift bottle toward center (blue water bottle); left arm: approach held bottle (blue water bottle)",
+    "when": "The right gripper is closed around the blue water bottle and the left gripper is still away from it."
+   },
+   {
+    "step": "left arm: position fingers around bottle (blue water bottle); right arm: hold bottle steady (blue water bottle)",
+    "when": "The right gripper holds the lifted blue water bottle in the center and the open left gripper is close to it but not yet around it."
+   },
+   {
+    "step": "left arm: grasp bottle (blue water bottle); right arm: hold bottle (blue water bottle)",
+    "when": "The right gripper holds the blue water bottle and an open section of the bottle sits between the open left fingers."
+   },
+   {
+    "step": "right arm: release bottle (blue water bottle); left arm: hold bottle (blue water bottle)",
+    "when": "Both left and right grippers are closed around the lifted blue water bottle."
+   },
+   {
+    "step": "right arm: withdraw from bottle (blue water bottle); left arm: hold bottle (blue water bottle)",
+    "when": "The left gripper holds the lifted blue water bottle and the open right gripper is still around or touching it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "right arm: approach fallen bottle (blue water bottle)",
+    "when": "The blue water bottle has tipped over on its side on the table and neither gripper holds it."
+   },
+   {
+    "step": "left arm: open and re-approach held bottle (blue water bottle); right arm: hold bottle steady (blue water bottle)",
+    "when": "The right gripper holds the lifted blue water bottle, but the left gripper closed without the bottle between its fingers."
+   },
+   {
+    "step": "left arm: open gripper and re-approach (blue water bottle)",
+    "when": "The left grasp missed: its fingers closed on air or on the table, or the blue water bottle is not between them."
+   },
+   {
+    "step": "right arm: open gripper and re-approach (blue water bottle)",
+    "when": "The right grasp missed: its fingers closed on air or on the table, or the blue water bottle is not between them."
+   },
+   {
+    "step": "left arm: pick up dropped (blue water bottle)",
+    "when": "The blue water bottle fell out of the left gripper and lies on the table within reach."
+   },
+   {
+    "step": "right arm: pick up dropped (blue water bottle)",
+    "when": "The blue water bottle fell out of the right gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Pick up the blue bottle with the right arm and hand it to the left arm) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

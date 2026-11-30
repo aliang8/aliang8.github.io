@@ -1,0 +1,253 @@
+[
+ {
+  "task": "bread_plate",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, random object + receptacle spawn",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "recep": [
+    0.0033848300579443213,
+    -0.12976067340419364
+   ],
+   "obj": [
+    -0.2754403040569019,
+    -0.18364079847468792
+   ]
+  },
+  "stage": 1,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 1,
+  "rejected": 6,
+  "ticks_run": 10980,
+  "ticks": 10980,
+  "s_per_plan": 9.547360514756292,
+  "instruction": "put the slice of bread on the plate",
+  "pnp": {
+   "object": "bread",
+   "receptacle": "plate"
+  },
+  "motions": "left arm: approach bread (slice of bread) \u00b7 left arm: open gripper and re-approach (slice of bread) \u00d77 \u00b7 left arm: return to bread on table (slice of bread) \u00d73 \u00b7 left arm: grasp bread (slice of bread) \u00b7 left arm: open gripper and re-approach (slice of bread) \u00d75 \u00b7 left arm: return to bread on table (slice of bread) \u00b7 left arm: open gripper and re-approach (slice of bread) \u00d739 \u00b7 left arm: return to ",
+  "video": "/tmp/ltx_rs_pnp/bread_plate_dec/ep00_seed0/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_pnp/bread_plate_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "verdict_source": "PlaceBanana rubric from ticks"
+ },
+ {
+  "task": "mug_plate",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, random object + receptacle spawn",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "recep": [
+    0.0033848300579443213,
+    -0.12976067340419364
+   ],
+   "obj": [
+    -0.2754403040569019,
+    -0.18364079847468792
+   ]
+  },
+  "stage": 2,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 1,
+  "rejected": 13,
+  "ticks_run": 10980,
+  "ticks": 10980,
+  "s_per_plan": 7.532234551152214,
+  "instruction": "put the red mug on the blue plate",
+  "pnp": {
+   "object": "mug",
+   "receptacle": "plate2"
+  },
+  "motions": "left arm: approach mug (red mug) \u00b7 left arm: open gripper and re-approach (red mug) \u00d77 \u00b7 left arm: approach mug (red mug) \u00b7 left arm: open gripper and re-approach (red mug) \u00d727 \u00b7 left arm: approach mug (red mug) \u00d73 \u00b7 left arm: open gripper and re-approach (red mug) \u00d76 \u00b7 left arm: approach mug (red mug) \u00d76 \u00b7 left arm: open gripper and re-approach (red mug) \u00d72 \u00b7 left arm: approach mug (red mug) \u00d74 \u00b7",
+  "video": "/tmp/ltx_rs_pnp/mug_plate_dec/ep00_seed0/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_pnp/mug_plate_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.5,
+  "rubric_done": [
+   "grasp",
+   "lift"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "verdict_source": "PlaceBanana rubric from ticks"
+ },
+ {
+  "task": "tumbler_plate",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, random object + receptacle spawn",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "recep": [
+    0.0033848300579443213,
+    -0.12976067340419364
+   ],
+   "obj": [
+    -0.2754403040569019,
+    -0.18364079847468792
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "success_ladder": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 20,
+  "holds": 1,
+  "rejected": 0,
+  "ticks_run": 1080,
+  "ticks": 1080,
+  "s_per_plan": 7.516607254976407,
+  "instruction": "put the pink cup on the plate",
+  "pnp": {
+   "object": "tumbler",
+   "receptacle": "plate"
+  },
+  "motions": "left arm: approach cup (pink cup) \u00b7 left arm: lower fingers around cup (pink cup) \u00b7 left arm: open gripper and re-approach (pink cup) \u00d73 \u00b7 left arm: pick up tipped cup from table (pink cup) \u00b7 left arm: open gripper and re-approach (pink cup) \u00d72 \u00b7 left arm: pick up tipped cup from table (pink cup) \u00b7 left arm: open gripper and re-approach (pink cup) \u00b7 left arm: pick up tipped cup from table (pink cu",
+  "video": "/tmp/ltx_rs_pnp/tumbler_plate_dec/ep00_seed0/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_pnp/tumbler_plate_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 1.0,
+  "rubric_done": [
+   "grasp",
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": true,
+  "rubric_n": 4,
+  "verdict_source": "PlaceBanana rubric from ticks"
+ },
+ {
+  "task": "brush_dustpan",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, random object + receptacle spawn",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "recep": [
+    0.0033848300579443213,
+    -0.12976067340419364
+   ],
+   "obj": [
+    -0.30437181496635934,
+    -0.21261157118465784
+   ]
+  },
+  "stage": 2,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 1,
+  "rejected": 47,
+  "ticks_run": 10980,
+  "ticks": 10980,
+  "s_per_plan": 7.530618123942986,
+  "instruction": "put the brush in the dust pan",
+  "pnp": {
+   "object": "brush",
+   "receptacle": "dustpan"
+  },
+  "motions": "left arm: approach brush (black hand brush) \u00b7 left arm: lower fingers around brush (black hand brush) \u00b7 left arm: open gripper and re-approach (black hand brush) \u00d74 \u00b7 left arm: push brush fully into dustpan (black hand brush) \u00b7 left arm: open gripper and re-approach (black hand brush) \u00b7 left arm: lift brush (black hand brush) \u00b7 left arm: open gripper and re-approach (black hand brush) \u00d73 \u00b7 left ar",
+  "video": "/tmp/ltx_rs_pnp/brush_dustpan_dec/ep00_seed0/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_pnp/brush_dustpan_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.5,
+  "rubric_done": [
+   "grasp",
+   "lift"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "verdict_source": "PlaceBanana rubric from ticks"
+ },
+ {
+  "task": "banana_board",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, random object + receptacle spawn",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "recep": [
+    0.0033848300579443213,
+    -0.12976067340419364
+   ],
+   "obj": [
+    -0.30437181496635934,
+    -0.21261157118465784
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "success_ladder": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 10,
+  "holds": 1,
+  "rejected": 3,
+  "ticks_run": 630,
+  "ticks": 630,
+  "s_per_plan": 7.676923164632171,
+  "instruction": "put the banana on the cutting board",
+  "pnp": {
+   "object": "banana",
+   "receptacle": "board"
+  },
+  "motions": "writing the bank failed (ValueError(\"put_the_banana_on_the_cutting_board: option '{arm} arm: approach banana (yellow bananaModel' needs a `when` condition.\")); retrying on the next request \u00b7 left arm: approach banana (yellow banana) \u00b7 left arm: lower fingers around banana (yellow banana) \u00b7 left arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 left arm: lower banana onto cutting board (yellow",
+  "video": "/tmp/ltx_rs_pnp/banana_board_dec/ep00_seed0/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_pnp/banana_board_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 1.0,
+  "rubric_done": [
+   "grasp",
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": true,
+  "rubric_n": 4,
+  "verdict_source": "PlaceBanana rubric from ticks"
+ }
+]

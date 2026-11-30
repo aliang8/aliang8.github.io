@@ -1,0 +1,74 @@
+{
+ "task": "Put the coffee pod in the machine.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:10:45-08:00",
+ "bank": {
+  "task": "Put the coffee pod in the machine.",
+  "main_object": "coffee pod",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach coffee pod (coffee pod)",
+    "when": "The coffee pod is on the table, nearer the {arm} arm, and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around pod (coffee pod)",
+    "when": "The open {arm} gripper is above the coffee pod but the pod is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp coffee pod (coffee pod)",
+    "when": "The coffee pod sits between the open {arm} fingers, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift coffee pod (coffee pod)",
+    "when": "The {arm} gripper is closed with the coffee pod between its fingers and the pod is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry pod over machine slot (black coffee machine)",
+    "when": "The {arm} gripper holds the lifted coffee pod off the table, not yet above the open slot at the top of the black coffee machine."
+   },
+   {
+    "step": "{arm} arm: lower pod into slot (coffee pod)",
+    "when": "The held coffee pod is directly above the open circular slot on top of the black coffee machine."
+   },
+   {
+    "step": "{arm} arm: release coffee pod (coffee pod)",
+    "when": "The coffee pod is seated inside the top slot of the black coffee machine while the {arm} gripper still holds it."
+   },
+   {
+    "step": "{arm} arm: withdraw from machine (black coffee machine)",
+    "when": "The coffee pod sits in the top slot of the black coffee machine and the open {arm} gripper is still just above it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to pod on table (coffee pod)",
+    "when": "The {arm} arm moved toward or over the black coffee machine with an empty gripper while the coffee pod is still on the table."
+   },
+   {
+    "step": "{arm} arm: lift coffee pod higher (coffee pod)",
+    "when": "The {arm} gripper holds the coffee pod beside the black coffee machine below the height of its top surface."
+   },
+   {
+    "step": "{arm} arm: nudge pod into slot (coffee pod)",
+    "when": "The released coffee pod sits tilted on the rim of the top slot of the black coffee machine rather than seated inside it."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (coffee pod)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the coffee pod is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (coffee pod)",
+    "when": "The coffee pod fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the coffee pod in the machine) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

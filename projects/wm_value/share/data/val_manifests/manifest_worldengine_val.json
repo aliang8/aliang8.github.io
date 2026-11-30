@@ -1,0 +1,101 @@
+[
+ {
+  "name": "worldengine_val_0",
+  "setup": "worldengine",
+  "split": "val",
+  "repo_id": "worldengine",
+  "episode": 13930,
+  "start_frame": 1077,
+  "slot_texts": [
+   "Insert coins into a piggy bank through its opening.",
+   "pick up the coin from the top right of the surface with the right hand",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.7867572188618303,
+   0.8965373014569308
+  ]
+ },
+ {
+  "name": "worldengine_val_1",
+  "setup": "worldengine",
+  "split": "val",
+  "repo_id": "worldengine",
+  "episode": 14226,
+  "start_frame": 3699,
+  "slot_texts": [
+   "Fold grocery bags and stack them into compact bundles.",
+   "fold the right side of the white t-shirt inward with the right hand.",
+   "grasp the top side of the t-shirt with both hands",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.38790371966692855,
+   0.019426976461375936
+  ]
+ },
+ {
+  "name": "worldengine_val_2",
+  "setup": "worldengine",
+  "split": "val",
+  "repo_id": "worldengine",
+  "episode": 21458,
+  "start_frame": 621,
+  "slot_texts": [
+   "Sort balls from a pile into plates labelled with color.",
+   "place the green ball on the left plate with the left hand, and pick up a green ball from the clear container with the left hand",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.2826448534730817,
+   0.9999990000010001
+  ]
+ }
+]

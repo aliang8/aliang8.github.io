@@ -1,0 +1,58 @@
+{
+ "task": "Sweep the beans into the dustpan.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T17:32:39-08:00",
+ "bank": {
+  "task": "Sweep the beans into the dustpan.",
+  "main_object": "brown beans",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach the beans (brown beans)",
+    "when": "The brown beans are scattered on the surface and the {arm} gripper is not yet near them."
+   },
+   {
+    "step": "{arm} arm: lower fingers behind beans (brown beans)",
+    "when": "The {arm} gripper is positioned above and behind the cluster of brown beans but not touching the table yet."
+   },
+   {
+    "step": "{arm} arm: sweep beans toward dustpan (black dustpan)",
+    "when": "The {arm} gripper is touching the table surface behind the brown beans but they have not reached the dustpan yet."
+   },
+   {
+    "step": "{arm} arm: push beans into dustpan (black dustpan)",
+    "when": "The brown beans are at the front edge of the black dustpan but are not yet inside it."
+   },
+   {
+    "step": "{arm} arm: withdraw from dustpan (black dustpan)",
+    "when": "The brown beans are inside the black dustpan and the {arm} gripper is still at the dustpan's edge."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to missed beans (brown beans)",
+    "when": "The {arm} arm has finished a sweep but some brown beans remain scattered on the table."
+   },
+   {
+    "step": "{arm} arm: realign gripper behind beans (brown beans)",
+    "when": "The {arm} gripper moved to the side of the brown beans instead of pushing them forward."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (brown beans)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the brown beans is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (brown beans)",
+    "when": "The brown beans fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Sweep the beans into the dustpan) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "task": "place",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 3,
+  "median_s_per_plan": 5.788545540999621,
+  "instruction": "place the banana on the plate",
+  "episode_id": "40a0d28b3d164a0cb4c65374bde1896d"
+ },
+ {
+  "task": "place",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 3,
+  "median_s_per_plan": 5.862626215908676,
+  "instruction": "place the banana on the plate",
+  "episode_id": "fcceb6ae6e3b4c57a2967fe357fa8f83"
+ }
+]

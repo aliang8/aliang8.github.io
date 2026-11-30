@@ -1,0 +1,134 @@
+[
+ {
+  "task": "rotor",
+  "seed": 0,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 1,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "decision_mode": true,
+  "median_s_per_plan": 13.404396654106677,
+  "instruction": "place the tool on the rotor",
+  "episode_id": "082ba76afda04afeba10f19aee3e2a3a",
+  "sim": "raiden-sim",
+  "envs_per_process": 2,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-01",
+  "ic_index": 0,
+  "ic_demo": "russet_2026-10-19T17-38-26.013924",
+  "ic_station": "russet",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "wheel_1",
+    "kind": "wheel",
+    "xy_m": [
+     0.42941,
+     -0.56533
+    ],
+    "yaw_deg": 161.66
+   },
+   {
+    "name": "tool_1",
+    "kind": "tool",
+    "xy_m": [
+     0.44134,
+     0.07576
+    ],
+    "yaw_deg": 68.94
+   }
+  ],
+  "ic_realised": {
+   "wheel": [
+    0.2605283452121636,
+    -0.15079031691687142
+   ],
+   "tool": [
+    -0.38036963521790806,
+    -0.14022254346328988
+   ]
+  },
+  "ic_designated_world": {
+   "wheel": [
+    0.2605300000000001,
+    -0.15078999999999992
+   ],
+   "tool": [
+    -0.38056,
+    -0.13885999999999993
+   ]
+  }
+ },
+ {
+  "task": "rotor",
+  "seed": 1,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 2,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 13.404396654106677,
+  "instruction": "place the tool on the rotor",
+  "episode_id": "13a21c81d5a24b7aa5555c25ee017dd5",
+  "sim": "raiden-sim",
+  "envs_per_process": 2,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-02",
+  "ic_index": 1,
+  "ic_demo": "russet_2026-11-04T07-45-48.035418",
+  "ic_station": "russet",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "wheel_1",
+    "kind": "wheel",
+    "xy_m": [
+     0.44956,
+     -0.61282
+    ],
+    "yaw_deg": 135.03
+   },
+   {
+    "name": "tool_1",
+    "kind": "tool",
+    "xy_m": [
+     0.43771,
+     0.0021
+    ],
+    "yaw_deg": 121.78
+   }
+  ],
+  "ic_realised": {
+   "wheel": [
+    0.30801748042142124,
+    -0.13063865104987005
+   ],
+   "tool": [
+    -0.30548330452372735,
+    -0.1432800077955689
+   ]
+  },
+  "ic_designated_world": {
+   "wheel": [
+    0.3080200000000001,
+    -0.13063999999999992
+   ],
+   "tool": [
+    -0.3069,
+    -0.14248999999999995
+   ]
+  }
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "task": "toast",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 1,
+  "median_s_per_plan": 5.9423417339567095,
+  "instruction": "put the bread in the toaster",
+  "episode_id": "9433f81d193846bd96b6519a00563922"
+ },
+ {
+  "task": "toast",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 0,
+  "median_s_per_plan": 5.8558882240904495,
+  "instruction": "put the bread in the toaster",
+  "episode_id": "aa2387168d9943ca82ff3690e200e6f0"
+ },
+ {
+  "task": "toast",
+  "seed": 94,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 4,
+  "median_s_per_plan": 5.907012957963161,
+  "instruction": "put the bread in the toaster",
+  "episode_id": "5ffce95901db48dcbe3f0bee29724dc9"
+ }
+]

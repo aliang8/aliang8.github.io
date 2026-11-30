@@ -1,0 +1,101 @@
+[
+ {
+  "name": "realsource_train_0",
+  "setup": "realsource",
+  "split": "train",
+  "repo_id": "RealSource_Prepare_the_birthday_cake",
+  "episode": 430,
+  "start_frame": 459,
+  "slot_texts": [
+   "Prepare the birthday cake",
+   "Put the tan cupcake-shaped object beside the decorated cupcake with the right hand.",
+   "Pick up the printed card from the table with the left hand.",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.13108320836953516
+  ]
+ },
+ {
+  "name": "realsource_train_1",
+  "setup": "realsource",
+  "split": "train",
+  "repo_id": "RealSource_Place_the_hairdryer",
+  "episode": 338,
+  "start_frame": 10,
+  "slot_texts": [
+   "Place the hairdryer",
+   "Pick up the hair dryer from the left side of the sink with the left hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "realsource_train_2",
+  "setup": "realsource",
+  "split": "train",
+  "repo_id": "RealSource_Tidy_up_the_cooking_counter",
+  "episode": 1830,
+  "start_frame": 421,
+  "slot_texts": [
+   "Tidy up the cooking counter",
+   "Put the glass lid on the table to the left of the pan with the left hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.18916647591073357,
+   0.9999990000010001
+  ]
+ }
+]

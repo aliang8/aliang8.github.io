@@ -1,0 +1,70 @@
+{
+ "task": "Put the tea bag in the teapot.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:11:56-08:00",
+ "bank": {
+  "task": "Put the tea bag in the teapot.",
+  "main_object": "brown tea bag",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach tea bag (brown tea bag)",
+    "when": "The brown tea bag sits on the blue plate, nearer the {arm} arm, and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around tea bag (brown tea bag)",
+    "when": "The open {arm} gripper is above the brown tea bag on the blue plate, but the tea bag is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp tea bag (brown tea bag)",
+    "when": "The brown tea bag sits between the open {arm} fingers on the blue plate, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift tea bag from plate (brown tea bag)",
+    "when": "The {arm} gripper is closed on the brown tea bag while it is still resting on the blue plate."
+   },
+   {
+    "step": "{arm} arm: carry tea bag over teapot opening (black teapot)",
+    "when": "The {arm} gripper holds the lifted brown tea bag, and it is not centered above the opening of the black teapot yet."
+   },
+   {
+    "step": "{arm} arm: lower tea bag into teapot (brown tea bag)",
+    "when": "The held brown tea bag is centered above the white-rimmed opening of the black teapot, still above the rim."
+   },
+   {
+    "step": "{arm} arm: release tea bag into teapot (brown tea bag)",
+    "when": "The held brown tea bag is lowered at or inside the opening of the black teapot."
+   },
+   {
+    "step": "{arm} arm: withdraw gripper from teapot (black teapot)",
+    "when": "The brown tea bag is inside the black teapot and the open {arm} gripper is still at or just above the teapot opening."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to tea bag on plate (brown tea bag)",
+    "when": "The {arm} arm moved toward the black teapot with an empty gripper while the brown tea bag is still on the blue plate."
+   },
+   {
+    "step": "{arm} arm: push tea bag from rim into opening (brown tea bag)",
+    "when": "The released brown tea bag rests stuck on the rim or handle of the black teapot instead of inside the opening."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (brown tea bag)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the brown tea bag is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (brown tea bag)",
+    "when": "The brown tea bag fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the tea bag in the teapot) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

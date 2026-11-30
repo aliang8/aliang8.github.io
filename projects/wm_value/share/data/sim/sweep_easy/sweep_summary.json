@@ -1,0 +1,796 @@
+[
+ {
+  "task": "pick_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.28495374812200386,
+    -0.1920636477647758
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 57,
+  "holds": 0,
+  "rejected": 6,
+  "ticks_run": 2745,
+  "s_per_plan": 10.180477590765804,
+  "motions": "right arm: approach banana (yellow banana) \u00b7 right arm: rotate gripper across banana (yellow banana) \u00d73 \u00b7 right arm: lift banana upward (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: rotate gripper across banana (yellow banana) \u00d73 \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d73 \u00b7 right arm: rotate gripper across banana (yellow banana) \u00b7 right",
+  "video": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.6,
+  "rubric_done": [
+   "approach",
+   "lift",
+   "carry"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "success_ladder": true,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "s02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.22814913952899213,
+    -0.1849053010450214
+   ]
+  },
+  "stage": 1,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 161,
+  "ticks_run": 10980,
+  "s_per_plan": 11.079996215878054,
+  "motions": "right arm: approach banana (yellow banana) \u00b7 right arm: lower fingers around banana (yellow banana) \u00b7 right arm: rotate gripper across banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d73 \u00b7 right arm: rotate gripper across banana (yellow banana) \u00b7 right arm: open gripp",
+  "video": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed1/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "approach"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "success_ladder": false,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 2,
+  "seed": 2,
+  "ic_config": "s03",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.29388274175114,
+    -0.17687380103525205
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 109,
+  "holds": 0,
+  "rejected": 4,
+  "ticks_run": 5085,
+  "s_per_plan": 10.474826614372432,
+  "motions": "right arm: approach banana (yellow banana) \u00b7 right arm: lower fingers around banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: rotate gripper across banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d74 \u00b7 right arm: rotate ",
+  "video": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed2/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed2/ticks.npz",
+  "rubric_progress": 0.8,
+  "rubric_done": [
+   "approach",
+   "grasp",
+   "lift",
+   "carry"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "success_ladder": true,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 3,
+  "seed": 3,
+  "ic_config": "s04",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.23643717016735133,
+    -0.20916166197632385
+   ]
+  },
+  "stage": 2,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 183,
+  "ticks_run": 10980,
+  "s_per_plan": 10.794855143874884,
+  "motions": "right arm: approach banana (yellow banana) \u00d72 \u00b7 right arm: rotate gripper across banana (yellow banana) \u00d72 \u00b7 right arm: lift banana upward (yellow banana) \u00b7 right arm: pick up dropped (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: rotate gripper across banana (yellow banana) \u00d72 \u00b7 right arm: lift banana upward (yellow banana) \u00d72 \u00b7 right arm: open gripper a",
+  "video": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed3/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed3/ticks.npz",
+  "rubric_progress": 0.6,
+  "rubric_done": [
+   "approach",
+   "grasp",
+   "lift"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "success_ladder": false,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 4,
+  "seed": 4,
+  "ic_config": "s05",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.23628384717899478,
+    -0.24444671726154274
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 28,
+  "ticks_run": 10980,
+  "s_per_plan": 10.710017065051943,
+  "motions": "right arm: rotate gripper across banana (yellow banana) \u00d73 \u00b7 right arm: lift banana upward (yellow banana) \u00d72 \u00b7 right arm: open gripper and re-approach (yellow banana) \u00b7 right arm: rotate gripper across banana (yellow banana) \u00d73 \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: rotate gripper across banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00b7 right arm: ",
+  "video": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed4/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_banana_dec/ep00_seed4/ticks.npz",
+  "rubric_progress": 0.8,
+  "rubric_done": [
+   "approach",
+   "grasp",
+   "lift",
+   "carry"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "success_ladder": false,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_cube",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cube": [
+    -0.12724625187799615,
+    -0.10956364776477581
+   ]
+  },
+  "stage": 2,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 1,
+  "rejected": 49,
+  "ticks_run": 10980,
+  "s_per_plan": 10.749613534426317,
+  "motions": "left arm: approach cube (red cube) \u00b7 right arm: raise and center over cube (red cube) \u00d73 \u00b7 right arm: lift cube upward (red cube) \u00b7 right arm: open gripper and re-approach (red cube) \u00b7 right arm: grasp cube (red cube) \u00b7 right arm: open gripper and re-approach (red cube) \u00d72 \u00b7 right arm: raise and center over cube (red cube) \u00d74 \u00b7 right arm: lift cube upward (red cube) \u00b7 right arm: open gripper and r",
+  "video": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed0/ticks.npz",
+  "success_ladder": false,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_cube",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "s02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cube": [
+    -0.18405086047100788,
+    -0.10240530104502141
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 8,
+  "holds": 0,
+  "rejected": 1,
+  "ticks_run": 540,
+  "s_per_plan": 10.267822195542976,
+  "motions": "left arm: approach cube (red cube) \u00d72 \u00b7 left arm: lower fingers around cube (red cube) \u00b7 left arm: grasp cube (red cube) \u00b7 left arm: lift cube upward (red cube) \u00b7 both arms: hold still (task done) \u00b7 left arm: lift cube upward (red cube) \u00b7 right arm: open gripper and re-approach (red cube)",
+  "video": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed1/ticks.npz",
+  "success_ladder": true,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_cube",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 2,
+  "seed": 2,
+  "ic_config": "s03",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cube": [
+    -0.11831725824886005,
+    -0.09437380103525206
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 37,
+  "holds": 0,
+  "rejected": 2,
+  "ticks_run": 1845,
+  "s_per_plan": 10.294425772037357,
+  "motions": "left arm: approach cube (red cube) \u00b7 left arm: lower fingers around cube (red cube) \u00b7 left arm: grasp cube (red cube) \u00b7 left arm: open gripper and re-approach (red cube) \u00d73 \u00b7 left arm: grasp cube (red cube) \u00d720 \u00b7 left arm: lift cube upward (red cube) \u00b7 left arm: open gripper and re-approach (red cube) \u00b7 left arm: grasp cube (red cube) \u00d72 \u00b7 left arm: raise and center over cube (red cube) \u00d73 \u00b7 left ",
+  "video": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed2/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed2/ticks.npz",
+  "success_ladder": true,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_cube",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 3,
+  "seed": 3,
+  "ic_config": "s04",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cube": [
+    -0.17576282983264868,
+    -0.12666166197632386
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 98,
+  "holds": 0,
+  "rejected": 12,
+  "ticks_run": 4590,
+  "s_per_plan": 10.660195571370423,
+  "motions": "left arm: approach cube (red cube) \u00b7 right arm: lower fingers around cube (red cube) \u00b7 right arm: raise and center over cube (red cube) \u00d72 \u00b7 right arm: open gripper and re-approach (red cube) \u00b7 right arm: raise and center over cube (red cube) \u00d73 \u00b7 right arm: grasp cube (red cube) \u00b7 right arm: open gripper and re-approach (red cube) \u00d74 \u00b7 right arm: lift cube upward (red cube) \u00b7 right arm: raise and",
+  "video": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed3/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed3/ticks.npz",
+  "success_ladder": true,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "pick_cube",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 4,
+  "seed": 4,
+  "ic_config": "s05",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cube": [
+    -0.17591615282100523,
+    -0.16194671726154275
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "ticks_run": 810,
+  "s_per_plan": 10.624843735480681,
+  "motions": "left arm: approach cube (red cube) \u00b7 left arm: lower fingers around cube (red cube) \u00b7 left arm: raise and center over cube (red cube) \u00b7 left arm: grasp cube (red cube) \u00b7 left arm: lift cube upward (red cube) \u00d72 \u00b7 left arm: open gripper and re-approach (red cube) \u00b7 left arm: raise and center over cube (red cube) \u00d73 \u00b7 left arm: grasp cube (red cube) \u00d72 \u00b7 left arm: lift cube upward (red cube) \u00d72",
+  "video": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed4/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/pick_cube_dec/ep00_seed4/ticks.npz",
+  "success_ladder": true,
+  "verdict_source": "sim lift-and-hold (no fitting rubric)"
+ },
+ {
+  "task": "place_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.28495374812200386,
+    -0.1920636477647758
+   ],
+   "plate": [
+    0.034953748122003844,
+    -0.2420636477647758
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 29,
+  "holds": 1,
+  "rejected": 2,
+  "ticks_run": 1485,
+  "s_per_plan": 10.748118155170232,
+  "motions": "right arm: approach banana (yellow banana) \u00b7 right arm: lower fingers around banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: lift banana (yellow banana) \u00b7 right arm: carry banana over plate (blue plate) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00b7 right arm: withdraw from plate (blue plate) \u00b7 right arm: return to banana on table (yell",
+  "video": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 1.0,
+  "rubric_done": [
+   "grasp",
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": true,
+  "rubric_n": 4,
+  "success_ladder": true,
+  "verdict_source": "PlaceBanana rubric"
+ },
+ {
+  "task": "place_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "s02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.22814913952899213,
+    -0.1849053010450214
+   ],
+   "plate": [
+    -0.021850860471007903,
+    -0.2349053010450214
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 38,
+  "holds": 0,
+  "rejected": 3,
+  "ticks_run": 1890,
+  "s_per_plan": 10.505406633485109,
+  "motions": "right arm: approach banana (yellow banana) \u00b7 right arm: lower fingers around banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d73 \u00b7 right arm: carry banana over plate (blue plate) \u00b7 right arm: return to banana on table (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: open gripper and r",
+  "video": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed1/ticks.npz",
+  "rubric_progress": 1.0,
+  "rubric_done": [
+   "grasp",
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": true,
+  "rubric_n": 4,
+  "success_ladder": true,
+  "verdict_source": "PlaceBanana rubric"
+ },
+ {
+  "task": "place_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 2,
+  "seed": 2,
+  "ic_config": "s03",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.29388274175114,
+    -0.17687380103525205
+   ],
+   "plate": [
+    0.043882741751139945,
+    -0.22687380103525204
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 59,
+  "holds": 0,
+  "rejected": 2,
+  "ticks_run": 2835,
+  "s_per_plan": 10.68655556300655,
+  "motions": "right arm: approach banana (yellow banana) \u00d72 \u00b7 right arm: lower fingers around banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d76 \u00b7 right arm: return to banana on table (yellow banana) \u00d72 \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d710 \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00b7 right arm: rel",
+  "video": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed2/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed2/ticks.npz",
+  "rubric_progress": 1.0,
+  "rubric_done": [
+   "grasp",
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": true,
+  "rubric_n": 4,
+  "success_ladder": true,
+  "verdict_source": "PlaceBanana rubric"
+ },
+ {
+  "task": "place_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 3,
+  "seed": 3,
+  "ic_config": "s04",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.23643717016735133,
+    -0.20916166197632385
+   ],
+   "plate": [
+    -0.013562829832648692,
+    -0.25916166197632384
+   ]
+  },
+  "stage": 4,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 41,
+  "holds": 0,
+  "rejected": 2,
+  "ticks_run": 2025,
+  "s_per_plan": 10.479989496059716,
+  "motions": "right arm: approach banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d73 \u00b7 right arm: carry banana over plate (blue plate) \u00b7 right arm: return to banana on table (yellow banana) \u00d72 \u00b7 right arm: withdraw from plate (blue plate) \u00d74 \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: withdraw from plate (blue plate) \u00b7 right arm: approach banana (ye",
+  "video": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed3/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed3/ticks.npz",
+  "rubric_progress": 0.75,
+  "rubric_done": [
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "success_ladder": true,
+  "verdict_source": "PlaceBanana rubric"
+ },
+ {
+  "task": "place_banana",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 4,
+  "seed": 4,
+  "ic_config": "s05",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "banana": [
+    0.23628384717899478,
+    -0.24444671726154274
+   ],
+   "plate": [
+    -0.013716152821005238,
+    -0.2944467172615427
+   ]
+  },
+  "stage": 4,
+  "success": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 110,
+  "holds": 0,
+  "rejected": 3,
+  "ticks_run": 5130,
+  "s_per_plan": 10.512275377986953,
+  "motions": "right arm: approach banana (yellow banana) \u00d72 \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d717 \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d719 \u00b7 right arm: grasp banana (yellow banana) \u00b7 right arm: open gripper and re-approach (yellow banana) \u00d72 \u00b7 right arm: return to banana on table (yellow banana) \u00d73 \u00b7 right arm: open gripper a",
+  "video": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed4/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/place_banana_dec/ep00_seed4/ticks.npz",
+  "rubric_progress": 1.0,
+  "rubric_done": [
+   "grasp",
+   "lift",
+   "move_to_target",
+   "place_release"
+  ],
+  "rubric_success": true,
+  "rubric_n": 4,
+  "success_ladder": true,
+  "verdict_source": "PlaceBanana rubric"
+ },
+ {
+  "task": "flip_cup",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "s01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cup": [
+    0.33275374812200387,
+    -0.2505636477647758
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 90,
+  "ticks_run": 10980,
+  "s_per_plan": 10.053190471138805,
+  "motions": "right arm: approach cup (pink cup) \u00d73 \u00b7 right arm: open gripper and re-approach (pink cup) \u00d74 \u00b7 right arm: grasp side of cup (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d72 \u00b7 right arm: rotate cup upright (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d73 \u00b7 right arm: rotate cup upright (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d715 \u00b7 right a",
+  "video": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.25,
+  "rubric_done": [
+   "rotate_cup"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "success_ladder": false,
+  "verdict_source": "FlipPinkCup rubric"
+ },
+ {
+  "task": "flip_cup",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "s02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cup": [
+    0.27594913952899214,
+    -0.2434053010450214
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 171,
+  "ticks_run": 10980,
+  "s_per_plan": 10.069302222225815,
+  "motions": "right arm: approach cup (pink cup) \u00b7 right arm: withdraw from cup (pink cup) \u00d74 \u00b7 right arm: open gripper and re-approach (pink cup) \u00d757 \u00b7 right arm: rotate cup upright (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d73 \u00b7 Flip the pink cup upright. \u00b7 right arm: open gripper and re-approach (pink cup) \u00d7173",
+  "video": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed1/ticks.npz",
+  "rubric_progress": 0.25,
+  "rubric_done": [
+   "rotate_cup"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "success_ladder": false,
+  "verdict_source": "FlipPinkCup rubric"
+ },
+ {
+  "task": "flip_cup",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 2,
+  "seed": 2,
+  "ic_config": "s03",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cup": [
+    0.34168274175114,
+    -0.23537380103525204
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 35,
+  "ticks_run": 10980,
+  "s_per_plan": 9.911052107578143,
+  "motions": "right arm: approach cup (pink cup) \u00b7 right arm: withdraw from cup (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00b7 right arm: withdraw from cup (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d713 \u00b7 right arm: rotate cup upright (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d720 \u00b7 right arm: withdraw from cup (pink cup) \u00b7 right arm: open gripper and",
+  "video": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed2/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed2/ticks.npz",
+  "rubric_progress": 0.25,
+  "rubric_done": [
+   "rotate_cup"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "success_ladder": false,
+  "verdict_source": "FlipPinkCup rubric"
+ },
+ {
+  "task": "flip_cup",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 3,
+  "seed": 3,
+  "ic_config": "s04",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cup": [
+    0.28423717016735134,
+    -0.26766166197632385
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 29,
+  "ticks_run": 10980,
+  "s_per_plan": 15.411111299414188,
+  "motions": "Flip the pink cup upright. \u00d7118 \u00b7 left arm: open gripper and re-approach (pink cup) \u00d78 \u00b7 right arm: open gripper and re-approach (pink cup) \u00b7 left arm: open gripper and re-approach (pink cup) \u00d718 \u00b7 left arm: grasp side of cup (pink cup) \u00b7 left arm: open gripper and re-approach (pink cup) \u00d740 \u00b7 right arm: open gripper and re-approach (pink cup) \u00b7 left arm: open gripper and re-approach (pink cup) \u00d77",
+  "video": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed3/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed3/ticks.npz",
+  "rubric_progress": 0.25,
+  "rubric_done": [
+   "rotate_cup"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "success_ladder": false,
+  "verdict_source": "FlipPinkCup rubric"
+ },
+ {
+  "task": "flip_cup",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets v0.6.1, fixed layout + 4 cm jitter",
+  "episode": 4,
+  "seed": 4,
+  "ic_config": "s05",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "cup": [
+    0.28408384717899476,
+    -0.30294671726154276
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 240,
+  "holds": 0,
+  "rejected": 233,
+  "ticks_run": 10980,
+  "s_per_plan": 9.824006884591654,
+  "motions": "right arm: approach cup (pink cup) \u00b7 right arm: open gripper and re-approach (pink cup) \u00d7239",
+  "video": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed4/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_easy/flip_cup_dec/ep00_seed4/ticks.npz",
+  "rubric_progress": 0.25,
+  "rubric_done": [
+   "rotate_cup"
+  ],
+  "rubric_success": false,
+  "rubric_n": 4,
+  "success_ladder": false,
+  "verdict_source": "FlipPinkCup rubric"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "task": "coffee",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 4,
+  "decision_mode": true,
+  "median_s_per_plan": 12.202553957467899,
+  "instruction": "put the coffee pod in the machine",
+  "episode_id": "25cc6263127b40bd921ee7b3714e99d4",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ },
+ {
+  "task": "coffee",
+  "seed": 93,
+  "success": true,
+  "success_tick": 570,
+  "stage": 4,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "decision_mode": true,
+  "median_s_per_plan": 12.202553957467899,
+  "instruction": "put the coffee pod in the machine",
+  "episode_id": "a1f9a8343b2845c790f5addb9ccb459c",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ }
+]

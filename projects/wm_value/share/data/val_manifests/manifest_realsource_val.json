@@ -1,0 +1,101 @@
+[
+ {
+  "name": "realsource_val_0",
+  "setup": "realsource",
+  "split": "val",
+  "repo_id": "RealSource_Cook_rice_using_an_electric_rice_cooker",
+  "episode": 3,
+  "start_frame": 2744,
+  "slot_texts": [
+   "Cook rice using an electric rice cooker",
+   "Press the rice cooker's front control button with the right hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.0007499992565200015
+  ]
+ },
+ {
+  "name": "realsource_val_1",
+  "setup": "realsource",
+  "split": "val",
+  "repo_id": "RealSource_Stack_the_cups",
+  "episode": 392,
+  "start_frame": 124,
+  "slot_texts": [
+   "Stack the cups",
+   "Pick up the yellow cup from the table with the left hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9985823182206603,
+   0.9735823670624695
+  ]
+ },
+ {
+  "name": "realsource_val_2",
+  "setup": "realsource",
+  "split": "val",
+  "repo_id": "RealSource_Organize_the_pen_holder",
+  "episode": 832,
+  "start_frame": 616,
+  "slot_texts": [
+   "Organize the pen holder",
+   "Pick up the white pen from the table with the right hand.",
+   "Put the white pen into the black holder with the right hand.",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.7879991996030343
+  ]
+ }
+]

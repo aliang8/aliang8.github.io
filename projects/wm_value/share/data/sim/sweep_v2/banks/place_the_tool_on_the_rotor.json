@@ -1,0 +1,70 @@
+{
+ "task": "Place the tool on the rotor.",
+ "accepted": true,
+ "written_by": "hand (yam-data eval; Gemini free-tier bank quota exhausted)",
+ "written_at": "2026-11-21T17:49:23-08:00",
+ "bank": {
+  "task": "Place the tool on the rotor.",
+  "main_object": "crombie tool",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach tool (crombie tool)",
+    "when": "The crombie tool lies on the table and the {arm} gripper is not yet over it."
+   },
+   {
+    "step": "{arm} arm: lower fingers around tool (crombie tool)",
+    "when": "The {arm} gripper is above the crombie tool but its open fingers are not yet around the handle."
+   },
+   {
+    "step": "{arm} arm: grasp tool (crombie tool)",
+    "when": "The crombie tool handle sits between the open fingers of the {arm} gripper."
+   },
+   {
+    "step": "{arm} arm: lift tool (crombie tool)",
+    "when": "The {arm} gripper is closed on the crombie tool and the tool still rests on the table."
+   },
+   {
+    "step": "{arm} arm: carry tool over rotor (bike wheel)",
+    "when": "The {arm} arm holds the crombie tool but it is not yet above the brake rotor at the wheel hub."
+   },
+   {
+    "step": "{arm} arm: lower tool onto rotor (bike wheel)",
+    "when": "The crombie tool is held above the brake rotor and needs to be set down onto it."
+   },
+   {
+    "step": "{arm} arm: release tool (crombie tool)",
+    "when": "The crombie tool rests on the brake rotor while the {arm} gripper still holds it."
+   },
+   {
+    "step": "{arm} arm: withdraw from rotor (bike wheel)",
+    "when": "The crombie tool lies on the rotor and the {arm} gripper is open but still above the wheel."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to tool on table (crombie tool)",
+    "when": "The {arm} arm moved toward the wheel with an empty gripper while the crombie tool remains on the table."
+   },
+   {
+    "step": "{arm} arm: re-centre tool on rotor (bike wheel)",
+    "when": "The crombie tool was set down off the brake rotor, on the tyre or the table."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (crombie tool)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the crombie tool is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (crombie tool)",
+    "when": "The crombie tool fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Place the tool on the rotor) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

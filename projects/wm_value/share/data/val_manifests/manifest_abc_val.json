@@ -1,0 +1,101 @@
+[
+ {
+  "name": "abc_val_0",
+  "setup": "abc",
+  "split": "val",
+  "repo_id": "abc_130k",
+  "episode": 1005,
+  "start_frame": 1016,
+  "slot_texts": [
+   "build the wood block tower",
+   "right arm: grasp lettered cube (lettered wooden cube)",
+   "left arm: approach cube for handoff (lettered wooden cube); right arm: carry cube toward left gripper (lettered wooden cube)",
+   "left arm: grasp lettered cube (lettered wooden cube)",
+   "left arm: lower cube onto nearby table (lettered wooden cube); right arm: release cube to left gripper (lettered wooden cube)"
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   4
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9822190714537191,
+   0.40301261774124275
+  ]
+ },
+ {
+  "name": "abc_val_1",
+  "setup": "abc",
+  "split": "val",
+  "repo_id": "abc_130k",
+  "episode": 10805,
+  "start_frame": 2517,
+  "slot_texts": [
+   "fold and stack the t-shirts",
+   "right arm: grasp edge of pink shirt (folded shirt stack)",
+   "right arm: shift pink shirt and release (folded shirt stack)",
+   "left arm: move away from stack area; right arm: grasp another pink shirt edge (folded shirt stack)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9607611227693034,
+   0.04029331424774906
+  ]
+ },
+ {
+  "name": "abc_val_2",
+  "setup": "abc",
+  "split": "val",
+  "repo_id": "abc_130k",
+  "episode": 38992,
+  "start_frame": 438,
+  "slot_texts": [
+   "organize the condiment bottles",
+   "left arm: grasp jar (back-left spice jar)",
+   "left arm: lift and transport jar (back-left spice jar)",
+   "left arm: lower and align jar (back-left spice jar)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.5190446550772017,
+   0.99874968789582
+  ]
+ }
+]

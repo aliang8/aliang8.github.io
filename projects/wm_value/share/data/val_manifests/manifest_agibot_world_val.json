@@ -1,0 +1,101 @@
+[
+ {
+  "name": "agibot_world_val_0",
+  "setup": "agibot_world",
+  "split": "val",
+  "repo_id": "agibot_RichInteraction_CommercialSpaces_task_4158_422835_429495",
+  "episode": 95,
+  "start_frame": 1726,
+  "slot_texts": [
+   "Robot gripper performs random interaction with any object in field of view",
+   "left arm: grasp and lift plant (small green plant); right arm: approach plant held by left gripper (small green plant)",
+   "right arm: contact and reposition fingers around plant (small green plant)",
+   "right arm: open and realign plant grip (small green plant)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.24399974384090864,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "agibot_world_val_1",
+  "setup": "agibot_world",
+  "split": "val",
+  "repo_id": "agibot_ImitationLearning_CommercialSpaces_task_3401_366235_366995",
+  "episode": 50,
+  "start_frame": 1770,
+  "slot_texts": [
+   "Wipe the shelf with a rag with the right arm.",
+   "right arm: Wipe back and forth across the middle section (cleaning cloth)",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.03500000612719877
+  ]
+ },
+ {
+  "name": "agibot_world_val_2",
+  "setup": "agibot_world",
+  "split": "val",
+  "repo_id": "agibot_ImitationLearning_CommercialSpaces_task_3777_381367_384922",
+  "episode": 101,
+  "start_frame": 134,
+  "slot_texts": [
+   "The left arm picks up the green beverage bottle on the table.",
+   "left arm: grasp bottle (green beverage bottle)",
+   "left arm: lift bottle clear of table (green beverage bottle)",
+   "right arm: approach bag (yellow plastic bag)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.760999216589437,
+   0.9999990000010001
+  ]
+ }
+]

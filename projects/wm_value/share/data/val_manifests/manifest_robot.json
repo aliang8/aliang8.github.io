@@ -1,0 +1,1272 @@
+[
+ {
+  "name": "xarm_1024_1601_r00",
+  "setup": "xarm",
+  "run": "1024_1601-1022-put_the_yellow_cloth_into_the_large_container",
+  "request_index": 0,
+  "step": 90,
+  "t_executed_s": 1.505,
+  "model_served": "1022",
+  "prompt": "Put the yellow cloth into the large container.",
+  "latent_prompts": [
+   "reach toward cloth (yellow cloth)",
+   "reach toward cloth (yellow cloth)",
+   "reach toward cloth (yellow cloth)",
+   "reach toward cloth (yellow cloth)",
+   "reach toward cloth (yellow cloth)",
+   "reach toward cloth (yellow cloth)",
+   "grasp cloth (yellow cloth)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000001.5,
+    "end_s": 2.0,
+    "prompt": "reach toward cloth (yellow cloth)"
+   },
+   {
+    "start_s": 2.0,
+    "end_s": 3.0,
+    "prompt": "grasp cloth (yellow cloth)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 5.0,
+    "prompt": "lift and transport (yellow cloth)"
+   },
+   {
+    "start_s": 5.0,
+    "end_s": 6.0,
+    "prompt": "lower into large container (yellow cloth)"
+   },
+   {
+    "start_s": 6.0,
+    "end_s": 999998.5,
+    "prompt": "release and withdraw (yellow cloth)"
+   }
+  ],
+  "note": "clean run (no failed grasps): right arm reaches down and grasps the yellow cloth",
+  "gripper_raw": [
+   799.0,
+   794.0
+  ],
+  "served_summary": "L: d_xyz=(+0.013,-0.001,+0.002) m grip 840->730; R: d_xyz=(-0.106,+0.254,-0.089) m grip 841->630",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1024_1601_r02",
+  "setup": "xarm",
+  "run": "1024_1601-1022-put_the_yellow_cloth_into_the_large_container",
+  "request_index": 2,
+  "step": 347,
+  "t_executed_s": 5.803,
+  "model_served": "1022",
+  "prompt": "Put the yellow cloth into the large container.",
+  "latent_prompts": [
+   "right arm: lift and carry to container (yellow cloth)",
+   "right arm: lift and carry to container (yellow cloth)",
+   "right arm: lift and carry to container (yellow cloth)",
+   "right arm: lift and carry to container (yellow cloth)",
+   "right arm: lift and carry to container (yellow cloth)",
+   "right arm: lower and release in container (yellow cloth)",
+   "right arm: withdraw from container"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000005.7833333333,
+    "end_s": -1.3666666666666663,
+    "prompt": "right arm: lower onto cloth (yellow cloth)"
+   },
+   {
+    "start_s": -1.3666666666666663,
+    "end_s": -0.6666666666666661,
+    "prompt": "right arm: grasp cloth (yellow cloth)"
+   },
+   {
+    "start_s": -0.6666666666666661,
+    "end_s": 1.333333333333334,
+    "prompt": "right arm: lift and carry to container (yellow cloth)"
+   },
+   {
+    "start_s": 1.333333333333334,
+    "end_s": 2.333333333333334,
+    "prompt": "right arm: lower and release in container (yellow cloth)"
+   },
+   {
+    "start_s": 2.333333333333334,
+    "end_s": 999994.2166666667,
+    "prompt": "right arm: withdraw from container"
+   }
+  ],
+  "note": "clean run: right arm carries the yellow cloth over the large container and releases it",
+  "gripper_raw": [
+   599.0,
+   111.0
+  ],
+  "served_summary": "L: d_xyz=(-0.001,-0.001,-0.001) m grip 613->519; R: d_xyz=(+0.165,+0.194,+0.098) m grip 111->118",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1024_1601_r04",
+  "setup": "xarm",
+  "run": "1024_1601-1022-put_the_yellow_cloth_into_the_large_container",
+  "request_index": 4,
+  "step": 604,
+  "t_executed_s": 10.101,
+  "model_served": "1022",
+  "prompt": "Put the yellow cloth into the large container.",
+  "latent_prompts": [
+   "right arm: lift and withdraw from container",
+   "right arm: lift and withdraw from container",
+   "right arm: lift and withdraw from container",
+   "right arm: lift and withdraw from container",
+   "right arm: retract to start pose",
+   "right arm: retract to start pose",
+   "right arm: retract to start pose"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000010.0666666667,
+    "end_s": -1.1999999999999993,
+    "prompt": "right arm: lower into container (yellow cloth)"
+   },
+   {
+    "start_s": -1.1999999999999993,
+    "end_s": -0.5999999999999996,
+    "prompt": "right arm: open gripper to release (yellow cloth)"
+   },
+   {
+    "start_s": -0.5999999999999996,
+    "end_s": 0.9000000000000004,
+    "prompt": "right arm: lift and withdraw from container"
+   },
+   {
+    "start_s": 0.9000000000000004,
+    "end_s": 999989.9333333333,
+    "prompt": "right arm: retract to start pose"
+   }
+  ],
+  "note": "clean run: cloth lies in the large container; both arms withdraw",
+  "gripper_raw": [
+   298.0,
+   771.0
+  ],
+  "served_summary": "L: d_xyz=(-0.065,-0.080,+0.110) m grip 336->244; R: d_xyz=(-0.161,-0.037,+0.235) m grip 817->724",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1029_1641_r05",
+  "setup": "xarm",
+  "run": "1029_1641-1022-fold_the_blue_shirt_in_half_from_bottom_to_top",
+  "request_index": 5,
+  "step": 936,
+  "t_executed_s": 15.723,
+  "model_served": "1022",
+  "prompt": "Fold the blue shirt in half from bottom to top.",
+  "latent_prompts": [
+   "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)",
+   "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)",
+   "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)",
+   "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)",
+   "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)",
+   "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)",
+   "both arms: lower fingers around hem corners (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000015.6,
+    "end_s": 2.0000000000000018,
+    "prompt": "left arm: approach bottom-left hem corner (blue shirt); right arm: open gripper and approach bottom-right hem corner (blue shirt)"
+   },
+   {
+    "start_s": 2.0000000000000018,
+    "end_s": 3.5000000000000018,
+    "prompt": "both arms: lower fingers around hem corners (blue shirt)"
+   },
+   {
+    "start_s": 3.5000000000000018,
+    "end_s": 4.500000000000002,
+    "prompt": "both arms: grasp bottom hem corners (blue shirt)"
+   },
+   {
+    "start_s": 4.500000000000002,
+    "end_s": 6.000000000000002,
+    "prompt": "both arms: lift hem corners (blue shirt)"
+   },
+   {
+    "start_s": 6.000000000000002,
+    "end_s": 999984.4,
+    "prompt": "both arms: carry hem toward collar (blue shirt)"
+   }
+  ],
+  "note": "left gripper closes on bare table beside the hem; right gripper already closed on bare table; arms barely move",
+  "gripper_raw": [
+   388.0,
+   90.0
+  ],
+  "served_summary": "L: d_xyz=(-0.017,+0.020,-0.028) m grip 411->138; R: d_xyz=(-0.014,+0.006,-0.031) m grip 95->90",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1029_1641_r08",
+  "setup": "xarm",
+  "run": "1029_1641-1022-fold_the_blue_shirt_in_half_from_bottom_to_top",
+  "request_index": 8,
+  "step": 1476,
+  "t_executed_s": 24.769,
+  "model_served": "1022",
+  "prompt": "Fold the blue shirt in half from bottom to top.",
+  "latent_prompts": [
+   "both arms: open grippers wide (blue shirt hem)",
+   "both arms: open grippers wide (blue shirt hem)",
+   "both arms: open grippers wide (blue shirt hem)",
+   "both arms: open grippers wide (blue shirt hem)",
+   "both arms: approach bottom hem corners (blue shirt)",
+   "both arms: approach bottom hem corners (blue shirt)",
+   "both arms: approach bottom hem corners (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000024.6,
+    "end_s": 1.0,
+    "prompt": "both arms: open grippers wide (blue shirt hem)"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 3.0,
+    "prompt": "both arms: approach bottom hem corners (blue shirt)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.5,
+    "prompt": "both arms: pinch grasp hem corners (blue shirt)"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 7.5,
+    "prompt": "both arms: lift hem and fold upward (blue shirt)"
+   },
+   {
+    "start_s": 7.5,
+    "end_s": 9.0,
+    "prompt": "both arms: lay hem on shoulders (blue shirt)"
+   },
+   {
+    "start_s": 9.0,
+    "end_s": 999975.4,
+    "prompt": "both arms: release and withdraw (blue shirt)"
+   }
+  ],
+  "note": "both grippers closed on bare table beside the hem; left gripper slowly reopens",
+  "gripper_raw": [
+   157.0,
+   90.0
+  ],
+  "served_summary": "L: d_xyz=(+0.002,-0.012,-0.007) m grip 169->262; R: d_xyz=(-0.013,-0.007,-0.008) m grip 91->94",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1029_1641_r12",
+  "setup": "xarm",
+  "run": "1029_1641-1022-fold_the_blue_shirt_in_half_from_bottom_to_top",
+  "request_index": 12,
+  "step": 2196,
+  "t_executed_s": 36.825,
+  "model_served": "1022",
+  "prompt": "Fold the blue shirt in half from bottom to top.",
+  "latent_prompts": [
+   "both arms: open grippers (blue shirt hem)",
+   "both arms: open grippers (blue shirt hem)",
+   "both arms: open grippers (blue shirt hem)",
+   "both arms: open grippers (blue shirt hem)",
+   "both arms: advance fingers under hem (blue shirt)",
+   "both arms: advance fingers under hem (blue shirt)",
+   "both arms: advance fingers under hem (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000036.6,
+    "end_s": 1.0,
+    "prompt": "both arms: open grippers (blue shirt hem)"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 3.0,
+    "prompt": "both arms: advance fingers under hem (blue shirt)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.5,
+    "prompt": "both arms: grasp bottom hem (blue shirt)"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 6.0,
+    "prompt": "both arms: lift hem upward (blue shirt)"
+   },
+   {
+    "start_s": 6.0,
+    "end_s": 999963.4,
+    "prompt": "both arms: carry hem toward collar (blue shirt)"
+   }
+  ],
+  "note": "both grippers closed on bare table beside the hem near the end of the episode; arms barely move",
+  "gripper_raw": [
+   108.0,
+   120.0
+  ],
+  "served_summary": "L: d_xyz=(-0.002,-0.001,+0.000) m grip 108->173; R: d_xyz=(+0.015,-0.006,+0.003) m grip 117->261",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2142_r04",
+  "setup": "xarm",
+  "run": "1102_2142-1101-fold_the_shirt_in_half_bottom_to_top",
+  "request_index": 4,
+  "step": 669,
+  "t_executed_s": 11.238,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000011.15,
+    "end_s": 1.5,
+    "prompt": "both arms: lift hem corners (blue shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 4.5,
+    "prompt": "both arms: carry hem toward collar (blue shirt)"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 5.999999999999998,
+    "prompt": "both arms: lower hem onto collar (blue shirt)"
+   },
+   {
+    "start_s": 5.999999999999998,
+    "end_s": 999988.85,
+    "prompt": "both arms: release hem corners (blue shirt)"
+   }
+  ],
+  "note": "both grippers closed on nothing beside the hem; arms lift and carry toward the collar empty-handed, shirt stays flat",
+  "gripper_raw": [
+   85.0,
+   88.0
+  ],
+  "served_summary": "L: d_xyz=(+0.085,-0.003,+0.066) m grip 87->83; R: d_xyz=(+0.095,+0.004,+0.067) m grip 89->89",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2142_r05",
+  "setup": "xarm",
+  "run": "1102_2142-1101-fold_the_shirt_in_half_bottom_to_top",
+  "request_index": 5,
+  "step": 769,
+  "t_executed_s": 12.915,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: lower hem onto shoulders (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000012.8166666667,
+    "end_s": 2.5,
+    "prompt": "both arms: carry hem toward collar (blue shirt)"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 4.0,
+    "prompt": "both arms: lower hem onto shoulders (blue shirt)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 5.0,
+    "prompt": "both arms: release hem corners (blue shirt)"
+   },
+   {
+    "start_s": 5.0,
+    "end_s": 999987.1833333333,
+    "prompt": "both arms: withdraw up from shirt (blue shirt)"
+   }
+  ],
+  "note": "grippers still closed on nothing; left arm keeps carrying an empty grip over the shirt, right arm lowers back",
+  "gripper_raw": [
+   84.0,
+   88.0
+  ],
+  "served_summary": "L: d_xyz=(+0.091,-0.004,+0.055) m grip 85->83; R: d_xyz=(-0.011,-0.037,-0.028) m grip 88->90",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2142_r06",
+  "setup": "xarm",
+  "run": "1102_2142-1101-fold_the_shirt_in_half_bottom_to_top",
+  "request_index": 6,
+  "step": 870,
+  "t_executed_s": 14.608,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "both arms: open and approach bottom hem corners (blue shirt)",
+   "both arms: open and approach bottom hem corners (blue shirt)",
+   "both arms: open and approach bottom hem corners (blue shirt)",
+   "both arms: open and approach bottom hem corners (blue shirt)",
+   "both arms: open and approach bottom hem corners (blue shirt)",
+   "both arms: open and approach bottom hem corners (blue shirt)",
+   "both arms: lower and pinch hem corners (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000014.5,
+    "end_s": 2.5,
+    "prompt": "both arms: open and approach bottom hem corners (blue shirt)"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 4.0,
+    "prompt": "both arms: lower and pinch hem corners (blue shirt)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 7.0,
+    "prompt": "both arms: lift hem and fold toward collar (blue shirt)"
+   },
+   {
+    "start_s": 7.0,
+    "end_s": 8.0,
+    "prompt": "both arms: lower hem onto shoulders (blue shirt)"
+   },
+   {
+    "start_s": 8.0,
+    "end_s": 999985.5,
+    "prompt": "both arms: release hem and withdraw (blue shirt)"
+   }
+  ],
+  "note": "grippers still closed on nothing; arms come back down toward the hem",
+  "gripper_raw": [
+   83.0,
+   90.0
+  ],
+  "served_summary": "L: d_xyz=(-0.068,+0.006,-0.060) m grip 84->82; R: d_xyz=(-0.092,+0.024,-0.051) m grip 88->90",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2142_r12",
+  "setup": "xarm",
+  "run": "1102_2142-1101-fold_the_shirt_in_half_bottom_to_top",
+  "request_index": 12,
+  "step": 1651,
+  "t_executed_s": 27.797,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: lift hem corners (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000027.5166666667,
+    "end_s": 1.5,
+    "prompt": "both arms: lift hem corners (blue shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 4.0,
+    "prompt": "both arms: carry hem toward collar (blue shirt)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 5.5,
+    "prompt": "both arms: lower hem near shoulders (blue shirt)"
+   },
+   {
+    "start_s": 5.5,
+    "end_s": 999972.4833333333,
+    "prompt": "both arms: release hem corners (blue shirt)"
+   }
+  ],
+  "note": "regrasp works: both grippers hold the hem and lift it toward the collar",
+  "gripper_raw": [
+   89.0,
+   91.0
+  ],
+  "served_summary": "L: d_xyz=(+0.059,-0.041,+0.043) m grip 90->83; R: d_xyz=(+0.093,-0.011,+0.072) m grip 94->95",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2142_r16",
+  "setup": "xarm",
+  "run": "1102_2142-1101-fold_the_shirt_in_half_bottom_to_top",
+  "request_index": 16,
+  "step": 2065,
+  "t_executed_s": 34.783,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "both arms: lift grippers off (folded shirt)",
+   "both arms: lift grippers off (folded shirt)",
+   "both arms: lift grippers off (folded shirt)",
+   "both arms: lift grippers off (folded shirt)",
+   "both arms: lift grippers off (folded shirt)",
+   "both arms: withdraw away from (folded shirt)",
+   "both arms: withdraw away from (folded shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000034.4166666666,
+    "end_s": 1.5,
+    "prompt": "both arms: lift grippers off (folded shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 999965.5833333334,
+    "prompt": "both arms: withdraw away from (folded shirt)"
+   }
+  ],
+  "note": "fold done: grippers already open, arms withdraw from the folded shirt (episode ends 1.7 s in; 18 valid future frames)",
+  "gripper_raw": [
+   829.0,
+   678.0
+  ],
+  "served_summary": "L: d_xyz=(-0.005,+0.156,+0.031) m grip 835->746; R: d_xyz=(+0.050,-0.163,+0.060) m grip 688->619",
+  "valid_future_frames": 18
+ },
+ {
+  "name": "xarm_1102_2348_r04",
+  "setup": "xarm",
+  "run": "1102_2348-1101-fold_the_shirt_bottom_to_top",
+  "request_index": 4,
+  "step": 674,
+  "t_executed_s": 13.024,
+  "model_served": "1101",
+  "prompt": "Fold the shirt bottom to top.",
+  "latent_prompts": [
+   "left arm: finish releasing hem (blue shirt); right arm: open gripper releasing hem (blue shirt)",
+   "left arm: finish releasing hem (blue shirt); right arm: open gripper releasing hem (blue shirt)",
+   "left arm: finish releasing hem (blue shirt); right arm: open gripper releasing hem (blue shirt)",
+   "left arm: finish releasing hem (blue shirt); right arm: open gripper releasing hem (blue shirt)",
+   "both arms: lift up off folded shirt (blue shirt)",
+   "both arms: lift up off folded shirt (blue shirt)",
+   "both arms: withdraw away from shirt (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000011.2333333333,
+    "end_s": 1.0,
+    "prompt": "left arm: finish releasing hem (blue shirt); right arm: open gripper releasing hem (blue shirt)"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 2.5,
+    "prompt": "both arms: lift up off folded shirt (blue shirt)"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 999988.7666666667,
+    "prompt": "both arms: withdraw away from shirt (blue shirt)"
+   }
+  ],
+  "note": "left gripper closes on nothing at the hem (right already closed, empty); both arms lift away from the flat shirt",
+  "gripper_raw": [
+   377.0,
+   95.0
+  ],
+  "served_summary": "L: d_xyz=(+0.070,-0.021,+0.064) m grip 380->81; R: d_xyz=(+0.142,-0.025,+0.091) m grip 97->93",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2348_r05",
+  "setup": "xarm",
+  "run": "1102_2348-1101-fold_the_shirt_bottom_to_top",
+  "request_index": 5,
+  "step": 781,
+  "t_executed_s": 14.827,
+  "model_served": "1101",
+  "prompt": "Fold the shirt bottom to top.",
+  "latent_prompts": [
+   "both arms: open grippers and lift slightly (shirt bottom hem)",
+   "both arms: open grippers and lift slightly (shirt bottom hem)",
+   "both arms: open grippers and lift slightly (shirt bottom hem)",
+   "both arms: open grippers and lift slightly (shirt bottom hem)",
+   "both arms: approach bottom hem corners (shirt bottom hem)",
+   "both arms: approach bottom hem corners (shirt bottom hem)",
+   "both arms: approach bottom hem corners (shirt bottom hem)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000013.0166666667,
+    "end_s": 1.0,
+    "prompt": "both arms: open grippers and lift slightly (shirt bottom hem)"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 2.9999999999999982,
+    "prompt": "both arms: approach bottom hem corners (shirt bottom hem)"
+   },
+   {
+    "start_s": 2.9999999999999982,
+    "end_s": 4.499999999999998,
+    "prompt": "both arms: lower fingers around hem edge (shirt bottom hem)"
+   },
+   {
+    "start_s": 4.499999999999998,
+    "end_s": 5.499999999999998,
+    "prompt": "both arms: grasp hem corners (shirt bottom hem)"
+   },
+   {
+    "start_s": 5.499999999999998,
+    "end_s": 8.499999999999998,
+    "prompt": "both arms: lift and fold hem toward collar (shirt bottom hem)"
+   },
+   {
+    "start_s": 8.499999999999998,
+    "end_s": 999986.9833333333,
+    "prompt": "both arms: lower and release hem at top (shirt bottom hem)"
+   }
+  ],
+  "note": "grippers that closed on nothing reopen above the flat shirt",
+  "gripper_raw": [
+   85.0,
+   90.0
+  ],
+  "served_summary": "L: d_xyz=(+0.016,-0.012,+0.009) m grip 86->524; R: d_xyz=(+0.004,-0.008,+0.003) m grip 92->729",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1102_2348_r16",
+  "setup": "xarm",
+  "run": "1102_2348-1101-fold_the_shirt_bottom_to_top",
+  "request_index": 16,
+  "step": 2289,
+  "t_executed_s": 40.319,
+  "model_served": "1101",
+  "prompt": "Fold the shirt bottom to top.",
+  "latent_prompts": [
+   "both arms: open grippers and lower (blue shirt bottom hem)",
+   "both arms: open grippers and lower (blue shirt bottom hem)",
+   "both arms: open grippers and lower (blue shirt bottom hem)",
+   "both arms: open grippers and lower (blue shirt bottom hem)",
+   "both arms: open grippers and lower (blue shirt bottom hem)",
+   "both arms: approach under hem edge (blue shirt bottom hem)",
+   "both arms: approach under hem edge (blue shirt bottom hem)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000038.15,
+    "end_s": 1.5,
+    "prompt": "both arms: open grippers and lower (blue shirt bottom hem)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 3.5,
+    "prompt": "both arms: approach under hem edge (blue shirt bottom hem)"
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 5.0,
+    "prompt": "both arms: grasp hem corners (blue shirt bottom hem)"
+   },
+   {
+    "start_s": 5.0,
+    "end_s": 999961.85,
+    "prompt": "both arms: lift hem upward (blue shirt bottom hem)"
+   }
+  ],
+  "note": "grippers closed on nothing reopen while the arms move (episode ends 1.9 s in; 20 valid future frames)",
+  "gripper_raw": [
+   89.0,
+   90.0
+  ],
+  "served_summary": "L: d_xyz=(-0.019,+0.045,-0.000) m grip 90->592; R: d_xyz=(+0.097,-0.056,+0.065) m grip 92->559",
+  "valid_future_frames": 20
+ },
+ {
+  "name": "xarm_1103_0013_r08",
+  "setup": "xarm",
+  "run": "1103_0013-1101-fold_the_shirt_bottom_to_top",
+  "request_index": 8,
+  "step": 1139,
+  "t_executed_s": 19.668,
+  "model_served": "1101",
+  "prompt": "Fold the shirt bottom to top.",
+  "latent_prompts": [
+   "both arms: lift hem upward (blue shirt)",
+   "both arms: lift hem upward (blue shirt)",
+   "both arms: lift hem upward (blue shirt)",
+   "both arms: lift hem upward (blue shirt)",
+   "both arms: lift hem upward (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)",
+   "both arms: carry hem toward collar (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000018.9833333333,
+    "end_s": 1.5,
+    "prompt": "both arms: lift hem upward (blue shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 4.5,
+    "prompt": "both arms: carry hem toward collar (blue shirt)"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 6.0,
+    "prompt": "both arms: lower hem near collar (blue shirt)"
+   },
+   {
+    "start_s": 6.0,
+    "end_s": 999981.0166666667,
+    "prompt": "both arms: release hem (blue shirt)"
+   }
+  ],
+  "note": "left gripper closed but empty; both arms lift ~15 cm, only the right gripper carries the hem",
+  "gripper_raw": [
+   90.0,
+   99.0
+  ],
+  "served_summary": "L: d_xyz=(+0.138,+0.032,+0.151) m grip 91->84; R: d_xyz=(+0.109,-0.101,+0.125) m grip 103->91",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "xarm_1103_0013_r09",
+  "setup": "xarm",
+  "run": "1103_0013-1101-fold_the_shirt_bottom_to_top",
+  "request_index": 9,
+  "step": 1246,
+  "t_executed_s": 21.524,
+  "model_served": "1101",
+  "prompt": "Fold the shirt bottom to top.",
+  "latent_prompts": [
+   "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)",
+   "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)",
+   "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)",
+   "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)",
+   "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)",
+   "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)",
+   "left arm: lower fingers around left hem corner (blue shirt); right arm: hold hem corner (blue shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000020.7666666667,
+    "end_s": 2.0,
+    "prompt": "left arm: open gripper and return to left hem corner (blue shirt); right arm: hold hem corner raised (blue shirt)"
+   },
+   {
+    "start_s": 2.0,
+    "end_s": 3.0,
+    "prompt": "left arm: lower fingers around left hem corner (blue shirt); right arm: hold hem corner (blue shirt)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.0,
+    "prompt": "left arm: grasp left hem corner (blue shirt); right arm: hold hem corner (blue shirt)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 999979.2333333333,
+    "prompt": "both arms: lift hem and fold toward collar (blue shirt)"
+   }
+  ],
+  "note": "left gripper empty; left arm moves over and reopens to regrasp while the right holds the hem",
+  "gripper_raw": [
+   86.0,
+   95.0
+  ],
+  "served_summary": "L: d_xyz=(+0.164,-0.006,-0.021) m grip 89->382; R: d_xyz=(+0.015,+0.005,+0.002) m grip 96->88",
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1103_1528_r03",
+  "setup": "yam",
+  "run": "1103_1528-1101",
+  "request_index": 3,
+  "step": 1676,
+  "t_executed_s": 8.967,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "left arm: open and reach forward to bottom hem (white shirt); right arm: hold hem (white shirt)",
+   "left arm: open and reach forward to bottom hem (white shirt); right arm: hold hem (white shirt)",
+   "left arm: open and reach forward to bottom hem (white shirt); right arm: hold hem (white shirt)",
+   "left arm: open and reach forward to bottom hem (white shirt); right arm: hold hem (white shirt)",
+   "left arm: open and reach forward to bottom hem (white shirt); right arm: hold hem (white shirt)",
+   "left arm: grasp bottom hem edge (white shirt); right arm: hold hem (white shirt)",
+   "both arms: lift bottom hem (white shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000013.241332531,
+    "end_s": 1.5,
+    "prompt": "left arm: open and reach forward to bottom hem (white shirt); right arm: hold hem (white shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 2.5,
+    "prompt": "left arm: grasp bottom hem edge (white shirt); right arm: hold hem (white shirt)"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 4.0,
+    "prompt": "both arms: lift bottom hem (white shirt)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 999986.758667469,
+    "prompt": "both arms: fold hem toward collar (white shirt)"
+   }
+  ],
+  "note": "left gripper closed on nothing while the right holds the hem; left arm moves over the hem",
+  "trajectory": 1,
+  "chunk": 3,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1103_1528_r05",
+  "setup": "yam",
+  "run": "1103_1528-1101",
+  "request_index": 5,
+  "step": 2225,
+  "t_executed_s": 14.9,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: lower and grasp left hem corner (white shirt); right arm: keep holding right hem corner (white shirt)",
+   "both arms: lift bottom hem corners (white shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000019.7741146088,
+    "end_s": 1.5,
+    "prompt": "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 2.6999999999999993,
+    "prompt": "left arm: lower and grasp left hem corner (white shirt); right arm: keep holding right hem corner (white shirt)"
+   },
+   {
+    "start_s": 2.6999999999999993,
+    "end_s": 3.8999999999999986,
+    "prompt": "both arms: lift bottom hem corners (white shirt)"
+   },
+   {
+    "start_s": 3.8999999999999986,
+    "end_s": 999980.2258853912,
+    "prompt": "both arms: carry hem forward toward collar (white shirt)"
+   }
+  ],
+  "note": "left gripper still closed on nothing while the right holds the hem",
+  "trajectory": 1,
+  "chunk": 5,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1103_1528_r06",
+  "setup": "yam",
+  "run": "1103_1528-1101",
+  "request_index": 6,
+  "step": 2498,
+  "t_executed_s": 17.867,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: lower and grasp left hem corner (white shirt); right arm: hold right hem corner (white shirt)",
+   "left arm: lower and grasp left hem corner (white shirt); right arm: hold right hem corner (white shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000023.0386044979,
+    "end_s": 1.5,
+    "prompt": "left arm: open and realign over left hem corner (white shirt); right arm: hold right hem corner (white shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 3.0,
+    "prompt": "left arm: lower and grasp left hem corner (white shirt); right arm: hold right hem corner (white shirt)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.5,
+    "prompt": "both arms: lift bottom hem (white shirt)"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 999976.9613955021,
+    "prompt": "both arms: carry hem toward collar (white shirt)"
+   }
+  ],
+  "note": "left gripper still closed on nothing; it starts to reopen at the end of the future",
+  "trajectory": 1,
+  "chunk": 6,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1103_1528_r09",
+  "setup": "yam",
+  "run": "1103_1528-1101",
+  "request_index": 9,
+  "step": 3320,
+  "t_executed_s": 26.833,
+  "model_served": "1101",
+  "prompt": "Fold the shirt in half bottom to top.",
+  "latent_prompts": [
+   "both arms: lower hem onto collar line (light-blue shirt)",
+   "both arms: lower hem onto collar line (light-blue shirt)",
+   "both arms: lower hem onto collar line (light-blue shirt)",
+   "both arms: lower hem onto collar line (light-blue shirt)",
+   "both arms: lower hem onto collar line (light-blue shirt)",
+   "both arms: release hem (light-blue shirt)",
+   "both arms: withdraw grippers upward away from shirt"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000033.003888607,
+    "end_s": 1.5,
+    "prompt": "both arms: lower hem onto collar line (light-blue shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 2.5,
+    "prompt": "both arms: release hem (light-blue shirt)"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 999966.996111393,
+    "prompt": "both arms: withdraw grippers upward away from shirt"
+   }
+  ],
+  "note": "near completion: hem laid over the collar, grippers release and lift away (trial ends 2.9 s in; 31 valid future frames)",
+  "trajectory": 1,
+  "chunk": 9,
+  "valid_future_frames": 31
+ },
+ {
+  "name": "yam_1103_1513_r20",
+  "setup": "yam",
+  "run": "1103_1513-1101",
+  "request_index": 20,
+  "step": 8575,
+  "t_executed_s": 4.467,
+  "model_served": "1101",
+  "prompt": "Fold the shirt vertically by lifting the bottom edge and bringing it to the top.",
+  "latent_prompts": [
+   "left arm: open and shift onto hem (light-blue shirt bottom-left corner); right arm: lower onto hem (light-blue shirt bottom-right corner)",
+   "left arm: open and shift onto hem (light-blue shirt bottom-left corner); right arm: lower onto hem (light-blue shirt bottom-right corner)",
+   "left arm: open and shift onto hem (light-blue shirt bottom-left corner); right arm: lower onto hem (light-blue shirt bottom-right corner)",
+   "left arm: open and shift onto hem (light-blue shirt bottom-left corner); right arm: lower onto hem (light-blue shirt bottom-right corner)",
+   "left arm: open and shift onto hem (light-blue shirt bottom-left corner); right arm: lower onto hem (light-blue shirt bottom-right corner)",
+   "both arms: pinch hem corners (light-blue shirt bottom edge)",
+   "both arms: pinch hem corners (light-blue shirt bottom edge)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000058.8698897362,
+    "end_s": 1.5,
+    "prompt": "left arm: open and shift onto hem (light-blue shirt bottom-left corner); right arm: lower onto hem (light-blue shirt bottom-right corner)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 3.0,
+    "prompt": "both arms: pinch hem corners (light-blue shirt bottom edge)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.0,
+    "prompt": "both arms: lift hem off table (light-blue shirt bottom edge)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 999941.1301102638,
+    "prompt": "both arms: carry hem toward collar (light-blue shirt bottom edge)"
+   }
+  ],
+  "note": "shirt fold: arms open and settle onto the hem corners",
+  "trajectory": 2,
+  "chunk": 3,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1103_1513_r26",
+  "setup": "yam",
+  "run": "1103_1513-1101",
+  "request_index": 26,
+  "step": 9936,
+  "t_executed_s": 13.4,
+  "model_served": "1101",
+  "prompt": "Fold the shirt vertically by lifting the bottom edge and bringing it to the top.",
+  "latent_prompts": [
+   "both arms: lower fingers onto hem corners (white shirt)",
+   "both arms: lower fingers onto hem corners (white shirt)",
+   "both arms: lower fingers onto hem corners (white shirt)",
+   "both arms: lower fingers onto hem corners (white shirt)",
+   "both arms: lower fingers onto hem corners (white shirt)",
+   "both arms: pinch bottom hem corners (white shirt)",
+   "both arms: lift hem off table (white shirt)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000069.3053205013,
+    "end_s": 1.5,
+    "prompt": "both arms: lower fingers onto hem corners (white shirt)"
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 2.5,
+    "prompt": "both arms: pinch bottom hem corners (white shirt)"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 4.0,
+    "prompt": "both arms: lift hem off table (white shirt)"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 999930.6946794987,
+    "prompt": "both arms: carry hem toward collar (white shirt)"
+   }
+  ],
+  "note": "shirt fold: grippers close on the hem corners and lift the hem",
+  "trajectory": 2,
+  "chunk": 9,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1103_1513_r32",
+  "setup": "yam",
+  "run": "1103_1513-1101",
+  "request_index": 32,
+  "step": 11257,
+  "t_executed_s": 20.833,
+  "model_served": "1101",
+  "prompt": "Fold the shirt vertically by lifting the bottom edge and bringing it to the top.",
+  "latent_prompts": [
+   "left arm: release hem corner (light-blue shirt); right arm: lift off fold (light-blue shirt)",
+   "left arm: release hem corner (light-blue shirt); right arm: lift off fold (light-blue shirt)",
+   "left arm: release hem corner (light-blue shirt); right arm: lift off fold (light-blue shirt)",
+   "left arm: release hem corner (light-blue shirt); right arm: lift off fold (light-blue shirt)",
+   "left arm: lift gripper off fold (light-blue shirt); right arm: withdraw toward home",
+   "left arm: lift gripper off fold (light-blue shirt); right arm: withdraw toward home",
+   "both arms: withdraw from folded shirt"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000077.9748060703,
+    "end_s": 1.0,
+    "prompt": "left arm: release hem corner (light-blue shirt); right arm: lift off fold (light-blue shirt)"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 2.5,
+    "prompt": "left arm: lift gripper off fold (light-blue shirt); right arm: withdraw toward home"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 999922.0251939297,
+    "prompt": "both arms: withdraw from folded shirt"
+   }
+  ],
+  "note": "shirt fold done: hem laid over the top edge; grippers release and lift away (31 valid future frames)",
+  "trajectory": 2,
+  "chunk": 14,
+  "valid_future_frames": 31
+ },
+ {
+  "name": "yam_1111_1558_r03",
+  "setup": "yam",
+  "run": "1111_1558-coarse",
+  "request_index": 3,
+  "step": 4008,
+  "t_executed_s": 4.5,
+  "model_served": "coarse",
+  "prompt": "Fold the right sleeve inward.",
+  "latent_prompts": [
+   "Fold the right sleeve inward.",
+   "Fold the right sleeve inward.",
+   "Fold the right sleeve inward.",
+   "Fold the right sleeve inward.",
+   "Fold the right sleeve inward.",
+   "Fold the right sleeve inward.",
+   "Fold the right sleeve inward."
+  ],
+  "served_prompt_schedule": null,
+  "note": "right sleeve fold: right gripper holds the sleeve and folds it inward [no served schedule: latent_text_slots all 0, served prompt on all latents]",
+  "trajectory": 1,
+  "chunk": 3,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1111_1558_r14",
+  "setup": "yam",
+  "run": "1111_1558-coarse",
+  "request_index": 14,
+  "step": 5938,
+  "t_executed_s": 19.5,
+  "model_served": "coarse",
+  "prompt": "Fold the lower half of the shirt upward.",
+  "latent_prompts": [
+   "Fold the lower half of the shirt upward.",
+   "Fold the lower half of the shirt upward.",
+   "Fold the lower half of the shirt upward.",
+   "Fold the lower half of the shirt upward.",
+   "Fold the lower half of the shirt upward.",
+   "Fold the lower half of the shirt upward.",
+   "Fold the lower half of the shirt upward."
+  ],
+  "served_prompt_schedule": null,
+  "note": "lower half upward: both grippers close on the lower hem [no served schedule: latent_text_slots all 0, served prompt on all latents]",
+  "trajectory": 1,
+  "chunk": 13,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1111_1558_r54",
+  "setup": "yam",
+  "run": "1111_1558-coarse",
+  "request_index": 54,
+  "step": 19161,
+  "t_executed_s": 7.5,
+  "model_served": "coarse",
+  "prompt": "Pick up the cup with the right gripper and transfer it to the left gripper.",
+  "latent_prompts": [
+   "Pick up the cup with the right gripper and transfer it to the left gripper.",
+   "Pick up the cup with the right gripper and transfer it to the left gripper.",
+   "Pick up the cup with the right gripper and transfer it to the left gripper.",
+   "Pick up the cup with the right gripper and transfer it to the left gripper.",
+   "Pick up the cup with the right gripper and transfer it to the left gripper.",
+   "Pick up the cup with the right gripper and transfer it to the left gripper.",
+   "Pick up the cup with the right gripper and transfer it to the left gripper."
+  ],
+  "served_prompt_schedule": null,
+  "note": "cup transfer: right gripper holds the cup out, left gripper closes on it [no served schedule: latent_text_slots all 0, served prompt on all latents]",
+  "trajectory": 4,
+  "chunk": 5,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1030_1420_r07",
+  "setup": "yam",
+  "run": "1030_1420-1022",
+  "request_index": 7,
+  "step": 5291,
+  "t_executed_s": 10.5,
+  "model_served": "1022",
+  "prompt": "Stack the right cup onto the left.",
+  "latent_prompts": [
+   "right arm: open gripper and back off (right wooden cup)",
+   "right arm: open gripper and back off (right wooden cup)",
+   "right arm: open gripper and back off (right wooden cup)",
+   "right arm: open gripper and back off (right wooden cup)",
+   "right arm: realign over cup rim (right wooden cup)",
+   "right arm: realign over cup rim (right wooden cup)",
+   "right arm: realign over cup rim (right wooden cup)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000091.6157815456,
+    "end_s": 1.0,
+    "prompt": "right arm: open gripper and back off (right wooden cup)"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 3.0,
+    "prompt": "right arm: realign over cup rim (right wooden cup)"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.5,
+    "prompt": "right arm: lower fingers around rim (right wooden cup)"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 5.5,
+    "prompt": "right arm: grasp cup rim (right wooden cup)"
+   },
+   {
+    "start_s": 5.5,
+    "end_s": 999908.3842184544,
+    "prompt": "right arm: lift and carry over left cup (right wooden cup)"
+   }
+  ],
+  "note": "stack cups: right gripper opens and backs off the cup after a failed grasp, then re-approaches",
+  "trajectory": 1,
+  "chunk": 7,
+  "valid_future_frames": 32
+ },
+ {
+  "name": "yam_1030_1420_r13",
+  "setup": "yam",
+  "run": "1030_1420-1022",
+  "request_index": 13,
+  "step": 9008,
+  "t_executed_s": 19.367,
+  "model_served": "1022",
+  "prompt": "Stack the right cup onto the left.",
+  "latent_prompts": [
+   "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)",
+   "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)",
+   "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)",
+   "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)",
+   "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)",
+   "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)",
+   "left arm: grasp cup body (left cup); right arm: hold cup aside (right cup)"
+  ],
+  "served_prompt_schedule": [
+   {
+    "start_s": -1000183.2054007053,
+    "end_s": 2.0,
+    "prompt": "left arm: approach tipped cup (left cup); right arm: lift cup clear (right cup)"
+   },
+   {
+    "start_s": 2.0,
+    "end_s": 3.5,
+    "prompt": "left arm: grasp cup body (left cup); right arm: hold cup aside (right cup)"
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 6.0,
+    "prompt": "left arm: rotate and set upright (left cup)"
+   },
+   {
+    "start_s": 6.0,
+    "end_s": 999816.7945992947,
+    "prompt": "left arm: release and withdraw (left cup)"
+   }
+  ],
+  "note": "stack cups: right gripper holds a cup; left arm reaches toward the tipped left cup",
+  "trajectory": 1,
+  "chunk": 13,
+  "valid_future_frames": 32
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "name": "diverse_umi_train_0",
+  "setup": "diverse_umi",
+  "split": "train",
+  "repo_id": "DiverseUMI-1K",
+  "episode": 720,
+  "start_frame": 1943,
+  "slot_texts": [
+   "Unpack the green-and-white cartons, separating their paper, inserts and counters onto the table.",
+   "pour the papers from the box onto the table with the right hand and hand over the box from the right hand to the left hand",
+   "shake the box to drop the pieces of paper on the floor with the left hand",
+   "pass the box from the left hand to the right hand",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.6645215661035866,
+   0.7422062485125931
+  ]
+ },
+ {
+  "name": "diverse_umi_train_1",
+  "setup": "diverse_umi",
+  "split": "train",
+  "repo_id": "DiverseUMI-1K",
+  "episode": 1074,
+  "start_frame": 573,
+  "slot_texts": [
+   "Roll the blue, gray and white towels, pack them in the pink basket, padlock its handles together, and leave it upright at the back-right.",
+   "hold the key with the right hand and pick up the padlock from the bottom left of the surface with the left hand",
+   "hold key with left hand, pass key from left hand to right hand",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.010957215199973216,
+   0.018728164854260265
+  ]
+ },
+ {
+  "name": "diverse_umi_train_2",
+  "setup": "diverse_umi",
+  "split": "train",
+  "repo_id": "DiverseUMI-1K",
+  "episode": 2355,
+  "start_frame": 20885,
+  "slot_texts": [
+   "Pick up the spilled rice, return it to the open bottle, and park the filled bottle by the basket.",
+   "place the pop-it toy on the right side of the surface with the right hand",
+   "pick up the cap from the surface with the right hand",
+   "tap the water bottle on the top center of the surface with the right hand",
+   "pick up the candy from the surface with the right hand"
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   4
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0012223763041975327,
+   0.41889005733674933
+  ]
+ }
+]

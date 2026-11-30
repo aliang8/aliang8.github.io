@@ -1,0 +1,38 @@
+[
+ {
+  "task": "hang_mugs",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "stage": 2,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 1,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 10.111979074543342,
+  "instruction": "hang the mugs on the mug tree",
+  "episode_id": "dfb335edfbc74280aa0c5e7d2cf76c53",
+  "sim": "raiden-sim",
+  "envs_per_process": 1
+ },
+ {
+  "task": "hang_mugs",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "stage": 2,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "decision_mode": true,
+  "median_s_per_plan": 10.296667419373989,
+  "instruction": "hang the mugs on the mug tree",
+  "episode_id": "6b3fc28ce8f64c9cae6660738de1823a",
+  "sim": "raiden-sim",
+  "envs_per_process": 1
+ }
+]

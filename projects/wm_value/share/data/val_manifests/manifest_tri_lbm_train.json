@@ -1,0 +1,101 @@
+[
+ {
+  "name": "tri_lbm_train_0",
+  "setup": "tri_lbm",
+  "split": "train",
+  "repo_id": "TRI_BimanualPutMugsOnHooksFromDishRack",
+  "episode": 44,
+  "start_frame": 149,
+  "slot_texts": [
+   "Put mugs on hooks from dish rack",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.568980840092036,
+   0.47643145959415995
+  ]
+ },
+ {
+  "name": "tri_lbm_train_1",
+  "setup": "tri_lbm",
+  "split": "train",
+  "repo_id": "TRI_PlaceCupOnCoaster",
+  "episode": 134,
+  "start_frame": 80,
+  "slot_texts": [
+   "Place cup on coaster",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.3612773083908893,
+   0.03824739058704774
+  ]
+ },
+ {
+  "name": "tri_lbm_train_2",
+  "setup": "tri_lbm",
+  "split": "train",
+  "repo_id": "TRI_BimanualSortTRICupsFromOthers",
+  "episode": 21,
+  "start_frame": 39,
+  "slot_texts": [
+   "Sort tri cups from others",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.8995154445549901,
+   0.9999990000010001
+  ]
+ }
+]

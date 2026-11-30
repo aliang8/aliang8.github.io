@@ -1,0 +1,168 @@
+[
+ {
+  "task": "coffee",
+  "seed": 0,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 3,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 12.592800356447697,
+  "instruction": "put the coffee pod in the machine",
+  "episode_id": "b247fd4c40a84fb398ed95e4cb9628c2",
+  "sim": "raiden-sim",
+  "envs_per_process": 2,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-01",
+  "ic_index": 0,
+  "ic_demo": "russet_2026-10-07T19-10-55.414433",
+  "ic_station": "russet",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "keurig_1",
+    "kind": "keurig",
+    "xy_m": [
+     0.39622,
+     -0.42076
+    ],
+    "yaw_deg": 38.48
+   },
+   {
+    "name": "pod_1",
+    "kind": "pod",
+    "xy_m": [
+     0.28063,
+     -0.14481
+    ],
+    "yaw_deg": 138.0
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.2023,
+     -0.3219
+    ],
+    "yaw_deg": 120.57
+   }
+  ],
+  "ic_realised": {
+   "keurig": [
+    0.11142584195932471,
+    -0.18757772918498603
+   ],
+   "pod": [
+    -0.15998989858520637,
+    -0.2995697849965329
+   ],
+   "mug": [
+    0.017098673441044446,
+    -0.37790273930797674
+   ]
+  },
+  "ic_designated_world": {
+   "keurig": [
+    0.11142594704800013,
+    -0.18757764715999992
+   ],
+   "pod": [
+    -0.15999,
+    -0.29957
+   ],
+   "mug": [
+    0.01710000000000006,
+    -0.3779
+   ]
+  }
+ },
+ {
+  "task": "coffee",
+  "seed": 1,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 4,
+  "decision_mode": true,
+  "median_s_per_plan": 12.592800356447697,
+  "instruction": "put the coffee pod in the machine",
+  "episode_id": "7c6b2441805640ccb6041db480ed4c4f",
+  "sim": "raiden-sim",
+  "envs_per_process": 2,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-02",
+  "ic_index": 1,
+  "ic_demo": "russet_2026-08-31T14-19-55.117592",
+  "ic_station": "russet",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "keurig_1",
+    "kind": "keurig",
+    "xy_m": [
+     0.42693,
+     -0.5002
+    ],
+    "yaw_deg": 3.0
+   },
+   {
+    "name": "pod_1",
+    "kind": "pod",
+    "xy_m": [
+     0.30603,
+     -0.33304
+    ],
+    "yaw_deg": 50.15
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.46177,
+     0.04141
+    ],
+    "yaw_deg": 43.04
+   }
+  ],
+  "ic_realised": {
+   "keurig": [
+    0.18962010313773323,
+    -0.15356982415784187
+   ],
+   "pod": [
+    0.028240218475986272,
+    -0.274170093700034
+   ],
+   "mug": [
+    -0.346214188711205,
+    -0.11842868206966109
+   ]
+  },
+  "ic_designated_world": {
+   "keurig": [
+    0.18962023632400005,
+    -0.15356981839999995
+   ],
+   "pod": [
+    0.028240000000000043,
+    -0.27416999999999997
+   ],
+   "mug": [
+    -0.34621,
+    -0.11842999999999992
+   ]
+  }
+ }
+]

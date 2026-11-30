@@ -1,0 +1,70 @@
+{
+ "task": "Move the brown mug next to the plate.",
+ "accepted": false,
+ "written_by": "gemini-4-argon (pilot from October taro frames)",
+ "written_at": "2026-11-14T18:10:19-05:00",
+ "bank": {
+  "task": "Move the brown mug next to the plate.",
+  "main_object": "brown mug",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach mug (brown mug)",
+    "when": "The brown mug sits at the far left of the table away from the blue plate and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around rim or handle (brown mug)",
+    "when": "The open {arm} gripper is above the brown mug but the mug rim or handle is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp mug (brown mug)",
+    "when": "The rim or handle of the brown mug sits between the open {arm} fingers, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift mug off table (brown mug)",
+    "when": "The {arm} gripper is closed on the brown mug and the mug is still resting on the table."
+   },
+   {
+    "step": "{arm} arm: carry mug beside plate (blue plate)",
+    "when": "The {arm} gripper holds the lifted brown mug above the table, still away from the blue plate."
+   },
+   {
+    "step": "{arm} arm: lower mug onto table beside plate (brown mug)",
+    "when": "The held brown mug is in the air right next to the blue plate."
+   },
+   {
+    "step": "{arm} arm: release mug (brown mug)",
+    "when": "The brown mug rests upright on the table next to the blue plate with the {arm} gripper still closed on it."
+   },
+   {
+    "step": "{arm} arm: withdraw from mug (brown mug)",
+    "when": "The brown mug sits on the table next to the blue plate and the open {arm} gripper is still around or just above it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to mug at far left (brown mug)",
+    "when": "The {arm} arm moved toward the blue plate with an empty gripper while the brown mug is still at the far left of the table."
+   },
+   {
+    "step": "{arm} arm: stand tipped mug upright (brown mug)",
+    "when": "The brown mug is lying on its side on the table instead of standing upright."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (brown mug)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the brown mug is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (brown mug)",
+    "when": "The brown mug fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Move the brown mug next to the plate) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

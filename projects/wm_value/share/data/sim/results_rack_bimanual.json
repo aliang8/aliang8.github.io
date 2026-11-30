@@ -1,0 +1,28 @@
+[
+ {
+  "task": "rack",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 1080,
+  "planning_ticks": 900,
+  "plans": 20,
+  "rejected": 3,
+  "median_s_per_plan": 5.770425959024578,
+  "instruction": "pick up the plate with both arms and put it in the dish rack",
+  "episode_id": "f43c8e02c7c942708c3ffdb2a56ff6b2"
+ },
+ {
+  "task": "rack",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 1080,
+  "planning_ticks": 900,
+  "plans": 20,
+  "rejected": 3,
+  "median_s_per_plan": 5.782618695520796,
+  "instruction": "pick up the plate with both arms and put it in the dish rack",
+  "episode_id": "5704e38b24bc438e8ceb109643ace58d"
+ }
+]

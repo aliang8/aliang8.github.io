@@ -1,0 +1,168 @@
+[
+ {
+  "task": "sprinkler",
+  "seed": 0,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 1,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 12.973521569510922,
+  "instruction": "put the cap on the sprinkler body",
+  "episode_id": "c623fde7d9b244e9ae9cc25c8a8060b5",
+  "sim": "raiden-sim",
+  "envs_per_process": 2,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-01",
+  "ic_index": 0,
+  "ic_demo": "taro_2026-10-08T08-30-31.562272",
+  "ic_station": "taro",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "body_1",
+    "kind": "body",
+    "xy_m": [
+     0.2921,
+     -0.4255
+    ],
+    "yaw_deg": -174.22
+   },
+   {
+    "name": "riser_1",
+    "kind": "riser",
+    "xy_m": [
+     0.2399,
+     -0.20948
+    ],
+    "yaw_deg": -6.58
+   },
+   {
+    "name": "cap_1",
+    "kind": "cap",
+    "xy_m": [
+     0.36544,
+     -0.27389
+    ],
+    "yaw_deg": -160.79
+   }
+  ],
+  "ic_realised": {
+   "body": [
+    0.12017516860676977,
+    -0.2878799295356173
+   ],
+   "riser": [
+    -0.09479298840049073,
+    -0.33991515975459685
+   ],
+   "cap": [
+    -0.029351703456960802,
+    -0.21641008883554258
+   ]
+  },
+  "ic_designated_world": {
+   "body": [
+    0.12086826126700007,
+    -0.287859804375
+   ],
+   "riser": [
+    -0.09488247400899996,
+    -0.339799852554
+   ],
+   "cap": [
+    -0.029356346177999926,
+    -0.216416119473
+   ]
+  }
+ },
+ {
+  "task": "sprinkler",
+  "seed": 1,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 2,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 12.973521569510922,
+  "instruction": "put the cap on the sprinkler body",
+  "episode_id": "cd10cb3c15d44b3ca3e3140360650377",
+  "sim": "raiden-sim",
+  "envs_per_process": 2,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-02",
+  "ic_index": 1,
+  "ic_demo": "taro_2026-10-05T15-21-39.426980",
+  "ic_station": "taro",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "body_1",
+    "kind": "body",
+    "xy_m": [
+     0.38205,
+     -0.07695
+    ],
+    "yaw_deg": 146.14
+   },
+   {
+    "name": "riser_1",
+    "kind": "riser",
+    "xy_m": [
+     0.37552,
+     -0.41057
+    ],
+    "yaw_deg": 24.74
+   },
+   {
+    "name": "cap_1",
+    "kind": "cap",
+    "xy_m": [
+     0.26831,
+     -0.2814
+    ],
+    "yaw_deg": -135.77
+   }
+  ],
+  "ic_realised": {
+   "body": [
+    -0.2280892267646713,
+    -0.1976572562551681
+   ],
+   "riser": [
+    0.10602288664266077,
+    -0.20407691229027808
+   ],
+   "cap": [
+    -0.0212228160126276,
+    -0.3127212283863066
+   ]
+  },
+  "ic_designated_world": {
+   "body": [
+    -0.227546269804,
+    -0.19808329869899993
+   ],
+   "riser": [
+    0.10588642773400009,
+    -0.20402512048699994
+   ],
+   "cap": [
+    -0.02122335601799996,
+    -0.312729940057
+   ]
+  }
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "name": "robomind2_val_0",
+  "setup": "robomind2",
+  "split": "val",
+  "repo_id": "RoboMIND2_AgileXMobile_move_white_bin_to_right_shelf_second_layer",
+  "episode": 17,
+  "start_frame": 756,
+  "slot_texts": [
+   "Move the white trash can on the left side of the table to the second level empty space on the right shelf.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.14323062282734533,
+   0.255230499383377
+  ]
+ },
+ {
+  "name": "robomind2_val_1",
+  "setup": "robomind2",
+  "split": "val",
+  "repo_id": "RoboMIND2_AgileX_transfer_banana_from_pink_plate_to_green_bowl",
+  "episode": 258,
+  "start_frame": 309,
+  "slot_texts": [
+   "Use the left arm to pick up the banana from the plate, transfer it to the gripper of the right arm, and then use the right arm to place it into the bowl.",
+   "right arm: lower toy into bowl (banana-shaped toy)",
+   "right arm: open gripper and release toy (banana-shaped toy)",
+   "both arms: withdraw from bowl area",
+   "both arms: close empty grippers"
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   4,
+   4
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9358452140762032,
+   0.5750763029945284
+  ]
+ },
+ {
+  "name": "robomind2_val_2",
+  "setup": "robomind2",
+  "split": "val",
+  "repo_id": "RoboMIND2_AgileXMobile_transfer_test_tubes_to_rack_with_left_arm",
+  "episode": 142,
+  "start_frame": 233,
+  "slot_texts": [
+   "Grab the test tubes from the left workbench and place them into the test tube rack on the right workbench",
+   "both arms: reposition grippers and open jaws to prepare for pickup and handover (test tube)",
+   "left arm: close gripper jaws to grasp the test tube and begin lifting",
+   "left arm: lift the test tube out of the glass beaker and transport it toward the center",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0,
+   0.17123060686749952
+  ]
+ }
+]

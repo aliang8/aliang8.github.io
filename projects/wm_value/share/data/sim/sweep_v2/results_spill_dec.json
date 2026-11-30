@@ -1,0 +1,38 @@
+[
+ {
+  "task": "spill",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 12.432243522955105,
+  "instruction": "wipe the spill with the towel",
+  "episode_id": "c0c0d7bc3da342889c0e1aeb39b63669",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ },
+ {
+  "task": "spill",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "stage": 1,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "decision_mode": true,
+  "median_s_per_plan": 12.432243522955105,
+  "instruction": "wipe the spill with the towel",
+  "episode_id": "df1708a7e3764df5b26aa5e459e06715",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ }
+]

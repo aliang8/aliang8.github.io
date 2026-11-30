@@ -1,0 +1,101 @@
+[
+ {
+  "name": "fineart_train_0",
+  "setup": "fineart",
+  "split": "train",
+  "repo_id": "FineART",
+  "episode": 2038,
+  "start_frame": 85,
+  "slot_texts": [
+   "Put the soda cans on the shelf",
+   "pick up the middle silver can from the left side of the table with the left hand",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   2.9063056031038248e-05,
+   5.0026582353158126e-05
+  ]
+ },
+ {
+  "name": "fineart_train_1",
+  "setup": "fineart",
+  "split": "train",
+  "repo_id": "FineART",
+  "episode": 2481,
+  "start_frame": 1491,
+  "slot_texts": [
+   "Put the produce into the container",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.38439336722787915,
+   0.4737378091811209
+  ]
+ },
+ {
+  "name": "fineart_train_2",
+  "setup": "fineart",
+  "split": "train",
+  "repo_id": "FineART",
+  "episode": 4933,
+  "start_frame": 2703,
+  "slot_texts": [
+   "Put the items into the bins",
+   "pick up the purple and white block from the top left side of the table with the left hand",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.647670396202437,
+   0.18154881621100283
+  ]
+ }
+]

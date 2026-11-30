@@ -1,0 +1,66 @@
+{
+ "task": "Wipe the spill with the towel.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:05:42-08:00",
+ "bank": {
+  "task": "Wipe the spill with the towel.",
+  "main_object": "beige towel",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach towel (beige towel)",
+    "when": "The beige towel lies at the left edge of the black tray, nearer the {arm} arm, and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers onto towel (beige towel)",
+    "when": "The open {arm} gripper is above the beige towel, and its fingers are still high rather than down on the fabric."
+   },
+   {
+    "step": "{arm} arm: grasp towel (beige towel)",
+    "when": "The open {arm} fingers rest down against the beige towel, low enough to close on a fold of fabric."
+   },
+   {
+    "step": "{arm} arm: lift towel off table (beige towel)",
+    "when": "The {arm} gripper is closed with the beige towel between its fingers while the towel still rests on the table."
+   },
+   {
+    "step": "{arm} arm: carry towel over spill (beige towel)",
+    "when": "The {arm} gripper holds the lifted beige towel, and the towel is not above the spill on the black tray yet."
+   },
+   {
+    "step": "{arm} arm: lower towel onto spill (beige towel)",
+    "when": "The {arm} gripper holds the lifted beige towel above the spill on the black tray without touching the tray surface yet."
+   },
+   {
+    "step": "{arm} arm: wipe spill with towel (beige towel)",
+    "when": "The {arm} gripper holds the beige towel pressed against the black tray, and the spill on the tray is not wiped clean yet."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to towel on table (beige towel)",
+    "when": "The {arm} arm moved over the black tray with an empty gripper while the beige towel still lies at the left edge."
+   },
+   {
+    "step": "{arm} arm: reposition towel over remaining spill (beige towel)",
+    "when": "The {arm} gripper holds the beige towel on a clean spot of the black tray while an unwiped spill remains elsewhere on the tray."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (beige towel)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the beige towel is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (beige towel)",
+    "when": "The beige towel fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Wipe the spill with the towel) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

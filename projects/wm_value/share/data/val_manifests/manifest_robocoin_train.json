@@ -1,0 +1,101 @@
+[
+ {
+  "name": "robocoin_train_0",
+  "setup": "robocoin",
+  "split": "train",
+  "repo_id": "agilex_cobot_magic_pass_object_left_to_right_white_tablecloth",
+  "episode": 42,
+  "start_frame": 0,
+  "slot_texts": [
+   "Unlabeled",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "robocoin_train_1",
+  "setup": "robocoin",
+  "split": "train",
+  "repo_id": "Agilex_Cobot_Magic_fold_towel_blue",
+  "episode": 8,
+  "start_frame": 4,
+  "slot_texts": [
+   "Left hand: grab the bottom left corner of blue towel",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.7459992458945225,
+   0.7619992623194328
+  ]
+ },
+ {
+  "name": "robocoin_train_2",
+  "setup": "robocoin",
+  "split": "train",
+  "repo_id": "Agilex_Cobot_Magic_storage_object_basket",
+  "episode": 2,
+  "start_frame": 230,
+  "slot_texts": [
+   "Place the XX into the basket with the right gripper",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0,
+   0.022535212154500373
+  ]
+ }
+]

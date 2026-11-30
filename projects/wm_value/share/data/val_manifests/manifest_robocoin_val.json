@@ -1,0 +1,101 @@
+[
+ {
+  "name": "robocoin_val_0",
+  "setup": "robocoin",
+  "split": "val",
+  "repo_id": "Cobot_Magic_put_the_building_block_on_the_table",
+  "episode": 71,
+  "start_frame": 136,
+  "slot_texts": [
+   "Set the cube on the desk.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0,
+   0.6977763350758378
+  ]
+ },
+ {
+  "name": "robocoin_val_1",
+  "setup": "robocoin",
+  "split": "val",
+  "repo_id": "Cobot_Magic_move_the_plate",
+  "episode": 3,
+  "start_frame": 141,
+  "slot_texts": [
+   "Please move the picked object to the right side of the table.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "name": "robocoin_val_2",
+  "setup": "robocoin",
+  "split": "val",
+  "repo_id": "Agilex_Cobot_Magic_storage_peach_white_bag",
+  "episode": 71,
+  "start_frame": 91,
+  "slot_texts": [
+   "Lift the handbag with left gripper",
+   "Grasp the peach with right gripper",
+   "Place the peach in the handbag with right gripper",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.00148588573051835,
+   0.9989857220530964
+  ]
+ }
+]

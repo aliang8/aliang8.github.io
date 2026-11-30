@@ -1,0 +1,81 @@
+{
+ "task": "Put the cap on the sprinkler body.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T17:34:12-08:00",
+ "bank": {
+  "task": "Put the cap on the sprinkler body.",
+  "main_object": "black cap",
+  "arms": [
+   "both"
+  ],
+  "happy_path": [
+   {
+    "step": "left arm: approach body (black sprinkler body); right arm: approach cap (black cap)",
+    "when": "The sprinkler body and cap are on the table and neither gripper is yet positioned above its target."
+   },
+   {
+    "step": "left arm: lower fingers around body (black sprinkler body); right arm: lower fingers around cap (black cap)",
+    "when": "Both open grippers are above their targets but the objects are not yet between the fingers."
+   },
+   {
+    "step": "left arm: grasp body (black sprinkler body); right arm: grasp cap (black cap)",
+    "when": "The objects sit between the open fingers of their respective grippers, low enough for the fingers to close."
+   },
+   {
+    "step": "both arms: lift objects (black cap)",
+    "when": "Both grippers are closed around the objects but the objects are still in contact with the table."
+   },
+   {
+    "step": "both arms: carry cap toward sprinkler body (black cap)",
+    "when": "Both objects are lifted and held but the cap is not yet at the mouth of the sprinkler body."
+   },
+   {
+    "step": "both arms: insert cap into sprinkler body (black cap)",
+    "when": "The cap is positioned at the mouth of the sprinkler body but has not been pushed inside yet."
+   },
+   {
+    "step": "right arm: release cap (black cap); left arm: hold body (black sprinkler body)",
+    "when": "The cap is inserted into the sprinkler body and the right gripper is still holding it."
+   },
+   {
+    "step": "both arms: withdraw (black cap)",
+    "when": "The cap is seated in the sprinkler body and the grippers are opening or moving back."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "right arm: regrasp cap (black cap); left arm: hold body (black sprinkler body)",
+    "when": "The left gripper holds the sprinkler body but the right gripper is empty and the cap is on the table."
+   },
+   {
+    "step": "left arm: regrasp body (black sprinkler body); right arm: hold cap (black cap)",
+    "when": "The right gripper holds the cap but the left gripper is empty and the sprinkler body is on the table."
+   },
+   {
+    "step": "both arms: align cap with body (black cap)",
+    "when": "Both objects are held but the cap is misaligned with the opening of the sprinkler body."
+   },
+   {
+    "step": "left arm: open gripper and re-approach (black cap)",
+    "when": "The left grasp missed: its fingers closed on air or on the table, or the black cap is not between them."
+   },
+   {
+    "step": "right arm: open gripper and re-approach (black cap)",
+    "when": "The right grasp missed: its fingers closed on air or on the table, or the black cap is not between them."
+   },
+   {
+    "step": "left arm: pick up dropped (black cap)",
+    "when": "The black cap fell out of the left gripper and lies on the table within reach."
+   },
+   {
+    "step": "right arm: pick up dropped (black cap)",
+    "when": "The black cap fell out of the right gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the cap on the sprinkler body) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

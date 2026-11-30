@@ -1,0 +1,101 @@
+[
+ {
+  "name": "agibot_beta_train_0",
+  "setup": "agibot_beta",
+  "split": "train",
+  "repo_id": "agibot_beta_task_438_s03",
+  "episode": 38,
+  "start_frame": 458,
+  "slot_texts": [
+   "Place the pen into the pen holder.",
+   "right arm: lift and carry pen toward holder (black pen)",
+   "right arm: lower pen into holder (black pen)",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.10215302027205908
+  ]
+ },
+ {
+  "name": "agibot_beta_train_1",
+  "setup": "agibot_beta",
+  "split": "train",
+  "repo_id": "agibot_beta_task_786_s04",
+  "episode": 170,
+  "start_frame": 336,
+  "slot_texts": [
+   "Tie the rope",
+   "left arm: lift and bring rope across box (red rope)",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.021093347436926,
+   0.9933757384968201
+  ]
+ },
+ {
+  "name": "agibot_beta_train_2",
+  "setup": "agibot_beta",
+  "split": "train",
+  "repo_id": "agibot_beta_task_507_s02",
+  "episode": 50,
+  "start_frame": 1642,
+  "slot_texts": [
+   "Prepare breakfast",
+   "left arm: dispense ketchup onto food slice (Heinz ketchup bottle)",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.3301355517652356,
+   0.9999736084477173
+  ]
+ }
+]

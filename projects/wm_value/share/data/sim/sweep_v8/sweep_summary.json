@@ -1,0 +1,547 @@
+[
+ {
+  "task": "hang_mugs",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-09-02T10-23-37.388769",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "tree_1",
+    "kind": "tree",
+    "xy_m": [
+     0.33497,
+     -0.3044
+    ],
+    "yaw_deg": 54.3
+   },
+   {
+    "name": "red_1",
+    "kind": "mug",
+    "xy_m": [
+     0.38789,
+     0.21487
+    ],
+    "yaw_deg": -180.53
+   },
+   {
+    "name": "white_1",
+    "kind": "mug",
+    "xy_m": [
+     0.26528,
+     -0.30322
+    ],
+    "yaw_deg": -98.95
+   },
+   {
+    "name": "brown_1",
+    "kind": "mug",
+    "xy_m": [
+     0.35475,
+     -0.37245
+    ],
+    "yaw_deg": 216.15
+   }
+  ],
+  "ic_dev_cm": 1.006550214669554,
+  "stage_v1": 1,
+  "stage_v2": 0,
+  "stage_v3": 2,
+  "stage_v4": 2,
+  "stage_v5": 4,
+  "stage_v6": 2,
+  "stage_v7": 2,
+  "stage": 3,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "s_per_plan": 10.038348709233105,
+  "motions": "right arm: withdraw from mug tree (wooden mug tree) \u2014 \u00d72 \u00b7 left arm: lower fingers over rim (red mug) \u2014 \u00b7 left arm: open gripper and re-approach (grey mug) \u00d72 \u00b7 left arm: grasp rim (red mug) \u2014 \u00b7 left arm: open gripper and re-approach (grey mug) \u00d72 \u00b7 left arm: lift and carry mug to left branch (red mug) \u2014 \u00b7 left arm: release mug on left branch (red mug) \u2014 \u00d72 \u00b7 left arm: withdraw from mug tree (wood",
+  "video": "/tmp/ltx_rs_v8/hang_mugs_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/hang_mugs_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.6667,
+  "rubric_done": [
+   "grasp_mug__1",
+   "lift_mug__1"
+  ],
+  "rubric_success": false,
+  "rubric_n": 3
+ },
+ {
+  "task": "hang_mugs",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-09-02T10-23-37.388769",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "tree_1",
+    "kind": "tree",
+    "xy_m": [
+     0.33739,
+     -0.26237
+    ],
+    "yaw_deg": 54.3
+   },
+   {
+    "name": "red_1",
+    "kind": "mug",
+    "xy_m": [
+     0.34156,
+     -0.18877
+    ],
+    "yaw_deg": 163.94
+   },
+   {
+    "name": "white_1",
+    "kind": "mug",
+    "xy_m": [
+     0.2677,
+     -0.2612
+    ],
+    "yaw_deg": -98.95
+   },
+   {
+    "name": "brown_1",
+    "kind": "mug",
+    "xy_m": [
+     0.34006,
+     -0.5469
+    ],
+    "yaw_deg": -183.01
+   }
+  ],
+  "ic_dev_cm": 1.2954339830526067,
+  "stage_v1": 0,
+  "stage_v2": 1,
+  "stage_v3": 2,
+  "stage_v4": 1,
+  "stage_v5": 1,
+  "stage_v6": 1,
+  "stage_v7": 0,
+  "stage": 0,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 6,
+  "s_per_plan": 9.973104504169896,
+  "motions": "right arm: withdraw from mug tree (wooden mug tree) \u2014 \u00b7 left arm: withdraw from mug tree (wooden mug tree) \u2014 \u00d73 \u00b7 right arm: withdraw from mug tree (wooden mug tree) \u2014 \u00b7 left arm: withdraw from mug tree (wooden mug tree) \u2014 \u00b7 right arm: withdraw from mug tree (wooden mug tree) \u2014 \u00d72 \u00b7 left arm: withdraw from mug tree (wooden mug tree) \u2014 \u00b7 left arm: open gripper and re-approach (grey mug) \u00b7 left arm:",
+  "video": "/tmp/ltx_rs_v8/hang_mugs_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/hang_mugs_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 3
+ },
+ {
+  "task": "teabag",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-01T18-19-04.441433",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "teapot_1",
+    "kind": "teapot",
+    "xy_m": [
+     0.32562,
+     -0.31429
+    ],
+    "yaw_deg": -157.54
+   },
+   {
+    "name": "lid_1",
+    "kind": "lid",
+    "xy_m": [
+     0.51616,
+     -0.0239
+    ],
+    "yaw_deg": -44.86
+   },
+   {
+    "name": "teabag_1",
+    "kind": "teabag",
+    "xy_m": [
+     0.26676,
+     -0.54678
+    ],
+    "yaw_deg": 158.86
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.30358,
+     -0.53334
+    ],
+    "yaw_deg": 8.56
+   }
+  ],
+  "ic_dev_cm": 0.4036985074480382,
+  "stage_v1": 0,
+  "stage_v2": 3,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 1,
+  "stage_v6": 0,
+  "stage_v7": 0,
+  "stage": 0,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 4,
+  "s_per_plan": 9.839752191212028,
+  "motions": "right arm: return to tea bag on plate (brown tea bag) \u00d74 \u00b7 right arm: open gripper and re-approach (brown tea bag) \u00b7 right arm: return to tea bag on plate (brown tea bag) \u00b7 right arm: open gripper and re-approach (brown tea bag) \u00b7 left arm: return to tea bag on plate (brown tea bag) \u00b7 right arm: open gripper and re-approach (brown tea bag) \u00b7 right arm: approach tea bag (brown tea bag) \u00b7 right arm:",
+  "video": "/tmp/ltx_rs_v8/teabag_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/teabag_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "teabag",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-01T18-03-48.410419",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "teapot_1",
+    "kind": "teapot",
+    "xy_m": [
+     0.4452,
+     -0.26746
+    ],
+    "yaw_deg": -131.19
+   },
+   {
+    "name": "lid_1",
+    "kind": "lid",
+    "xy_m": [
+     0.34587,
+     -0.0594
+    ],
+    "yaw_deg": -22.25
+   },
+   {
+    "name": "teabag_1",
+    "kind": "teabag",
+    "xy_m": [
+     0.35429,
+     -0.59364
+    ],
+    "yaw_deg": -109.74
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.35071,
+     -0.57923
+    ],
+    "yaw_deg": 4.26
+   }
+  ],
+  "ic_dev_cm": 0.4081063526866525,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 0,
+  "stage_v6": 0,
+  "stage_v7": 2,
+  "stage": 0,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "s_per_plan": 9.916373376967385,
+  "motions": "right arm: return to tea bag on plate (brown tea bag) \u00b7 right arm: approach tea bag (brown tea bag) \u00b7 left arm: return to tea bag on plate (brown tea bag) \u00d74 \u00b7 left arm: open gripper and re-approach (brown tea bag) \u00d73 \u00b7 right arm: return to tea bag on plate (brown tea bag) \u00b7 left arm: return to tea bag on plate (brown tea bag) \u00d74",
+  "video": "/tmp/ltx_rs_v8/teabag_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/teabag_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "coffee",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-10-07T19-10-55.414433",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "keurig_1",
+    "kind": "keurig",
+    "xy_m": [
+     0.39622,
+     -0.42076
+    ],
+    "yaw_deg": 38.48
+   },
+   {
+    "name": "pod_1",
+    "kind": "pod",
+    "xy_m": [
+     0.28063,
+     -0.14481
+    ],
+    "yaw_deg": 138.0
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.2023,
+     -0.3219
+    ],
+    "yaw_deg": 120.57
+   }
+  ],
+  "ic_dev_cm": 0.0005623118842893899,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 2,
+  "stage_v5": 0,
+  "stage_v6": 3,
+  "stage_v7": 2,
+  "stage": 2,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "s_per_plan": 7.908757583005354,
+  "motions": "left arm: approach coffee pod (coffee pod) \u00d72 \u00b7 right arm: open gripper and re-approach (coffee pod) \u00b7 right arm: return to pod on table (coffee pod) \u00d72 \u00b7 right arm: open gripper and re-approach (coffee pod) \u00d74 \u00b7 left arm: open gripper and re-approach (coffee pod) \u00d72 \u00b7 left arm: lift coffee pod (coffee pod) \u00b7 right arm: return to pod on table (coffee pod) \u00b7 left arm: open gripper and re-approach (",
+  "video": "/tmp/ltx_rs_v8/coffee_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/coffee_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "coffee",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-08-31T14-19-55.117592",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "keurig_1",
+    "kind": "keurig",
+    "xy_m": [
+     0.42693,
+     -0.5002
+    ],
+    "yaw_deg": 3.0
+   },
+   {
+    "name": "pod_1",
+    "kind": "pod",
+    "xy_m": [
+     0.30603,
+     -0.33304
+    ],
+    "yaw_deg": 50.15
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.46177,
+     0.04141
+    ],
+    "yaw_deg": 43.04
+   }
+  ],
+  "ic_dev_cm": 0.00028446471956849784,
+  "stage_v1": 0,
+  "stage_v2": 4,
+  "stage_v3": 0,
+  "stage_v4": 1,
+  "stage_v5": 0,
+  "stage_v6": 0,
+  "stage_v7": 0,
+  "stage": 0,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "s_per_plan": 7.783536344533786,
+  "motions": "left arm: approach coffee pod (coffee pod) \u00b7 right arm: approach coffee pod (coffee pod) \u00b7 left arm: approach coffee pod (coffee pod) \u00b7 right arm: open gripper and re-approach (coffee pod) \u00d74 \u00b7 left arm: open gripper and re-approach (coffee pod) \u00d77",
+  "video": "/tmp/ltx_rs_v8/coffee_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/coffee_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "sprinkler",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-10-08T08-30-31.562272",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "body_1",
+    "kind": "body",
+    "xy_m": [
+     0.2921,
+     -0.4255
+    ],
+    "yaw_deg": -174.22
+   },
+   {
+    "name": "riser_1",
+    "kind": "riser",
+    "xy_m": [
+     0.2399,
+     -0.20948
+    ],
+    "yaw_deg": -6.58
+   },
+   {
+    "name": "cap_1",
+    "kind": "cap",
+    "xy_m": [
+     0.36544,
+     -0.27389
+    ],
+    "yaw_deg": -160.79
+   }
+  ],
+  "ic_dev_cm": 0.06933847833310004,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 1,
+  "stage_v6": 1,
+  "stage_v7": 3,
+  "stage": 1,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "s_per_plan": 8.039615123067051,
+  "motions": "right arm: approach sprinkler body (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d72 \u00b7 left arm: open gripper and re-approach (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d74 \u00b7 left arm: open gripper and re-approach (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d74 \u00b7 left arm: open gripper and",
+  "video": "/tmp/ltx_rs_v8/sprinkler_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/sprinkler_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "sprinkler",
+  "sim": "raiden-sim splat-rooms/Blender Cycles (station render profile) + splat room for the model, Filament video, assets v0.6.1",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-10-05T15-21-39.426980",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "body_1",
+    "kind": "body",
+    "xy_m": [
+     0.38205,
+     -0.07695
+    ],
+    "yaw_deg": 146.14
+   },
+   {
+    "name": "riser_1",
+    "kind": "riser",
+    "xy_m": [
+     0.37552,
+     -0.41057
+    ],
+    "yaw_deg": 24.74
+   },
+   {
+    "name": "cap_1",
+    "kind": "cap",
+    "xy_m": [
+     0.26831,
+     -0.2814
+    ],
+    "yaw_deg": -135.77
+   }
+  ],
+  "ic_dev_cm": 0.06901553630072066,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 1,
+  "stage_v5": 2,
+  "stage_v6": 2,
+  "stage_v7": 0,
+  "stage": 0,
+  "success": false,
+  "renderer": "blender_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "s_per_plan": 7.639178582467139,
+  "motions": "right arm: approach sprinkler body (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d711 \u00b7 left arm: open gripper and re-approach (black sprinkler body) \u00b7 left arm: press crooked cap onto rim (black ring cap)",
+  "video": "/tmp/ltx_rs_v8/sprinkler_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v8/sprinkler_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.1667,
+  "rubric_done": [
+   "hold_body"
+  ],
+  "rubric_success": false,
+  "rubric_n": 6
+ }
+]

@@ -1,0 +1,158 @@
+{
+ "task": "Hang the mugs on the mug tree.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T05:36:38-08:00",
+ "bank": {
+  "task": "Hang the mugs on the mug tree.",
+  "main_object": "brown, white and red mugs",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach brown mug (brown mug)",
+    "when": "The brown mug is on the table and the {arm} gripper is not near it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around brown handle (brown mug)",
+    "when": "The open {arm} gripper is above the brown mug handle but the handle is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp brown mug handle (brown mug)",
+    "when": "The brown mug handle sits between the open {arm} fingers, ready for the gripper to close."
+   },
+   {
+    "step": "{arm} arm: lift brown mug (brown mug)",
+    "when": "The {arm} gripper is closed on the brown mug handle and the mug is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry brown mug to tree (wooden mug tree)",
+    "when": "The {arm} gripper holds the brown mug but it is not near the wooden mug tree yet."
+   },
+   {
+    "step": "{arm} arm: hook brown handle on branch (wooden mug tree)",
+    "when": "The brown mug handle is aligned with a branch of the wooden mug tree but not yet resting on it."
+   },
+   {
+    "step": "{arm} arm: release brown mug handle (brown mug)",
+    "when": "The brown mug is hanging from a branch and the {arm} gripper is still holding the handle."
+   },
+   {
+    "step": "{arm} arm: withdraw from brown mug (brown mug)",
+    "when": "The brown mug is hanging on the tree and the open {arm} gripper is still very close to it."
+   },
+   {
+    "step": "{arm} arm: approach white mug (white mug)",
+    "when": "The brown mug is on the tree, the white mug is on the table, and the {arm} gripper is not near it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around white handle (white mug)",
+    "when": "The open {arm} gripper is above the white mug handle but the handle is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp white mug handle (white mug)",
+    "when": "The white mug handle sits between the open {arm} fingers, ready for the gripper to close."
+   },
+   {
+    "step": "{arm} arm: lift white mug (white mug)",
+    "when": "The {arm} gripper is closed on the white mug handle and the mug is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry white mug to tree (wooden mug tree)",
+    "when": "The {arm} gripper holds the white mug but it is not near the wooden mug tree yet."
+   },
+   {
+    "step": "{arm} arm: hook white handle on branch (wooden mug tree)",
+    "when": "The white mug handle is aligned with an empty branch of the wooden mug tree but not yet resting on it."
+   },
+   {
+    "step": "{arm} arm: release white mug handle (white mug)",
+    "when": "The white mug is hanging from a branch and the {arm} gripper is still holding the handle."
+   },
+   {
+    "step": "{arm} arm: withdraw from white mug (white mug)",
+    "when": "The white mug is hanging on the tree and the open {arm} gripper is still very close to it."
+   },
+   {
+    "step": "{arm} arm: approach red mug (red mug)",
+    "when": "The brown and red mugs are on the tree, the red mug is on the table, and the {arm} gripper is not near it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around red handle (red mug)",
+    "when": "The open {arm} gripper is above the red mug handle but the handle is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp red mug handle (red mug)",
+    "when": "The red mug handle sits between the open {arm} fingers, ready for the gripper to close."
+   },
+   {
+    "step": "{arm} arm: lift red mug (red mug)",
+    "when": "The {arm} gripper is closed on the red mug handle and the mug is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry red mug to tree (wooden mug tree)",
+    "when": "The {arm} gripper holds the red mug but it is not near the wooden mug tree yet."
+   },
+   {
+    "step": "{arm} arm: hook red handle on branch (wooden mug tree)",
+    "when": "The red mug handle is aligned with an empty branch of the wooden mug tree but not yet resting on it."
+   },
+   {
+    "step": "{arm} arm: release red mug handle (red mug)",
+    "when": "The red mug is hanging from a branch and the {arm} gripper is still holding the handle."
+   },
+   {
+    "step": "{arm} arm: withdraw from red mug (red mug)",
+    "when": "The red mug is hanging on the tree and the open {arm} gripper is still very close to it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: adjust brown mug on branch (brown mug)",
+    "when": "The brown mug is hanging precariously and its handle needs to be pushed further onto the branch."
+   },
+   {
+    "step": "{arm} arm: rotate white mug handle (white mug)",
+    "when": "The white mug is near the wooden mug tree but its handle is not oriented correctly to hook onto a branch."
+   },
+   {
+    "step": "{arm} arm: adjust white mug on branch (white mug)",
+    "when": "The white mug is hanging precariously and its handle needs to be pushed further onto the branch."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (brown mug)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the brown mug is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (brown mug)",
+    "when": "The brown mug fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "{arm} arm: rotate red mug handle (red mug)",
+    "when": "The red mug is near the wooden mug tree but its handle is not oriented correctly to hook onto a branch."
+   },
+   {
+    "step": "{arm} arm: adjust red mug on branch (red mug)",
+    "when": "The red mug is hanging precariously and its handle needs to be pushed further onto the branch."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (red mug)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the red mug is not between them."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (white mug)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the white mug is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (red mug)",
+    "when": "The red mug fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Hang the mugs on the mug tree) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

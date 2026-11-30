@@ -1,0 +1,1014 @@
+{
+ "hang_mugs|01": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.667,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-09-02T10-23-37.388769",
+   "qa": {
+    "grasp_mug": [
+     1,
+     1
+    ],
+    "lift_mug": [
+     1,
+     1
+    ],
+    "hang_release": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_hang_mugs_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.667,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-09-02T10-23-37.388769",
+   "qa": {
+    "grasp_mug": [
+     1,
+     1
+    ],
+    "lift_mug": [
+     1,
+     1
+    ],
+    "hang_release": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_hang_mugs_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "hang_mugs|02": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.667,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-09-02T10-23-37.388769",
+   "qa": {
+    "grasp_mug": [
+     1,
+     1
+    ],
+    "lift_mug": [
+     1,
+     1
+    ],
+    "hang_release": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_hang_mugs_kde-id-02.mp4",
+   "best": true
+  }
+ ],
+ "teabag|01": [
+  {
+   "c": "flexpiroom",
+   "ok": true,
+   "p": 1.0,
+   "estop": false,
+   "t": 18.0,
+   "demo": "taro_2026-09-01T18-19-04.441433",
+   "qa": {
+    "pick_teabag": [
+     1,
+     1
+    ],
+    "teabag_in_pot": [
+     1,
+     1
+    ],
+    "pick_lid": [
+     1,
+     1
+    ],
+    "lid_on_pot": [
+     1,
+     1
+    ],
+    "lid_closed": [
+     1,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_teabag_kde-id-01.mp4",
+   "best": true
+  }
+ ],
+ "teabag|02": [
+  {
+   "c": "foundry",
+   "ok": true,
+   "p": 1.0,
+   "estop": false,
+   "t": 28.0,
+   "demo": "taro_2026-09-01T18-03-48.410419",
+   "qa": {
+    "pick_teabag": [
+     1,
+     1
+    ],
+    "teabag_in_pot": [
+     1,
+     1
+    ],
+    "pick_lid": [
+     1,
+     1
+    ],
+    "lid_on_pot": [
+     1,
+     1
+    ],
+    "lid_closed": [
+     1,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_foundry_teabag_kde-id-02.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.0,
+   "estop": true,
+   "t": 3.2,
+   "demo": "taro_2026-09-01T18-03-48.410419",
+   "qa": {
+    "pick_teabag": [
+     0,
+     1
+    ],
+    "teabag_in_pot": [
+     0,
+     1
+    ],
+    "pick_lid": [
+     0,
+     1
+    ],
+    "lid_on_pot": [
+     0,
+     1
+    ],
+    "lid_closed": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_teabag_kde-id-02.mp4",
+   "best": false
+  }
+ ],
+ "sweep|01": [
+  {
+   "c": "foundry",
+   "ok": false,
+   "p": 0.4,
+   "estop": false,
+   "t": 135.0,
+   "demo": "taro_2026-09-10T10-12-52.722370",
+   "qa": {
+    "pick_dustpan": [
+     1,
+     1
+    ],
+    "pick_brush": [
+     0,
+     1
+    ],
+    "sweep_beans": [
+     1,
+     1
+    ],
+    "collect_remaining": [
+     0,
+     1
+    ],
+    "set_tools_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_foundry_sweep_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.4,
+   "estop": true,
+   "t": 122.7,
+   "demo": "taro_2026-09-10T10-12-52.722370",
+   "qa": {
+    "pick_dustpan": [
+     1,
+     1
+    ],
+    "pick_brush": [
+     1,
+     1
+    ],
+    "sweep_beans": [
+     0,
+     1
+    ],
+    "collect_remaining": [
+     0,
+     1
+    ],
+    "set_tools_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_sweep_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "sweep|02": [
+  {
+   "c": "pi05room",
+   "ok": false,
+   "p": 0.6,
+   "estop": false,
+   "t": 135.0,
+   "demo": "taro_2026-09-10T09-33-56.803538",
+   "qa": {
+    "pick_dustpan": [
+     1,
+     1
+    ],
+    "pick_brush": [
+     1,
+     1
+    ],
+    "sweep_beans": [
+     1,
+     1
+    ],
+    "collect_remaining": [
+     0,
+     1
+    ],
+    "set_tools_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05room_sweep_kde-id-02.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.6,
+   "estop": true,
+   "t": 53.4,
+   "demo": "taro_2026-09-10T09-33-56.803538",
+   "qa": {
+    "pick_dustpan": [
+     1,
+     1
+    ],
+    "pick_brush": [
+     1,
+     1
+    ],
+    "sweep_beans": [
+     1,
+     1
+    ],
+    "collect_remaining": [
+     0,
+     1
+    ],
+    "set_tools_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_sweep_kde-id-02.mp4",
+   "best": false
+  }
+ ],
+ "toast|01": [
+  {
+   "c": "flexpi",
+   "ok": false,
+   "p": 0.4,
+   "estop": false,
+   "t": 90.0,
+   "demo": "taro_2026-09-03T13-43-53.109579",
+   "qa": {
+    "pick_bread": [
+     1,
+     1
+    ],
+    "bread_in_toaster": [
+     0,
+     1
+    ],
+    "activate_toaster": [
+     1,
+     1
+    ],
+    "remove_toast": [
+     0,
+     1
+    ],
+    "place_toast": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpi_toast_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.4,
+   "estop": true,
+   "t": 47.0,
+   "demo": "taro_2026-09-03T13-43-53.109579",
+   "qa": {
+    "pick_bread": [
+     1,
+     1
+    ],
+    "bread_in_toaster": [
+     0,
+     1
+    ],
+    "activate_toaster": [
+     1,
+     1
+    ],
+    "remove_toast": [
+     0,
+     1
+    ],
+    "place_toast": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_toast_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "toast|02": [
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.8,
+   "estop": false,
+   "t": 90.0,
+   "demo": "taro_2026-09-03T13-30-54.332285",
+   "qa": {
+    "pick_bread": [
+     1,
+     1
+    ],
+    "bread_in_toaster": [
+     1,
+     1
+    ],
+    "activate_toaster": [
+     1,
+     1
+    ],
+    "remove_toast": [
+     1,
+     1
+    ],
+    "place_toast": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_toast_kde-id-02.mp4",
+   "best": true
+  }
+ ],
+ "spill|01": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.6,
+   "estop": false,
+   "t": 135.0,
+   "demo": "taro_2026-09-17T14-33-19.974711",
+   "qa": {
+    "grasp_mug": [
+     1,
+     1
+    ],
+    "set_mug_upright": [
+     1,
+     1
+    ],
+    "pick_cloth": [
+     1,
+     1
+    ],
+    "wipe_spill": [
+     0,
+     1
+    ],
+    "set_cloth_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_spill_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.6,
+   "estop": true,
+   "t": 60.8,
+   "demo": "taro_2026-09-17T14-33-19.974711",
+   "qa": {
+    "grasp_mug": [
+     1,
+     1
+    ],
+    "set_mug_upright": [
+     1,
+     1
+    ],
+    "pick_cloth": [
+     1,
+     1
+    ],
+    "wipe_spill": [
+     0,
+     1
+    ],
+    "set_cloth_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_spill_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "spill|02": [
+  {
+   "c": "flexpiroom",
+   "ok": true,
+   "p": 0.8,
+   "estop": false,
+   "t": 125.0,
+   "demo": "taro_2026-09-17T14-49-31.270657",
+   "qa": {
+    "grasp_mug": [
+     1,
+     1
+    ],
+    "set_mug_upright": [
+     1,
+     1
+    ],
+    "pick_cloth": [
+     1,
+     1
+    ],
+    "wipe_spill": [
+     1,
+     1
+    ],
+    "set_cloth_down": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_spill_kde-id-02.mp4",
+   "best": true
+  }
+ ],
+ "coffee|01": [
+  {
+   "c": "foundry",
+   "ok": false,
+   "p": 0.333,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-10-07T19-10-55.414433",
+   "qa": {
+    "steady_machine": [
+     1,
+     1
+    ],
+    "open_lid": [
+     1,
+     1
+    ],
+    "pod_in": [
+     0,
+     1
+    ],
+    "close_lid": [
+     0,
+     1
+    ],
+    "place_mug": [
+     0,
+     1
+    ],
+    "mug_upright": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_foundry_coffee_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.333,
+   "estop": true,
+   "t": 18.2,
+   "demo": "russet_2026-10-07T19-10-55.414433",
+   "qa": {
+    "steady_machine": [
+     1,
+     1
+    ],
+    "open_lid": [
+     1,
+     1
+    ],
+    "pod_in": [
+     0,
+     1
+    ],
+    "close_lid": [
+     0,
+     1
+    ],
+    "place_mug": [
+     0,
+     1
+    ],
+    "mug_upright": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_coffee_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "coffee|02": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.333,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-08-31T14-19-55.117592",
+   "qa": {
+    "steady_machine": [
+     1,
+     1
+    ],
+    "open_lid": [
+     1,
+     1
+    ],
+    "pod_in": [
+     0,
+     1
+    ],
+    "close_lid": [
+     0,
+     1
+    ],
+    "place_mug": [
+     0,
+     1
+    ],
+    "mug_upright": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_coffee_kde-id-02.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.333,
+   "estop": true,
+   "t": 87.5,
+   "demo": "russet_2026-08-31T14-19-55.117592",
+   "qa": {
+    "steady_machine": [
+     1,
+     1
+    ],
+    "open_lid": [
+     1,
+     1
+    ],
+    "pod_in": [
+     0,
+     1
+    ],
+    "close_lid": [
+     0,
+     1
+    ],
+    "place_mug": [
+     0,
+     1
+    ],
+    "mug_upright": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_coffee_kde-id-02.mp4",
+   "best": false
+  }
+ ],
+ "sprinkler|01": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.167,
+   "estop": false,
+   "t": 135.0,
+   "demo": "taro_2026-10-08T08-30-31.562272",
+   "qa": {
+    "hold_body": [
+     1,
+     1
+    ],
+    "insert_spring": [
+     0,
+     1
+    ],
+    "place_cap": [
+     0,
+     1
+    ],
+    "seat_cap": [
+     0,
+     1
+    ],
+    "tighten_cap": [
+     0,
+     1
+    ],
+    "place_sprinkler": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_sprinkler_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.167,
+   "estop": true,
+   "t": 36.3,
+   "demo": "taro_2026-10-08T08-30-31.562272",
+   "qa": {
+    "hold_body": [
+     1,
+     1
+    ],
+    "insert_spring": [
+     0,
+     1
+    ],
+    "place_cap": [
+     0,
+     1
+    ],
+    "seat_cap": [
+     0,
+     1
+    ],
+    "tighten_cap": [
+     0,
+     1
+    ],
+    "place_sprinkler": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_sprinkler_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "sprinkler|02": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.167,
+   "estop": false,
+   "t": 135.0,
+   "demo": "taro_2026-10-05T15-21-39.426980",
+   "qa": {
+    "hold_body": [
+     1,
+     1
+    ],
+    "insert_spring": [
+     0,
+     1
+    ],
+    "place_cap": [
+     0,
+     1
+    ],
+    "seat_cap": [
+     0,
+     1
+    ],
+    "tighten_cap": [
+     0,
+     1
+    ],
+    "place_sprinkler": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_sprinkler_kde-id-02.mp4",
+   "best": true
+  }
+ ],
+ "rotor|01": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.2,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-10-19T17-38-26.013924",
+   "qa": {
+    "pick_up_tool": [
+     1,
+     1
+    ],
+    "engage_lock_ring": [
+     0,
+     1
+    ],
+    "brace_tool_head": [
+     0,
+     1
+    ],
+    "tighten_lock_ring": [
+     0,
+     1
+    ],
+    "return_tool": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_rotor_kde-id-01.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.2,
+   "estop": true,
+   "t": 4.3,
+   "demo": "russet_2026-10-19T17-38-26.013924",
+   "qa": {
+    "pick_up_tool": [
+     1,
+     1
+    ],
+    "engage_lock_ring": [
+     0,
+     1
+    ],
+    "brace_tool_head": [
+     0,
+     1
+    ],
+    "tighten_lock_ring": [
+     0,
+     1
+    ],
+    "return_tool": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_rotor_kde-id-01.mp4",
+   "best": false
+  }
+ ],
+ "rotor|02": [
+  {
+   "c": "flexpi",
+   "ok": false,
+   "p": 0.2,
+   "estop": false,
+   "t": 135.0,
+   "demo": "russet_2026-11-04T07-45-48.035418",
+   "qa": {
+    "pick_up_tool": [
+     1,
+     1
+    ],
+    "engage_lock_ring": [
+     0,
+     1
+    ],
+    "brace_tool_head": [
+     0,
+     1
+    ],
+    "tighten_lock_ring": [
+     0,
+     1
+    ],
+    "return_tool": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpi_rotor_kde-id-02.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.2,
+   "estop": true,
+   "t": 37.4,
+   "demo": "russet_2026-11-04T07-45-48.035418",
+   "qa": {
+    "pick_up_tool": [
+     1,
+     1
+    ],
+    "engage_lock_ring": [
+     0,
+     1
+    ],
+    "brace_tool_head": [
+     0,
+     1
+    ],
+    "tighten_lock_ring": [
+     0,
+     1
+    ],
+    "return_tool": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_rotor_kde-id-02.mp4",
+   "best": false
+  }
+ ],
+ "utensils|01": [
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.333,
+   "estop": true,
+   "t": 73.6,
+   "demo": "yukon_2026-09-15T12-47-19.495152",
+   "qa": {
+    "grasp_utensil": [
+     1,
+     1
+    ],
+    "lift_utensil": [
+     1,
+     1
+    ],
+    "some_compartment": [
+     0,
+     1
+    ],
+    "correct_compartment": [
+     0,
+     1
+    ],
+    "fully_in_compartment": [
+     0,
+     1
+    ],
+    "correct_alignment": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_utensils_kde-id-01.mp4",
+   "best": true
+  }
+ ],
+ "utensils|02": [
+  {
+   "c": "pi05",
+   "ok": false,
+   "p": 0.333,
+   "estop": false,
+   "t": 135.0,
+   "demo": "yukon_2026-09-15T13-12-24.412849",
+   "qa": {
+    "grasp_utensil": [
+     1,
+     1
+    ],
+    "lift_utensil": [
+     1,
+     1
+    ],
+    "some_compartment": [
+     0,
+     1
+    ],
+    "correct_compartment": [
+     0,
+     1
+    ],
+    "fully_in_compartment": [
+     0,
+     1
+    ],
+    "correct_alignment": [
+     0,
+     1
+    ]
+   },
+   "clip": "artifacts/clips/sergey_pi05_utensils_kde-id-02.mp4",
+   "best": true
+  },
+  {
+   "c": "flexpiroom",
+   "ok": false,
+   "p": 0.25,
+   "estop": false,
+   "t": 135.0,
+   "demo": "yukon_2026-09-15T13-12-24.412849",
+   "qa": {
+    "grasp_utensil": [
+     2,
+     2
+    ],
+    "lift_utensil": [
+     1,
+     2
+    ],
+    "some_compartment": [
+     0,
+     2
+    ],
+    "correct_compartment": [
+     0,
+     2
+    ],
+    "fully_in_compartment": [
+     0,
+     2
+    ],
+    "correct_alignment": [
+     0,
+     2
+    ]
+   },
+   "clip": "artifacts/clips/sergey_flexpiroom_utensils_kde-id-02.mp4",
+   "best": false
+  }
+ ]
+}

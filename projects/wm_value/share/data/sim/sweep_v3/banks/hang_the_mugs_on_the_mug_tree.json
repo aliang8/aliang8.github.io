@@ -1,0 +1,101 @@
+{
+ "task": "Hang the mugs on the mug tree.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:04:40-08:00",
+ "bank": {
+  "task": "Hang the mugs on the mug tree.",
+  "main_object": "grey mug",
+  "arms": [
+   "both"
+  ],
+  "happy_path": [
+   {
+    "step": "right arm: lower fingers over rim (grey mug) \u2014",
+    "when": "Both mugs sit on the table and the open right gripper is beside or above the grey mug without its rim between the fingers yet."
+   },
+   {
+    "step": "right arm: grasp rim (grey mug) \u2014",
+    "when": "The rim of the grey mug is between the open fingers of the right gripper on the table."
+   },
+   {
+    "step": "right arm: lift and carry mug to right branch (grey mug) \u2014",
+    "when": "The right gripper is closed on the grey mug on the table or away from the right branch of the wooden mug tree."
+   },
+   {
+    "step": "right arm: hook handle onto right branch (wooden mug tree) \u2014",
+    "when": "The right gripper holds the lifted grey mug beside a right branch of the wooden mug tree with its handle not yet over the peg."
+   },
+   {
+    "step": "right arm: release mug on right branch (grey mug) \u2014",
+    "when": "The handle of the grey mug rests over a right branch of the wooden mug tree while the right gripper is still closed on it."
+   },
+   {
+    "step": "right arm: withdraw from mug tree (wooden mug tree) \u2014",
+    "when": "The grey mug hangs on a right branch of the wooden mug tree, the red mug is on the table, and the open right gripper is still next to the grey mug."
+   },
+   {
+    "step": "left arm: approach mug on table (red mug) \u2014",
+    "when": "The grey mug hangs on the wooden mug tree with the right gripper clear, the red mug sits on the table, and the left gripper is not above the red mug yet."
+   },
+   {
+    "step": "left arm: lower fingers over rim (red mug) \u2014",
+    "when": "The grey mug hangs on the wooden mug tree and the open left gripper is above the red mug without its rim between the fingers yet."
+   },
+   {
+    "step": "left arm: grasp rim (red mug) \u2014",
+    "when": "The rim of the red mug sits between the open fingers of the left gripper on the table."
+   },
+   {
+    "step": "left arm: lift and carry mug to left branch (red mug) \u2014",
+    "when": "The left gripper is closed on the red mug on the table or away from the left branch of the wooden mug tree."
+   },
+   {
+    "step": "left arm: hook handle onto left branch (wooden mug tree) \u2014",
+    "when": "The left gripper holds the lifted red mug beside a left branch of the wooden mug tree with its handle not yet over the peg."
+   },
+   {
+    "step": "left arm: release mug on left branch (red mug) \u2014",
+    "when": "The handle of the red mug rests over a left branch of the wooden mug tree while the left gripper is still closed on it."
+   },
+   {
+    "step": "left arm: withdraw from mug tree (wooden mug tree) \u2014",
+    "when": "Both the grey mug and the red mug hang on the wooden mug tree and the open left gripper is still next to the red mug."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "right arm: pull back and realign handle with branch (grey mug) \u2014",
+    "when": "The right gripper holds the grey mug against the wooden mug tree with its handle past or missing the right branch."
+   },
+   {
+    "step": "left arm: pull back and realign handle with branch (red mug) \u2014",
+    "when": "The left gripper holds the red mug against the wooden mug tree with its handle past or missing the left branch."
+   },
+   {
+    "step": "left arm: rotate mug toward left branch (red mug) \u2014",
+    "when": "The left gripper holds the lifted red mug near the wooden mug tree with its handle turned away from the left branch."
+   },
+   {
+    "step": "left arm: open gripper and re-approach (grey mug)",
+    "when": "The left grasp missed: its fingers closed on air or on the table, or the grey mug is not between them."
+   },
+   {
+    "step": "right arm: open gripper and re-approach (grey mug)",
+    "when": "The right grasp missed: its fingers closed on air or on the table, or the grey mug is not between them."
+   },
+   {
+    "step": "left arm: pick up dropped (grey mug)",
+    "when": "The grey mug fell out of the left gripper and lies on the table within reach."
+   },
+   {
+    "step": "right arm: pick up dropped (grey mug)",
+    "when": "The grey mug fell out of the right gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Hang the mugs on the mug tree) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

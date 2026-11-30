@@ -1,0 +1,1060 @@
+[
+ {
+  "task": "hang_mugs",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-09-02T10-23-37.388769",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "tree_1",
+    "kind": "tree",
+    "xy_m": [
+     0.33497,
+     -0.3044
+    ],
+    "yaw_deg": 54.3
+   },
+   {
+    "name": "red_1",
+    "kind": "mug",
+    "xy_m": [
+     0.38789,
+     0.21487
+    ],
+    "yaw_deg": -180.53
+   },
+   {
+    "name": "white_1",
+    "kind": "mug",
+    "xy_m": [
+     0.26528,
+     -0.30322
+    ],
+    "yaw_deg": -98.95
+   },
+   {
+    "name": "brown_1",
+    "kind": "mug",
+    "xy_m": [
+     0.35475,
+     -0.37245
+    ],
+    "yaw_deg": 216.15
+   }
+  ],
+  "ic_dev_cm": 1.006550214669554,
+  "stage_v1": 1,
+  "stage_v2": 0,
+  "stage_v3": 2,
+  "stage_v4": 2,
+  "stage_v5": 4,
+  "stage": 2,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "s_per_plan": 9.723634377121925,
+  "motions": "right arm: withdraw from mug tree (wooden mug tree) \u2014 \u00d72 \u00b7 left arm: grasp rim (red mug) \u2014 \u00b7 left arm: open gripper and re-approach (grey mug) \u00d711",
+  "video": "/tmp/ltx_rs_v6/hang_mugs_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/hang_mugs_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.6667,
+  "rubric_done": [
+   "grasp_mug__1",
+   "lift_mug__1"
+  ],
+  "rubric_success": false,
+  "rubric_n": 3
+ },
+ {
+  "task": "hang_mugs",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-09-02T10-23-37.388769",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "tree_1",
+    "kind": "tree",
+    "xy_m": [
+     0.33739,
+     -0.26237
+    ],
+    "yaw_deg": 54.3
+   },
+   {
+    "name": "red_1",
+    "kind": "mug",
+    "xy_m": [
+     0.34156,
+     -0.18877
+    ],
+    "yaw_deg": 163.94
+   },
+   {
+    "name": "white_1",
+    "kind": "mug",
+    "xy_m": [
+     0.2677,
+     -0.2612
+    ],
+    "yaw_deg": -98.95
+   },
+   {
+    "name": "brown_1",
+    "kind": "mug",
+    "xy_m": [
+     0.34006,
+     -0.5469
+    ],
+    "yaw_deg": -183.01
+   }
+  ],
+  "ic_dev_cm": 1.2954339830526067,
+  "stage_v1": 0,
+  "stage_v2": 1,
+  "stage_v3": 2,
+  "stage_v4": 1,
+  "stage_v5": 1,
+  "stage": 1,
+  "success": false,
+  "plans": 9,
+  "holds": 0,
+  "rejected": 2,
+  "s_per_plan": 10.061801912263036,
+  "motions": "right arm: withdraw from mug tree (wooden mug tree) \u2014 \u00d72 \u00b7 left arm: withdraw from mug tree (wooden mug tree) \u2014 \u00d73 \u00b7 left arm: open gripper and re-approach (grey mug) \u00d73 \u00b7 left arm: withdraw from mug tree (wooden mug tree) \u2014",
+  "video": "/tmp/ltx_rs_v6/hang_mugs_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/hang_mugs_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 3,
+  "stage_live": 4
+ },
+ {
+  "task": "teabag",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-01T18-19-04.441433",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "teapot_1",
+    "kind": "teapot",
+    "xy_m": [
+     0.32562,
+     -0.31429
+    ],
+    "yaw_deg": -157.54
+   },
+   {
+    "name": "lid_1",
+    "kind": "lid",
+    "xy_m": [
+     0.51616,
+     -0.0239
+    ],
+    "yaw_deg": -44.86
+   },
+   {
+    "name": "teabag_1",
+    "kind": "teabag",
+    "xy_m": [
+     0.26676,
+     -0.54678
+    ],
+    "yaw_deg": 158.86
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.30358,
+     -0.53334
+    ],
+    "yaw_deg": 8.56
+   }
+  ],
+  "ic_dev_cm": 0.04914765227990548,
+  "stage_v1": 0,
+  "stage_v2": 3,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 1,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "s_per_plan": 10.130126737058163,
+  "motions": "right arm: return to tea bag on plate (brown tea bag) \u00b7 right arm: open gripper and re-approach (brown tea bag) \u00d73 \u00b7 right arm: return to tea bag on plate (brown tea bag) \u00d78 \u00b7 left arm: open gripper and re-approach (brown tea bag) \u00b7 right arm: open gripper and re-approach (brown tea bag)",
+  "video": "/tmp/ltx_rs_v6/teabag_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/teabag_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "teabag",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-01T18-03-48.410419",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "teapot_1",
+    "kind": "teapot",
+    "xy_m": [
+     0.4452,
+     -0.26746
+    ],
+    "yaw_deg": -131.19
+   },
+   {
+    "name": "lid_1",
+    "kind": "lid",
+    "xy_m": [
+     0.34587,
+     -0.0594
+    ],
+    "yaw_deg": -22.25
+   },
+   {
+    "name": "teabag_1",
+    "kind": "teabag",
+    "xy_m": [
+     0.35429,
+     -0.59364
+    ],
+    "yaw_deg": -109.74
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.35071,
+     -0.57923
+    ],
+    "yaw_deg": 4.26
+   }
+  ],
+  "ic_dev_cm": 0.0006006408669311521,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 0,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "s_per_plan": 9.705257310532033,
+  "motions": "right arm: return to tea bag on plate (brown tea bag) \u00b7 left arm: return to tea bag on plate (brown tea bag) \u00b7 right arm: return to tea bag on plate (brown tea bag) \u00d73 \u00b7 right arm: open gripper and re-approach (brown tea bag) \u00d75 \u00b7 right arm: return to tea bag on plate (brown tea bag) \u00d72 \u00b7 right arm: release tea bag into teapot (brown tea bag) \u00b7 right arm: withdraw gripper from teapot (black teapot",
+  "video": "/tmp/ltx_rs_v6/teabag_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/teabag_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "sweep",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-10T10-12-52.722370",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "pile_area_1",
+    "kind": "pile",
+    "xy_m": [
+     0.44921,
+     -0.28573
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "name": "dustpan_1",
+    "kind": "dustpan",
+    "xy_m": [
+     0.32622,
+     -0.47898
+    ],
+    "yaw_deg": 34.15
+   },
+   {
+    "name": "brush_1",
+    "kind": "brush",
+    "xy_m": [
+     0.43091,
+     -0.04599
+    ],
+    "yaw_deg": -87.97
+   },
+   {
+    "name": "mat_1",
+    "kind": "mat",
+    "xy_m": [
+     0.37518,
+     -0.27264
+    ],
+    "yaw_deg": -1.54
+   }
+  ],
+  "ic_dev_cm": 2.1211463732705083,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 2,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 6,
+  "s_per_plan": 10.168573914794251,
+  "motions": "left arm: lower fingers around handle (black dustpan); right arm: lower fingers around handle (black brush) \u00b7 left arm: approach handle (black dustpan); right arm: approach handle (black brush) \u00d72 \u00b7 right arm: open gripper and re-approach (black brush) \u00d74 \u00b7 left arm: hold dustpan flat on mat (black dustpan); right arm: sweep beans into dustpan (brown beans) \u00d74 \u00b7 both arms: hold still (task done) \u00b7",
+  "video": "/tmp/ltx_rs_v6/sweep_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/sweep_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "sweep",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-10T09-33-56.803538",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "pile_area_1",
+    "kind": "pile",
+    "xy_m": [
+     0.3419,
+     -0.28722
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "name": "dustpan_1",
+    "kind": "dustpan",
+    "xy_m": [
+     0.48363,
+     -0.05704
+    ],
+    "yaw_deg": 48.66
+   },
+   {
+    "name": "brush_1",
+    "kind": "brush",
+    "xy_m": [
+     0.4551,
+     -0.52141
+    ],
+    "yaw_deg": -108.78
+   },
+   {
+    "name": "mat_1",
+    "kind": "mat",
+    "xy_m": [
+     0.37518,
+     -0.27264
+    ],
+    "yaw_deg": -1.54
+   }
+  ],
+  "ic_dev_cm": 1.9300733722661865,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 2,
+  "stage": 1,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "s_per_plan": 9.854228681419045,
+  "motions": "left arm: lower fingers around handle (black dustpan); right arm: lower fingers around handle (black brush) \u00b7 right arm: open gripper and re-approach (black brush) \u00d79 \u00b7 left arm: regrasp handle (black dustpan); right arm: hold brush steady (black brush) \u00b7 right arm: open gripper and re-approach (black brush) \u00d73",
+  "video": "/tmp/ltx_rs_v6/sweep_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/sweep_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "toast",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-03T13-43-53.109579",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "toaster_1",
+    "kind": "toaster",
+    "xy_m": [
+     0.4966,
+     -0.29382
+    ],
+    "yaw_deg": 164.11
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.40335,
+     -0.03815
+    ],
+    "yaw_deg": 112.56
+   },
+   {
+    "name": "bread_1",
+    "kind": "bread",
+    "xy_m": [
+     0.50365,
+     -0.64193
+    ],
+    "yaw_deg": 84.56
+   },
+   {
+    "name": "board_1",
+    "kind": "board",
+    "xy_m": [
+     0.50949,
+     -0.64834
+    ],
+    "yaw_deg": 95.4
+   }
+  ],
+  "ic_dev_cm": 8.311955547973378,
+  "stage_v1": 1,
+  "stage_v2": 0,
+  "stage_v3": 1,
+  "stage_v4": 0,
+  "stage_v5": 1,
+  "stage": 1,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "s_per_plan": 9.929177181562409,
+  "motions": "right arm: approach bread slice (bread slice) \u00b7 right arm: lower fingers around bread slice (bread slice) \u00b7 right arm: open gripper and re-approach (bread slice) \u00d78 \u00b7 right arm: lift and realign bread with slot (white toaster) \u00b7 right arm: open gripper and re-approach (bread slice) \u00d73",
+  "video": "/tmp/ltx_rs_v6/toast_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/toast_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "toast",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-03T13-30-54.332285",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "toaster_1",
+    "kind": "toaster",
+    "xy_m": [
+     0.49013,
+     -0.24822
+    ],
+    "yaw_deg": 176.28
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.4034,
+     0.06222
+    ],
+    "yaw_deg": -90.17
+   },
+   {
+    "name": "bread_1",
+    "kind": "bread",
+    "xy_m": [
+     0.45492,
+     -0.66825
+    ],
+    "yaw_deg": -177.9
+   },
+   {
+    "name": "board_1",
+    "kind": "board",
+    "xy_m": [
+     0.47977,
+     -0.71388
+    ],
+    "yaw_deg": 45.48
+   }
+  ],
+  "ic_dev_cm": 8.29453647621195,
+  "stage_v1": 0,
+  "stage_v2": 1,
+  "stage_v3": 1,
+  "stage_v4": 0,
+  "stage_v5": 0,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 4,
+  "s_per_plan": 9.923574460437521,
+  "motions": "right arm: approach bread slice (bread slice) \u00b7 right arm: return to bread on plate (bread slice) \u00b7 right arm: open gripper and re-approach (bread slice) \u00d74 \u00b7 right arm: insert bread slice into slot (white toaster) \u00b7 right arm: release bread slice (bread slice) \u00b7 right arm: return to bread on plate (bread slice) \u00d73 \u00b7 right arm: open gripper and re-approach (bread slice) \u00d73",
+  "video": "/tmp/ltx_rs_v6/toast_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/toast_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "spill",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-17T14-33-19.974711",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "towel_1",
+    "kind": "towel",
+    "xy_m": [
+     0.4374,
+     -0.78966
+    ],
+    "yaw_deg": 6.8
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.25614,
+     -0.40096
+    ],
+    "yaw_deg": 59.15
+   },
+   {
+    "name": "mat_1",
+    "kind": "mat",
+    "xy_m": [
+     0.37765,
+     -0.26633
+    ],
+    "yaw_deg": -1.43
+   },
+   {
+    "name": "spill_area_1",
+    "kind": "spill",
+    "xy_m": [
+     0.32198,
+     -0.31731
+    ],
+    "yaw_deg": 3.73
+   }
+  ],
+  "ic_dev_cm": 0.006443274771719115,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 1,
+  "stage_v4": 1,
+  "stage_v5": 0,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "s_per_plan": 13.684779406059533,
+  "motions": "right arm: approach towel (beige towel) \u00d711 \u00b7 right arm: return to towel on table (beige towel) \u00b7 right arm: open gripper and re-approach (beige towel) \u00d72",
+  "video": "/tmp/ltx_rs_v6/spill_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/spill_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "spill",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-09-17T14-49-31.270657",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "towel_1",
+    "kind": "towel",
+    "xy_m": [
+     0.39323,
+     -0.80727
+    ],
+    "yaw_deg": -174.5
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.47451,
+     -0.34147
+    ],
+    "yaw_deg": 159.81
+   },
+   {
+    "name": "mat_1",
+    "kind": "mat",
+    "xy_m": [
+     0.37765,
+     -0.26633
+    ],
+    "yaw_deg": -1.43
+   },
+   {
+    "name": "spill_area_1",
+    "kind": "spill",
+    "xy_m": [
+     0.36362,
+     -0.25572
+    ],
+    "yaw_deg": -1.95
+   }
+  ],
+  "ic_dev_cm": 0.014362450539244245,
+  "stage_v1": 1,
+  "stage_v2": 1,
+  "stage_v3": 1,
+  "stage_v4": 0,
+  "stage_v5": 0,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "s_per_plan": 13.684779406059533,
+  "motions": "left arm: approach towel (beige towel) \u00b7 left arm: return to towel on table (beige towel) \u00b7 left arm: open gripper and re-approach (beige towel) \u00d73 \u00b7 left arm: return to towel on table (beige towel) \u00b7 left arm: open gripper and re-approach (beige towel) \u00d78",
+  "video": "/tmp/ltx_rs_v6/spill_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/spill_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "coffee",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-10-07T19-10-55.414433",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "keurig_1",
+    "kind": "keurig",
+    "xy_m": [
+     0.39622,
+     -0.42076
+    ],
+    "yaw_deg": 38.48
+   },
+   {
+    "name": "pod_1",
+    "kind": "pod",
+    "xy_m": [
+     0.28063,
+     -0.14481
+    ],
+    "yaw_deg": 138.0
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.2023,
+     -0.3219
+    ],
+    "yaw_deg": 120.57
+   }
+  ],
+  "ic_dev_cm": 0.000304361082500551,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 2,
+  "stage_v5": 0,
+  "stage": 3,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "s_per_plan": 12.592800356447697,
+  "motions": "left arm: approach coffee pod (coffee pod) \u00d73 \u00b7 left arm: lower fingers around pod (coffee pod) \u00b7 left arm: open gripper and re-approach (coffee pod) \u00d74 \u00b7 left arm: lift coffee pod (coffee pod) \u00b7 left arm: carry pod over machine slot (black coffee machine) \u00b7 right arm: lower pod into slot (coffee pod) \u00b7 left arm: lift coffee pod higher (coffee pod) \u00b7 left arm: withdraw from machine (black coffee m",
+  "video": "/tmp/ltx_rs_v6/coffee_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/coffee_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "coffee",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-08-31T14-19-55.117592",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "keurig_1",
+    "kind": "keurig",
+    "xy_m": [
+     0.42693,
+     -0.5002
+    ],
+    "yaw_deg": 3.0
+   },
+   {
+    "name": "pod_1",
+    "kind": "pod",
+    "xy_m": [
+     0.30603,
+     -0.33304
+    ],
+    "yaw_deg": 50.15
+   },
+   {
+    "name": "mug_1",
+    "kind": "mug",
+    "xy_m": [
+     0.46177,
+     0.04141
+    ],
+    "yaw_deg": 43.04
+   }
+  ],
+  "ic_dev_cm": 0.00043911549661691086,
+  "stage_v1": 0,
+  "stage_v2": 4,
+  "stage_v3": 0,
+  "stage_v4": 1,
+  "stage_v5": 0,
+  "stage": 0,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 4,
+  "s_per_plan": 12.592800356447697,
+  "motions": "left arm: approach coffee pod (coffee pod) \u00b7 right arm: approach coffee pod (coffee pod) \u00b7 left arm: approach coffee pod (coffee pod) \u00b7 right arm: approach coffee pod (coffee pod) \u00b7 right arm: return to pod on table (coffee pod) \u00b7 right arm: open gripper and re-approach (coffee pod) \u00d72 \u00b7 right arm: approach coffee pod (coffee pod) \u00b7 right arm: open gripper and re-approach (coffee pod) \u00d73 \u00b7 right a",
+  "video": "/tmp/ltx_rs_v6/coffee_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/coffee_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "sprinkler",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-10-08T08-30-31.562272",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "body_1",
+    "kind": "body",
+    "xy_m": [
+     0.2921,
+     -0.4255
+    ],
+    "yaw_deg": -174.22
+   },
+   {
+    "name": "riser_1",
+    "kind": "riser",
+    "xy_m": [
+     0.2399,
+     -0.20948
+    ],
+    "yaw_deg": -6.58
+   },
+   {
+    "name": "cap_1",
+    "kind": "cap",
+    "xy_m": [
+     0.36544,
+     -0.27389
+    ],
+    "yaw_deg": -160.79
+   }
+  ],
+  "ic_dev_cm": 0.06933847833310004,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 1,
+  "stage": 1,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "s_per_plan": 12.973521569510922,
+  "motions": "right arm: approach sprinkler body (black sprinkler body) \u00d72 \u00b7 right arm: open gripper and re-approach (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d72 \u00b7 left arm: open gripper and re-approach (black sprinkler body) \u00d72 \u00b7 left arm: lower cap onto body rim (black ring cap); right arm: steady body (black sprinkler body) \u00d73 \u00b7 left arm: release stem and approach cap ",
+  "video": "/tmp/ltx_rs_v6/sprinkler_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/sprinkler_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "sprinkler",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": "taro_2026-10-05T15-21-39.426980",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "body_1",
+    "kind": "body",
+    "xy_m": [
+     0.38205,
+     -0.07695
+    ],
+    "yaw_deg": 146.14
+   },
+   {
+    "name": "riser_1",
+    "kind": "riser",
+    "xy_m": [
+     0.37552,
+     -0.41057
+    ],
+    "yaw_deg": 24.74
+   },
+   {
+    "name": "cap_1",
+    "kind": "cap",
+    "xy_m": [
+     0.26831,
+     -0.2814
+    ],
+    "yaw_deg": -135.77
+   }
+  ],
+  "ic_dev_cm": 0.06901553630072066,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 1,
+  "stage_v5": 2,
+  "stage": 2,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "s_per_plan": 12.973521569510922,
+  "motions": "right arm: approach sprinkler body (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d77 \u00b7 left arm: lower cap onto body rim (black ring cap); right arm: steady body (black sprinkler body) \u00b7 left arm: release stem and approach cap (black ring cap) \u00d73 \u00b7 right arm: open gripper and re-approach (black sprinkler body) \u00d72",
+  "video": "/tmp/ltx_rs_v6/sprinkler_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/sprinkler_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6
+ },
+ {
+  "task": "rotor",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-10-19T17-38-26.013924",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "wheel_1",
+    "kind": "wheel",
+    "xy_m": [
+     0.42941,
+     -0.56533
+    ],
+    "yaw_deg": 161.66
+   },
+   {
+    "name": "tool_1",
+    "kind": "tool",
+    "xy_m": [
+     0.44134,
+     0.07576
+    ],
+    "yaw_deg": 68.94
+   }
+  ],
+  "ic_dev_cm": 0.13757773946446064,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 2,
+  "stage_v5": 0,
+  "stage": 1,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "s_per_plan": 13.404396654106677,
+  "motions": "left arm: return to tool on table (silver tool) \u00d72 \u00b7 left arm: lower fingers around tool (silver tool) \u00b7 left arm: open gripper and re-approach (silver tool) \u00d78 \u00b7 left arm: return to tool on table (silver tool) \u00b7 left arm: open gripper and re-approach (silver tool) \u00d72",
+  "video": "/tmp/ltx_rs_v6/rotor_dec/ep00_seed0/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/rotor_dec/ep00_seed0/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "rotor",
+  "sim": "raiden-sim mujoco4-pilots/Filament",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": "russet_2026-11-04T07-45-48.035418",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": [
+   {
+    "name": "wheel_1",
+    "kind": "wheel",
+    "xy_m": [
+     0.44956,
+     -0.61282
+    ],
+    "yaw_deg": 135.03
+   },
+   {
+    "name": "tool_1",
+    "kind": "tool",
+    "xy_m": [
+     0.43771,
+     0.0021
+    ],
+    "yaw_deg": 121.78
+   }
+  ],
+  "ic_dev_cm": 0.16220784165850688,
+  "stage_v1": 0,
+  "stage_v2": 0,
+  "stage_v3": 0,
+  "stage_v4": 0,
+  "stage_v5": 2,
+  "stage": 2,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "s_per_plan": 13.404396654106677,
+  "motions": "left arm: return to tool on table (silver tool) \u00d72 \u00b7 left arm: open gripper and re-approach (silver tool) \u00d710 \u00b7 left arm: return to tool on table (silver tool) \u00b7 left arm: grasp tool (silver tool)",
+  "video": "/tmp/ltx_rs_v6/rotor_dec/ep01_seed1/rollout_band.mp4",
+  "ticks": "/tmp/ltx_rs_v6/rotor_dec/ep01_seed1/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_up_tool"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5
+ },
+ {
+  "task": "hammer",
+  "sim": "Isaac twin (no IC bank)",
+  "episode": 0,
+  "seed": 92,
+  "ic_config": "none",
+  "ic_station": null,
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "stage_v1": null,
+  "stage_v2": null,
+  "stage_v3": null,
+  "stage_v4": null,
+  "stage_v5": null,
+  "stage": null,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "s_per_plan": 10.025425730505958,
+  "motions": "right arm: return to hammer on table (hammer) \u00d72 \u00b7 right arm: open gripper and re-approach (hammer) \u00d73 \u00b7 right arm: withdraw from pegboard (white pegboard) \u00b7 right arm: open gripper and re-approach (hammer) \u00d72 \u00b7 right arm: withdraw from pegboard (white pegboard) \u00b7 right arm: return to hammer on table (hammer) \u00d72 \u00b7 right arm: approach hammer (hammer) \u00b7 right arm: return to hammer on table (hammer) ",
+  "video": "/tmp/ltx_sim_v6/hammer_dec/ep00_seed92/rollout_band.mp4",
+  "ticks": "/tmp/ltx_sim_v6/hammer_dec/ep00_seed92/ticks.npz"
+ },
+ {
+  "task": "hammer",
+  "sim": "Isaac twin (no IC bank)",
+  "episode": 1,
+  "seed": 93,
+  "ic_config": "none",
+  "ic_station": null,
+  "ic_demo": null,
+  "ic_bank_commit": null,
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "stage_v1": null,
+  "stage_v2": null,
+  "stage_v3": null,
+  "stage_v4": null,
+  "stage_v5": null,
+  "stage": null,
+  "success": false,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 4,
+  "s_per_plan": 10.185721867484972,
+  "motions": "right arm: return to hammer on table (hammer) \u00d72 \u00b7 right arm: withdraw from pegboard (white pegboard) \u00b7 right arm: return to hammer on table (hammer) \u00d79 \u00b7 right arm: withdraw from pegboard (white pegboard) \u00b7 right arm: return to hammer on table (hammer)",
+  "video": "/tmp/ltx_sim_v6/hammer_dec/ep01_seed93/rollout_band.mp4",
+  "ticks": "/tmp/ltx_sim_v6/hammer_dec/ep01_seed93/ticks.npz"
+ }
+]

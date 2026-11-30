@@ -1,0 +1,101 @@
+[
+ {
+  "name": "realomin_train_0",
+  "setup": "realomin",
+  "split": "train",
+  "repo_id": "RealOmin/realomin_s1",
+  "episode": 16346,
+  "start_frame": 168,
+  "slot_texts": [
+   "Fold the striped shirt and put it on the pile of folded clothes.",
+   "both arms: release and adjust jaw positions (striped button-up shirt)",
+   "left arm: regrasp and lift shirt edge (striped button-up shirt); right arm: position and grasp opposite edge (striped button-up shirt)",
+   "left arm: draw fabric outward (striped button-up shirt); right arm: position and grasp opposite edge (striped button-up shirt)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.4894248121270068,
+   0.3875333963792623
+  ]
+ },
+ {
+  "name": "realomin_train_1",
+  "setup": "realomin",
+  "split": "train",
+  "repo_id": "RealOmin/realomin_s2",
+  "episode": 478,
+  "start_frame": 394,
+  "slot_texts": [
+   "Collect the loose items on the table and put them in the red box.",
+   "left arm: lower (silver packet); right arm: place and release (sunglasses)",
+   "left arm: withdraw and approach (white-and-blue packet); right arm: withdraw and approach (black rectangular item)",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.37672744271530634,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "realomin_train_2",
+  "setup": "realomin",
+  "split": "train",
+  "repo_id": "RealOmin/realomin_s3",
+  "episode": 96574,
+  "start_frame": 885,
+  "slot_texts": [
+   "Fold the sweater neatly and put it aside.",
+   "both arms: grasp folded garment for relocation (green and navy sweater)",
+   "both arms: move folded garment toward rear of surface (green and navy sweater)",
+   "both arms: set down and release folded garment (green and navy sweater)",
+   "both arms: withdraw from placed garment"
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   4
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9674235444859405,
+   0.9360428032760445
+  ]
+ }
+]

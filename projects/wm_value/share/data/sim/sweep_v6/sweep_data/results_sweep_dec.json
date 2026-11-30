@@ -1,0 +1,234 @@
+[
+ {
+  "task": "sweep",
+  "seed": 0,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 6,
+  "decision_mode": true,
+  "median_s_per_plan": 10.168573914794251,
+  "instruction": "sweep the beans into the dustpan",
+  "episode_id": "4ee42251b25b465782e9bc38697b710e",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-01",
+  "ic_index": 0,
+  "ic_demo": "taro_2026-09-10T10-12-52.722370",
+  "ic_station": "taro",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "pile_area_1",
+    "kind": "pile",
+    "xy_m": [
+     0.44921,
+     -0.28573
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "name": "dustpan_1",
+    "kind": "dustpan",
+    "xy_m": [
+     0.32622,
+     -0.47898
+    ],
+    "yaw_deg": 34.15
+   },
+   {
+    "name": "brush_1",
+    "kind": "brush",
+    "xy_m": [
+     0.43091,
+     -0.04599
+    ],
+    "yaw_deg": -87.97
+   },
+   {
+    "name": "mat_1",
+    "kind": "mat",
+    "xy_m": [
+     0.37518,
+     -0.27264
+    ],
+    "yaw_deg": -1.54
+   }
+  ],
+  "ic_realised": {
+   "mat": [
+    -0.032159999999999966,
+    -0.20501999999999992
+   ],
+   "dustpan": [
+    0.1744249596779994,
+    -0.25364823028362443
+   ],
+   "brush": [
+    -0.2616799086984975,
+    -0.21722698165140203
+   ],
+   "bean_1": [
+    -0.018893170745812017,
+    -0.13110775859104803
+   ],
+   "bean_2": [
+    -0.027882347739958867,
+    -0.13180657438715637
+   ],
+   "bean_3": [
+    -0.04027161022593506,
+    -0.13163646539844592
+   ]
+  },
+  "ic_designated_world": {
+   "mat": [
+    -0.032159999999999966,
+    -0.20501999999999992
+   ],
+   "dustpan": [
+    0.1741800000000001,
+    -0.25398
+   ],
+   "brush": [
+    -0.270200827864,
+    -0.21980019957799996
+   ],
+   "bean_1": [
+    -0.019069999999999976,
+    -0.13098999999999994
+   ],
+   "bean_2": [
+    -0.019069999999999976,
+    -0.13098999999999994
+   ],
+   "bean_3": [
+    -0.019069999999999976,
+    -0.13098999999999994
+   ]
+  }
+ },
+ {
+  "task": "sweep",
+  "seed": 1,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 1,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "decision_mode": true,
+  "median_s_per_plan": 9.854228681419045,
+  "instruction": "sweep the beans into the dustpan",
+  "episode_id": "90e0dae84fd446b78eefc83cc8c17bd2",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-02",
+  "ic_index": 1,
+  "ic_demo": "taro_2026-09-10T09-33-56.803538",
+  "ic_station": "taro",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "pile_area_1",
+    "kind": "pile",
+    "xy_m": [
+     0.3419,
+     -0.28722
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "name": "dustpan_1",
+    "kind": "dustpan",
+    "xy_m": [
+     0.48363,
+     -0.05704
+    ],
+    "yaw_deg": 48.66
+   },
+   {
+    "name": "brush_1",
+    "kind": "brush",
+    "xy_m": [
+     0.4551,
+     -0.52141
+    ],
+    "yaw_deg": -108.78
+   },
+   {
+    "name": "mat_1",
+    "kind": "mat",
+    "xy_m": [
+     0.37518,
+     -0.27264
+    ],
+    "yaw_deg": -1.54
+   }
+  ],
+  "ic_realised": {
+   "mat": [
+    -0.032159999999999966,
+    -0.20501999999999992
+   ],
+   "dustpan": [
+    -0.24737655589722038,
+    -0.09684284463987333
+   ],
+   "brush": [
+    0.18793676174964807,
+    -0.1881114345768218
+   ],
+   "bean_1": [
+    -0.01759171729054321,
+    -0.23827259776716028
+   ],
+   "bean_2": [
+    -0.007668258327721177,
+    -0.2217387289360053
+   ],
+   "bean_3": [
+    -0.022835105991389496,
+    -0.2219115762072661
+   ]
+  },
+  "ic_designated_world": {
+   "mat": [
+    -0.032159999999999966,
+    -0.20501999999999992
+   ],
+   "dustpan": [
+    -0.24776,
+    -0.09656999999999993
+   ],
+   "brush": [
+    0.18087833582000012,
+    -0.18698027086599994
+   ],
+   "bean_1": [
+    -0.017579999999999985,
+    -0.2383
+   ],
+   "bean_2": [
+    -0.017579999999999985,
+    -0.2383
+   ],
+   "bean_3": [
+    -0.017579999999999985,
+    -0.2383
+   ]
+  }
+ }
+]

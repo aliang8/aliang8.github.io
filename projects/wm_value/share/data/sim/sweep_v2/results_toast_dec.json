@@ -1,0 +1,38 @@
+[
+ {
+  "task": "toast",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "decision_mode": true,
+  "median_s_per_plan": 10.201018537394702,
+  "instruction": "put the bread in the toaster",
+  "episode_id": "51b80cb28a624747980249abe4ac3db9",
+  "sim": "raiden-sim",
+  "envs_per_process": 1
+ },
+ {
+  "task": "toast",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "stage": 1,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 10.125473730964586,
+  "instruction": "put the bread in the toaster",
+  "episode_id": "c5da741cca824a219d3bcd8f7e210cba",
+  "sim": "raiden-sim",
+  "envs_per_process": 1
+ }
+]

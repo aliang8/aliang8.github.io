@@ -1,0 +1,101 @@
+[
+ {
+  "name": "molmo_yam_val_0",
+  "setup": "molmo_yam",
+  "split": "val",
+  "repo_id": "molmo_yam",
+  "episode": 4375,
+  "start_frame": 1624,
+  "slot_texts": [
+   "Grasp phone, plug charger, switch on socket.",
+   "right arm: press socket switch on (switched power strip)",
+   "both arms: retreat to parked position",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9910187347808258,
+   0.04004007299179118
+  ]
+ },
+ {
+  "name": "molmo_yam_val_1",
+  "setup": "molmo_yam",
+  "split": "val",
+  "repo_id": "molmo_yam",
+  "episode": 5740,
+  "start_frame": 555,
+  "slot_texts": [
+   "Place blue sequin fabric, black cloth, and blue towel into container.",
+   "right arm: lift and transport (remaining right black cloth piece)",
+   "right arm: lower and arrange (remaining right black cloth piece)",
+   "left arm: approach (blue towel); right arm: release (remaining right black cloth piece)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.8777120276949243,
+   0.08056452264497291
+  ]
+ },
+ {
+  "name": "molmo_yam_val_2",
+  "setup": "molmo_yam",
+  "split": "val",
+  "repo_id": "molmo_yam",
+  "episode": 8462,
+  "start_frame": 565,
+  "slot_texts": [
+   "Pick up the black shirt, lay it flat, fold sleeves inward, fold bottom up, and place neatly on the pile.",
+   "left arm: grasp near shoulder edge (black shirt)",
+   "both arms: pull edges to straighten shirt (black shirt)",
+   "right arm: release and reposition at hem edge (black shirt)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.638019817817432,
+   0.04522499762478151
+  ]
+ }
+]

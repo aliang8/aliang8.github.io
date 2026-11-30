@@ -1,0 +1,66 @@
+{
+ "task": "Hang the hammer on the pegboard.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T17:43:36-08:00",
+ "bank": {
+  "task": "Hang the hammer on the pegboard.",
+  "main_object": "black hammer",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach hammer (black hammer)",
+    "when": "The black hammer is on the table and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around handle (black hammer)",
+    "when": "The open {arm} gripper is above the handle of the black hammer but the handle is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp handle (black hammer)",
+    "when": "The handle of the black hammer sits between the open {arm} fingers, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift hammer (black hammer)",
+    "when": "The {arm} gripper is closed with the hammer handle between its fingers and the hammer is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry hammer toward pegboard (white pegboard)",
+    "when": "The {arm} gripper holds the lifted black hammer but it is not near the white pegboard yet."
+   },
+   {
+    "step": "{arm} arm: hook hammer onto peg (white pegboard)",
+    "when": "The held black hammer is at the white pegboard but not yet supported by a peg."
+   },
+   {
+    "step": "{arm} arm: release hammer (black hammer)",
+    "when": "The black hammer is hanging from the peg and the {arm} gripper still holds the handle."
+   },
+   {
+    "step": "{arm} arm: withdraw from pegboard (white pegboard)",
+    "when": "The black hammer hangs on the pegboard and the open {arm} gripper is still in front of it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to hammer on table (black hammer)",
+    "when": "The {arm} gripper is empty and moving toward the pegboard while the hammer remains on the table."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (black hammer)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the black hammer is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (black hammer)",
+    "when": "The black hammer fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Hang the hammer on the pegboard) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

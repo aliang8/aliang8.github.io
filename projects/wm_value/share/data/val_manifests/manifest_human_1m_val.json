@@ -1,0 +1,101 @@
+[
+ {
+  "name": "human_1m_val_0",
+  "setup": "human_1m",
+  "split": "val",
+  "repo_id": "batch_309e1503c28f4f0e9bf2f9b7ba8c49dc__shard_04",
+  "episode": 1035,
+  "start_frame": 1162,
+  "slot_texts": [
+   "The person uses tongs to place the cotton balls into the jar one by one.",
+   "Hold the jar with the left hand, pick up the cotton ball on the left side of the table with the tweezers with the right hand, and place the cotton ball into the jar with the tweezers with the right hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ },
+ {
+  "name": "human_1m_val_1",
+  "setup": "human_1m",
+  "split": "val",
+  "repo_id": "batch_cd8edae201535641211ce15edcf04f4f__shard_06",
+  "episode": 1500,
+  "start_frame": 236,
+  "slot_texts": [
+   "The person picks up a test strip and sprays perfume onto it.",
+   "Hold the test strip with the left hand, and spray the perfume onto the test strip with the right hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ },
+ {
+  "name": "human_1m_val_2",
+  "setup": "human_1m",
+  "split": "val",
+  "repo_id": "batch_5e6ecaf892019828fc23cb99adaa4201__shard_05",
+  "episode": 736,
+  "start_frame": 3691,
+  "slot_texts": [
+   "The person opens the wireless mouse battery compartments, uses a flathead screwdriver to remove the batteries one by one, and places them separately.",
+   "Hold the black wireless mouse with the left hand, remove the battery cover with the right hand, and place the battery cover on the table with the right hand.",
+   "Hold the black wireless mouse with the left hand, and pick up the screwdriver with the right hand.",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ }
+]

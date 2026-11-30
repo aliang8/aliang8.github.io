@@ -1,0 +1,77 @@
+{
+ "task": "Sweep the beans into the dustpan.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:18:41-08:00",
+ "bank": {
+  "task": "Sweep the beans into the dustpan.",
+  "main_object": "black brush",
+  "arms": [
+   "both"
+  ],
+  "happy_path": [
+   {
+    "step": "left arm: approach handle (black dustpan); right arm: approach handle (black brush)",
+    "when": "The black dustpan lies on the left and the black brush lies on the right, and neither open gripper is above its handle yet."
+   },
+   {
+    "step": "left arm: lower fingers around handle (black dustpan); right arm: lower fingers around handle (black brush)",
+    "when": "The open left gripper is above the dustpan handle and the open right gripper is above the brush handle, not yet around them."
+   },
+   {
+    "step": "left arm: grasp handle (black dustpan); right arm: grasp handle (black brush)",
+    "when": "The dustpan handle sits between the open left fingers and the brush handle sits between the open right fingers."
+   },
+   {
+    "step": "left arm: lift dustpan over mat (black dustpan); right arm: lift brush over mat (black brush)",
+    "when": "Both grippers are closed on the handles while the black dustpan and black brush still rest at the sides of the table."
+   },
+   {
+    "step": "left arm: place dustpan near beans (black dustpan); right arm: lower bristles behind beans (black brush)",
+    "when": "Both tools are lifted above the black mat, and the dustpan lip is not yet resting next to the brown beans."
+   },
+   {
+    "step": "left arm: hold dustpan flat on mat (black dustpan); right arm: sweep beans into dustpan (brown beans)",
+    "when": "The black dustpan rests flat on the mat facing the brown beans and the black brush bristles touch the mat behind the beans."
+   },
+   {
+    "step": "left arm: lift dustpan slightly (black dustpan); right arm: lift brush away (black brush)",
+    "when": "All brown beans lie inside the black dustpan while the black brush is still down at the dustpan lip."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "left arm: hold dustpan flat (black dustpan); right arm: move brush behind remaining beans (black brush)",
+    "when": "The black brush has swept up to the black dustpan, but one or more brown beans still lie outside on the mat."
+   },
+   {
+    "step": "left arm: press dustpan lip onto mat (black dustpan); right arm: hold brush behind beans (black brush)",
+    "when": "Both tools are near the brown beans, but the front lip of the black dustpan is raised off the mat instead of resting flat."
+   },
+   {
+    "step": "left arm: regrasp handle (black dustpan); right arm: hold brush steady (black brush)",
+    "when": "The right gripper holds the black brush, but the left gripper missed or slipped off the black dustpan handle."
+   },
+   {
+    "step": "left arm: open gripper and re-approach (black brush)",
+    "when": "The left grasp missed: its fingers closed on air or on the table, or the black brush is not between them."
+   },
+   {
+    "step": "right arm: open gripper and re-approach (black brush)",
+    "when": "The right grasp missed: its fingers closed on air or on the table, or the black brush is not between them."
+   },
+   {
+    "step": "left arm: pick up dropped (black brush)",
+    "when": "The black brush fell out of the left gripper and lies on the table within reach."
+   },
+   {
+    "step": "right arm: pick up dropped (black brush)",
+    "when": "The black brush fell out of the right gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Sweep the beans into the dustpan) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

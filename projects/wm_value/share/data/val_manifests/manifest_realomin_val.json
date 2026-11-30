@@ -1,0 +1,101 @@
+[
+ {
+  "name": "realomin_val_0",
+  "setup": "realomin",
+  "split": "val",
+  "repo_id": "RealOmin/realomin_s2",
+  "episode": 1546,
+  "start_frame": 1101,
+  "slot_texts": [
+   "Tidy the loose objects into the open box.",
+   "both arms: remain clear of the objects",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.3249704270303817,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "realomin_val_1",
+  "setup": "realomin",
+  "split": "val",
+  "repo_id": "RealOmin/realomin_s3",
+  "episode": 170055,
+  "start_frame": 215,
+  "slot_texts": [
+   "Put the loose jewelry and hair accessories into the tray.",
+   "left arm: grasp scrunchie (orange scrunchie); right arm: grasp bracelet (beaded bracelet)",
+   "both arms: carry first pair to tray (orange scrunchie and beaded bracelet)",
+   "left arm: lower scrunchie (orange scrunchie); right arm: lower bracelet (beaded bracelet)",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.24198135377326965,
+   0.2799011650107918
+  ]
+ },
+ {
+  "name": "realomin_val_2",
+  "setup": "realomin",
+  "split": "val",
+  "repo_id": "RealOmin/realomin_s1",
+  "episode": 992,
+  "start_frame": 1218,
+  "slot_texts": [
+   "clean container",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+{
+ "task": "Hang the mug on the mug tree.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T05:12:51-08:00",
+ "bank": {
+  "task": "Hang the mug on the mug tree.",
+  "main_object": "white mug",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach mug (white mug)",
+    "when": "The white mug is on the table and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around mug (white mug)",
+    "when": "The open {arm} gripper is above the white mug but the mug is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp mug (white mug)",
+    "when": "The white mug sits between the open {arm} fingers, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift mug (white mug)",
+    "when": "The {arm} gripper is closed on the white mug and the mug is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry mug toward tree (wooden mug tree)",
+    "when": "The {arm} gripper holds the lifted white mug but it is not near a peg on the wooden mug tree yet."
+   },
+   {
+    "step": "{arm} arm: hook handle over peg (wooden mug tree)",
+    "when": "The white mug is held near a peg of the wooden mug tree but the handle is not resting on the peg yet."
+   },
+   {
+    "step": "{arm} arm: release mug (white mug)",
+    "when": "The white mug handle is resting on the peg and the {arm} gripper is still holding the mug."
+   },
+   {
+    "step": "{arm} arm: withdraw from tree (wooden mug tree)",
+    "when": "The white mug is hanging from the peg and the open {arm} gripper is still near it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to mug on table (white mug)",
+    "when": "The {arm} arm moved toward the tree with an empty gripper while the mug is still on the table."
+   },
+   {
+    "step": "{arm} arm: lift mug higher to clear peg (wooden mug tree)",
+    "when": "The {arm} gripper holds the mug near the tree but the mug is too low to hook the handle over the peg."
+   },
+   {
+    "step": "{arm} arm: realign handle with peg (wooden mug tree)",
+    "when": "The held white mug is touching a peg but the handle is not positioned to slide over it."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (white mug)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the white mug is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (white mug)",
+    "when": "The white mug fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Hang the mug on the mug tree) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

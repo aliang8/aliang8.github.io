@@ -1,0 +1,101 @@
+[
+ {
+  "name": "hifi_umi_train_0",
+  "setup": "hifi_umi",
+  "split": "train",
+  "repo_id": "HiFi-UMI-2K/chunk-0189/part-0000",
+  "episode": 424,
+  "start_frame": 73,
+  "slot_texts": [
+   "Pick up the aromatherapy from the corner of the sink countertop.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.03835045436538121,
+   0.03835045436538121
+  ]
+ },
+ {
+  "name": "hifi_umi_train_1",
+  "setup": "hifi_umi",
+  "split": "train",
+  "repo_id": "HiFi-UMI-2K/chunk-0213/part-0000",
+  "episode": 325,
+  "start_frame": 194,
+  "slot_texts": [
+   "Scrub big plates with a loofah.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0410899965837152,
+   0.07943733288423466
+  ]
+ },
+ {
+  "name": "hifi_umi_train_2",
+  "setup": "hifi_umi",
+  "split": "train",
+  "repo_id": "HiFi-UMI-2K/chunk-0268/part-0000",
+  "episode": 322,
+  "start_frame": 109,
+  "slot_texts": [
+   "Pick up the book from the sofa.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   false,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.7259004009611714,
+   0.635380645995239
+  ]
+ }
+]

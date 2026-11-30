@@ -1,0 +1,101 @@
+[
+ {
+  "name": "fineart_val_0",
+  "setup": "fineart",
+  "split": "val",
+  "repo_id": "FineART",
+  "episode": 1271,
+  "start_frame": 3562,
+  "slot_texts": [
+   "Fold microfiber towels",
+   "spread the orange towel on the table with both hands and fold the orange towel on the table with both hands",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.3712075514895158,
+   0.1984736275771308
+  ]
+ },
+ {
+  "name": "fineart_val_1",
+  "setup": "fineart",
+  "split": "val",
+  "repo_id": "FineART",
+  "episode": 4076,
+  "start_frame": 919,
+  "slot_texts": [
+   "Put the slides on the shelf",
+   "pick up the right pink slipper from the top left of the table using the left hand",
+   "hand over the pink slipper from the left hand to the right hand.",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.2409641121204521,
+   0.5106708069065552
+  ]
+ },
+ {
+  "name": "fineart_val_2",
+  "setup": "fineart",
+  "split": "val",
+  "repo_id": "FineART",
+  "episode": 5853,
+  "start_frame": 827,
+  "slot_texts": [
+   "Put the caps into the bins",
+   "place the pink cap into the left plastic bin on the table with the right hand.",
+   "pick up the black cap from the left side of the surface with the right hand while supporting it with the left hand",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.44163957777723134,
+   0.4089253627878941
+  ]
+ }
+]

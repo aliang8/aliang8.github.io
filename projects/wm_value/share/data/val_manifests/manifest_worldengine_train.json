@@ -1,0 +1,101 @@
+[
+ {
+  "name": "worldengine_train_0",
+  "setup": "worldengine",
+  "split": "train",
+  "repo_id": "worldengine",
+  "episode": 590,
+  "start_frame": 407,
+  "slot_texts": [
+   "Arrange all shoes into matching pairs.",
+   "pick up the red shoe from the top right side of the surface with the right hand.",
+   "place the red shoe on the center left of the surface to the right of the other red shoe with the right hand.",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9889390711996313,
+   0.9991117261461475
+  ]
+ },
+ {
+  "name": "worldengine_train_1",
+  "setup": "worldengine",
+  "split": "train",
+  "repo_id": "worldengine",
+  "episode": 1766,
+  "start_frame": 699,
+  "slot_texts": [
+   "Pack items into a bag and close the zipper.",
+   "open the zipper of the gray bag with the right arm while holding the gray bag with the left arm",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.11267646310345177,
+   0.8694101818631642
+  ]
+ },
+ {
+  "name": "worldengine_train_2",
+  "setup": "worldengine",
+  "split": "train",
+  "repo_id": "worldengine",
+  "episode": 1830,
+  "start_frame": 1391,
+  "slot_texts": [
+   "Pack items into a bag and close the zipper.",
+   "place the red and black box into the lunchbox with the left hand while holding the lunchbox with the right hand",
+   "grasp the left side of the open checkered bag with the left hand while releasing the right side of the open checkered bag with the right hand",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.24336702626817425,
+   0.010667175563245503
+  ]
+ }
+]

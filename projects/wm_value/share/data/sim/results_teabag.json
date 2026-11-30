@@ -1,0 +1,41 @@
+[
+ {
+  "task": "teabag",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 2,
+  "median_s_per_plan": 5.934492454398423,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "5663c387ba2a47ff8aa2b029b31e3909"
+ },
+ {
+  "task": "teabag",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 1,
+  "median_s_per_plan": 5.872081850538962,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "3026ee725e5d492d89f953edbd0e67b6"
+ },
+ {
+  "task": "teabag",
+  "seed": 94,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 2,
+  "median_s_per_plan": 5.716378834913485,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "9987f6f574454fc3812751996c8a0057"
+ }
+]

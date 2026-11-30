@@ -1,0 +1,101 @@
+[
+ {
+  "name": "human_1m_train_0",
+  "setup": "human_1m",
+  "split": "train",
+  "repo_id": "batch_309e1503c28f4f0e9bf2f9b7ba8c49dc__shard_06",
+  "episode": 62,
+  "start_frame": 305,
+  "slot_texts": [
+   "The person picks up the chalk sticks one by one, adjusts their orientation, and neatly places them into the storage box.",
+   "Hold the storage box with the left hand, and place a green chalk into the storage box with the right hand.",
+   "Hold the storage box with the left hand, and pick up a yellow chalk from the right side of the table with the right hand.",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ },
+ {
+  "name": "human_1m_train_1",
+  "setup": "human_1m",
+  "split": "train",
+  "repo_id": "batch_056f1336f4ddd77513e0332a660cd0fe__shard_03",
+  "episode": 1029,
+  "start_frame": 551,
+  "slot_texts": [
+   "The person places the lids onto the open thermos bottles and closes them one by one.",
+   "Hold the blue thermos cup with the left hand, and screw the lid onto the blue thermos cup with the right hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ },
+ {
+  "name": "human_1m_train_2",
+  "setup": "human_1m",
+  "split": "train",
+  "repo_id": "batch_3e838ad7b17afe80a478caa8c5566c6e__shard_03",
+  "episode": 1639,
+  "start_frame": 225,
+  "slot_texts": [
+   "The person opens a drawer, removes tea bags one by one and places them on the table, then closes the drawer.",
+   "Hold the storage box with the left hand, and open the top drawer with the right hand.",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   NaN,
+   NaN
+  ]
+ }
+]

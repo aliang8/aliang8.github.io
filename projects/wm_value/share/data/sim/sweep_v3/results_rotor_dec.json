@@ -1,0 +1,38 @@
+[
+ {
+  "task": "rotor",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 1,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 12.724566605640575,
+  "instruction": "place the tool on the rotor",
+  "episode_id": "8527b4bddbe24300825e6de144761e38",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ },
+ {
+  "task": "rotor",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 1,
+  "rejected": 12,
+  "decision_mode": true,
+  "median_s_per_plan": 12.724566605640575,
+  "instruction": "place the tool on the rotor",
+  "episode_id": "0b310457476649c1963f2ff9e857ae30",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ }
+]

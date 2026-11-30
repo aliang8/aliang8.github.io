@@ -1,0 +1,101 @@
+[
+ {
+  "name": "tri_lbm_val_0",
+  "setup": "tri_lbm",
+  "split": "val",
+  "repo_id": "TRI_BimanualPackFruitsInBowlIntoPaperBag",
+  "episode": 128,
+  "start_frame": 519,
+  "slot_texts": [
+   "Pack fruits in bowl into paper bag",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.03303587858378466,
+   0.03588212418543411
+  ]
+ },
+ {
+  "name": "tri_lbm_val_1",
+  "setup": "tri_lbm",
+  "split": "val",
+  "repo_id": "TRI_BimanualPrepareFoodForOven",
+  "episode": 12,
+  "start_frame": 158,
+  "slot_texts": [
+   "Prepare food for oven",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.12416880081851532,
+   0.16467167361186522
+  ]
+ },
+ {
+  "name": "tri_lbm_val_2",
+  "setup": "tri_lbm",
+  "split": "val",
+  "repo_id": "TRI_BimanualSortFruitByTypeAndColorOntoTieredTray",
+  "episode": 95,
+  "start_frame": 54,
+  "slot_texts": [
+   "Sort fruit by type and color onto tiered tray",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.9999776019549238
+  ]
+ }
+]

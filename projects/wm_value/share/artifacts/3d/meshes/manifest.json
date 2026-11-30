@@ -1,0 +1,562 @@
+{
+ "station/station": {
+  "file": "station_station.glb",
+  "faces": 38002,
+  "kind": "station",
+  "body": "station/station",
+  "task": null
+ },
+ "left/arm": {
+  "file": "left_arm.glb",
+  "faces": 4880,
+  "kind": "robot",
+  "body": "left/arm",
+  "task": null
+ },
+ "left/link_1": {
+  "file": "left_link_1.glb",
+  "faces": 1500,
+  "kind": "robot",
+  "body": "left/link_1",
+  "task": null
+ },
+ "left/link_2": {
+  "file": "left_link_2.glb",
+  "faces": 6934,
+  "kind": "robot",
+  "body": "left/link_2",
+  "task": null
+ },
+ "left/link_3": {
+  "file": "left_link_3.glb",
+  "faces": 6989,
+  "kind": "robot",
+  "body": "left/link_3",
+  "task": null
+ },
+ "left/link_4": {
+  "file": "left_link_4.glb",
+  "faces": 1500,
+  "kind": "robot",
+  "body": "left/link_4",
+  "task": null
+ },
+ "left/link_5": {
+  "file": "left_link_5.glb",
+  "faces": 1136,
+  "kind": "robot",
+  "body": "left/link_5",
+  "task": null
+ },
+ "left/link_6": {
+  "file": "left_link_6.glb",
+  "faces": 26556,
+  "kind": "robot",
+  "body": "left/link_6",
+  "task": null
+ },
+ "left/link_left_finger": {
+  "file": "left_link_left_finger.glb",
+  "faces": 14778,
+  "kind": "robot",
+  "body": "left/link_left_finger",
+  "task": null
+ },
+ "left/link_right_finger": {
+  "file": "left_link_right_finger.glb",
+  "faces": 14982,
+  "kind": "robot",
+  "body": "left/link_right_finger",
+  "task": null
+ },
+ "right/arm": {
+  "file": "right_arm.glb",
+  "faces": 4880,
+  "kind": "robot",
+  "body": "right/arm",
+  "task": null
+ },
+ "right/link_1": {
+  "file": "right_link_1.glb",
+  "faces": 1500,
+  "kind": "robot",
+  "body": "right/link_1",
+  "task": null
+ },
+ "right/link_2": {
+  "file": "right_link_2.glb",
+  "faces": 6934,
+  "kind": "robot",
+  "body": "right/link_2",
+  "task": null
+ },
+ "right/link_3": {
+  "file": "right_link_3.glb",
+  "faces": 6989,
+  "kind": "robot",
+  "body": "right/link_3",
+  "task": null
+ },
+ "right/link_4": {
+  "file": "right_link_4.glb",
+  "faces": 1500,
+  "kind": "robot",
+  "body": "right/link_4",
+  "task": null
+ },
+ "right/link_5": {
+  "file": "right_link_5.glb",
+  "faces": 1136,
+  "kind": "robot",
+  "body": "right/link_5",
+  "task": null
+ },
+ "right/link_6": {
+  "file": "right_link_6.glb",
+  "faces": 26424,
+  "kind": "robot",
+  "body": "right/link_6",
+  "task": null
+ },
+ "right/link_left_finger": {
+  "file": "right_link_left_finger.glb",
+  "faces": 14778,
+  "kind": "robot",
+  "body": "right/link_left_finger",
+  "task": null
+ },
+ "right/link_right_finger": {
+  "file": "right_link_right_finger.glb",
+  "faces": 14982,
+  "kind": "robot",
+  "body": "right/link_right_finger",
+  "task": null
+ },
+ "hang_mugs/mug_tree": {
+  "file": "hang_mugs_mug_tree.glb",
+  "faces": 8528,
+  "kind": "object",
+  "body": "mug_tree",
+  "task": "hang_mugs"
+ },
+ "hang_mugs/mug_red": {
+  "file": "hang_mugs_mug_red.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "mug_red",
+  "task": "hang_mugs"
+ },
+ "hang_mugs/mug_white": {
+  "file": "hang_mugs_mug_white.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "mug_white",
+  "task": "hang_mugs"
+ },
+ "hang_mugs/mug_white_2": {
+  "file": "hang_mugs_mug_white_2.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "mug_white_2",
+  "task": "hang_mugs"
+ },
+ "hang_mugs/mug_brown": {
+  "file": "hang_mugs_mug_brown.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "mug_brown",
+  "task": "hang_mugs"
+ },
+ "teabag/teapot": {
+  "file": "teabag_teapot.glb",
+  "faces": 4158,
+  "kind": "object",
+  "body": "teapot",
+  "task": "teabag"
+ },
+ "teabag/lid": {
+  "file": "teabag_lid.glb",
+  "faces": 2776,
+  "kind": "object",
+  "body": "lid",
+  "task": "teabag"
+ },
+ "teabag/plate": {
+  "file": "teabag_plate.glb",
+  "faces": 12648,
+  "kind": "object",
+  "body": "plate",
+  "task": "teabag"
+ },
+ "teabag/teabag": {
+  "file": "teabag_teabag.glb",
+  "faces": 814,
+  "kind": "object",
+  "body": "teabag",
+  "task": "teabag"
+ },
+ "sweep/mat": {
+  "file": "sweep_mat.glb",
+  "faces": 696,
+  "kind": "object",
+  "body": "mat",
+  "task": "sweep"
+ },
+ "sweep/dustpan": {
+  "file": "sweep_dustpan.glb",
+  "faces": 12128,
+  "kind": "object",
+  "body": "dustpan",
+  "task": "sweep"
+ },
+ "sweep/brush": {
+  "file": "sweep_brush.glb",
+  "faces": 5220,
+  "kind": "object",
+  "body": "brush",
+  "task": "sweep"
+ },
+ "sweep/bean_1": {
+  "file": "sweep_bean_1.glb",
+  "faces": 74,
+  "kind": "object",
+  "body": "bean_1",
+  "task": "sweep"
+ },
+ "sweep/bean_2": {
+  "file": "sweep_bean_2.glb",
+  "faces": 74,
+  "kind": "object",
+  "body": "bean_2",
+  "task": "sweep"
+ },
+ "sweep/bean_3": {
+  "file": "sweep_bean_3.glb",
+  "faces": 74,
+  "kind": "object",
+  "body": "bean_3",
+  "task": "sweep"
+ },
+ "toast/toaster": {
+  "file": "toast_toaster.glb",
+  "faces": 3790,
+  "kind": "object",
+  "body": "toaster",
+  "task": "toast"
+ },
+ "toast/board": {
+  "file": "toast_board.glb",
+  "faces": 9350,
+  "kind": "object",
+  "body": "board",
+  "task": "toast"
+ },
+ "toast/plate": {
+  "file": "toast_plate.glb",
+  "faces": 20000,
+  "kind": "object",
+  "body": "plate",
+  "task": "toast"
+ },
+ "toast/bread": {
+  "file": "toast_bread.glb",
+  "faces": 2160,
+  "kind": "object",
+  "body": "bread",
+  "task": "toast"
+ },
+ "spill/mat": {
+  "file": "spill_mat.glb",
+  "faces": 696,
+  "kind": "object",
+  "body": "mat",
+  "task": "spill"
+ },
+ "spill/mug": {
+  "file": "spill_mug.glb",
+  "faces": 3976,
+  "kind": "object",
+  "body": "mug",
+  "task": "spill"
+ },
+ "spill/towel": {
+  "file": "spill_towel.glb",
+  "faces": 8234,
+  "kind": "object",
+  "body": "towel",
+  "task": "spill"
+ },
+ "coffee/keurig": {
+  "file": "coffee_keurig.glb",
+  "faces": 6108,
+  "kind": "object",
+  "body": "keurig",
+  "task": "coffee"
+ },
+ "coffee/pod": {
+  "file": "coffee_pod.glb",
+  "faces": 1680,
+  "kind": "object",
+  "body": "pod",
+  "task": "coffee"
+ },
+ "coffee/mug": {
+  "file": "coffee_mug.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "mug",
+  "task": "coffee"
+ },
+ "sprinkler/body": {
+  "file": "sprinkler_body.glb",
+  "faces": 15000,
+  "kind": "object",
+  "body": "body",
+  "task": "sprinkler"
+ },
+ "sprinkler/riser": {
+  "file": "sprinkler_riser.glb",
+  "faces": 20000,
+  "kind": "object",
+  "body": "riser",
+  "task": "sprinkler"
+ },
+ "sprinkler/cap": {
+  "file": "sprinkler_cap.glb",
+  "faces": 20000,
+  "kind": "object",
+  "body": "cap",
+  "task": "sprinkler"
+ },
+ "rotor/wheel": {
+  "file": "rotor_wheel.glb",
+  "faces": 18808,
+  "kind": "object",
+  "body": "wheel",
+  "task": "rotor"
+ },
+ "rotor/tool": {
+  "file": "rotor_tool.glb",
+  "faces": 12898,
+  "kind": "object",
+  "body": "tool",
+  "task": "rotor"
+ },
+ "pick_banana/banana": {
+  "file": "pick_banana_banana.glb",
+  "faces": 4312,
+  "kind": "object",
+  "body": "banana",
+  "task": "pick_banana"
+ },
+ "flip_cup/cup": {
+  "file": "flip_cup_cup.glb",
+  "faces": 3760,
+  "kind": "object",
+  "body": "cup",
+  "task": "flip_cup"
+ },
+ "place_banana/banana": {
+  "file": "place_banana_banana.glb",
+  "faces": 4312,
+  "kind": "object",
+  "body": "banana",
+  "task": "place_banana"
+ },
+ "place_banana/plate": {
+  "file": "place_banana_plate.glb",
+  "faces": 12648,
+  "kind": "object",
+  "body": "plate",
+  "task": "place_banana"
+ },
+ "utensils/tray": {
+  "file": "utensils_tray.glb",
+  "faces": 3999,
+  "kind": "object",
+  "body": "tray",
+  "task": "utensils"
+ },
+ "utensils/fork_1": {
+  "file": "utensils_fork_1.glb",
+  "faces": 6506,
+  "kind": "object",
+  "body": "fork_1",
+  "task": "utensils"
+ },
+ "utensils/fork_2": {
+  "file": "utensils_fork_2.glb",
+  "faces": 6506,
+  "kind": "object",
+  "body": "fork_2",
+  "task": "utensils"
+ },
+ "utensils/knife_1": {
+  "file": "utensils_knife_1.glb",
+  "faces": 6965,
+  "kind": "object",
+  "body": "knife_1",
+  "task": "utensils"
+ },
+ "utensils/knife_2": {
+  "file": "utensils_knife_2.glb",
+  "faces": 6965,
+  "kind": "object",
+  "body": "knife_2",
+  "task": "utensils"
+ },
+ "utensils/spoon_1": {
+  "file": "utensils_spoon_1.glb",
+  "faces": 4973,
+  "kind": "object",
+  "body": "spoon_1",
+  "task": "utensils"
+ },
+ "utensils/spoon_2": {
+  "file": "utensils_spoon_2.glb",
+  "faces": 4973,
+  "kind": "object",
+  "body": "spoon_2",
+  "task": "utensils"
+ },
+ "utensils/small_spoon_1": {
+  "file": "utensils_small_spoon_1.glb",
+  "faces": 4000,
+  "kind": "object",
+  "body": "small_spoon_1",
+  "task": "utensils"
+ },
+ "utensils/small_spoon_2": {
+  "file": "utensils_small_spoon_2.glb",
+  "faces": 4000,
+  "kind": "object",
+  "body": "small_spoon_2",
+  "task": "utensils"
+ },
+ "pick_cube/cube": {
+  "file": "pick_cube_cube.glb",
+  "faces": 12,
+  "kind": "object",
+  "body": "cube",
+  "task": "pick_cube"
+ },
+ "pnp/plate_carlisle_light_blue": {
+  "file": "pnp_plate_carlisle_light_blue.glb",
+  "faces": 12648,
+  "kind": "object",
+  "body": "recep",
+  "task": "bread_plate"
+ },
+ "pnp/bread_slice": {
+  "file": "pnp_bread_slice.glb",
+  "faces": 2160,
+  "kind": "object",
+  "body": "obj",
+  "task": "bread_plate"
+ },
+ "pnp/plate_ikea_dinera_blue": {
+  "file": "pnp_plate_ikea_dinera_blue.glb",
+  "faces": 20000,
+  "kind": "object",
+  "body": "recep",
+  "task": "pod_plate"
+ },
+ "pnp/coffee_pod": {
+  "file": "pnp_coffee_pod.glb",
+  "faces": 1680,
+  "kind": "object",
+  "body": "obj",
+  "task": "pod_plate"
+ },
+ "pnp/utensil_tray": {
+  "file": "pnp_utensil_tray.glb",
+  "faces": 6774,
+  "kind": "object",
+  "body": "recep",
+  "task": "spoon_tray"
+ },
+ "pnp/dinner_spoon_cambridge_blue": {
+  "file": "pnp_dinner_spoon_cambridge_blue.glb",
+  "faces": 19999,
+  "kind": "object",
+  "body": "obj",
+  "task": "spoon_tray"
+ },
+ "pnp/cutting_board_oxo": {
+  "file": "pnp_cutting_board_oxo.glb",
+  "faces": 9350,
+  "kind": "object",
+  "body": "recep",
+  "task": "fork_board"
+ },
+ "pnp/fork_cambridge_blue": {
+  "file": "pnp_fork_cambridge_blue.glb",
+  "faces": 20000,
+  "kind": "object",
+  "body": "obj",
+  "task": "fork_board"
+ },
+ "pnp/mug_white": {
+  "file": "pnp_mug_white.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "recep",
+  "task": "teabag_mug"
+ },
+ "pnp/teabag": {
+  "file": "pnp_teabag.glb",
+  "faces": 814,
+  "kind": "object",
+  "body": "obj",
+  "task": "teabag_mug"
+ },
+ "pnp/mug_red": {
+  "file": "pnp_mug_red.glb",
+  "faces": 10176,
+  "kind": "object",
+  "body": "obj",
+  "task": "mug_plate"
+ },
+ "pnp/tumbler_pink": {
+  "file": "pnp_tumbler_pink.glb",
+  "faces": 3760,
+  "kind": "object",
+  "body": "obj",
+  "task": "tumbler_plate"
+ },
+ "pnp/dust_pan": {
+  "file": "pnp_dust_pan.glb",
+  "faces": 12128,
+  "kind": "object",
+  "body": "recep",
+  "task": "brush_dustpan"
+ },
+ "pnp/brush": {
+  "file": "pnp_brush.glb",
+  "faces": 5220,
+  "kind": "object",
+  "body": "obj",
+  "task": "brush_dustpan"
+ },
+ "pnp/banana": {
+  "file": "pnp_banana.glb",
+  "faces": 4312,
+  "kind": "object",
+  "body": "obj",
+  "task": "banana_board"
+ },
+ "pnp/teapot": {
+  "file": "pnp_teapot.glb",
+  "faces": 4158,
+  "kind": "object",
+  "body": "recep",
+  "task": "lid_teapot"
+ },
+ "pnp/teapot_lid": {
+  "file": "pnp_teapot_lid.glb",
+  "faces": 2776,
+  "kind": "object",
+  "body": "obj",
+  "task": "lid_teapot"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "task": "Put the bread in the toaster.",
+ "accepted": true,
+ "written_by": "gemini-4-argon (pilot from October taro frames)",
+ "written_at": "2026-11-14T18:10:19-05:00",
+ "bank": {
+  "task": "Put the bread in the toaster.",
+  "main_object": "slice of bread",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach bread on cutting board (slice of bread)",
+    "when": "The slice of bread is on the cutting board, nearer the {arm} arm, and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around bread (slice of bread)",
+    "when": "The open {arm} gripper is above the slice of bread on the cutting board, not yet down around its edges."
+   },
+   {
+    "step": "{arm} arm: grasp bread (slice of bread)",
+    "when": "The slice of bread sits between the open {arm} fingers on the cutting board, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift bread from cutting board (slice of bread)",
+    "when": "The {arm} gripper is closed with the slice of bread between its fingers while the bread is still on the cutting board."
+   },
+   {
+    "step": "{arm} arm: carry bread over toaster slot (white toaster)",
+    "when": "The {arm} gripper holds the lifted slice of bread clear of the cutting board, not yet above a slot of the white toaster."
+   },
+   {
+    "step": "{arm} arm: insert bread into toaster slot (slice of bread)",
+    "when": "The held slice of bread is positioned above a slot of the white toaster, not lowered into the slot yet."
+   },
+   {
+    "step": "{arm} arm: release bread in slot (slice of bread)",
+    "when": "The slice of bread is lowered inside a toaster slot with the {arm} gripper still closed on it."
+   },
+   {
+    "step": "{arm} arm: withdraw from toaster (white toaster)",
+    "when": "The slice of bread stands inside the toaster slot and the open {arm} gripper is still just above the toaster."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: align bread upright over toaster slot (slice of bread)",
+    "when": "The held slice of bread is above the white toaster but flat or misaligned across the slot instead of upright along it."
+   },
+   {
+    "step": "{arm} arm: push bread down into slot (slice of bread)",
+    "when": "The slice of bread was released resting on top of the toaster slot rim instead of inside the slot."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (slice of bread)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the slice of bread is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (slice of bread)",
+    "when": "The slice of bread fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the bread in the toaster) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

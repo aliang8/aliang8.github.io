@@ -1,0 +1,70 @@
+{
+ "task": "Put the tea bag in the teapot.",
+ "accepted": true,
+ "written_by": "gemini-3-flash-preview",
+ "written_at": "2026-11-21T17:26:37-08:00",
+ "bank": {
+  "task": "Put the tea bag in the teapot.",
+  "main_object": "tea bag",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach tea bag (tea bag)",
+    "when": "The tea bag is on the blue plate and the {arm} gripper is not positioned above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around tea bag (tea bag)",
+    "when": "The open {arm} gripper is above the tea bag but the bag is not yet between its fingers."
+   },
+   {
+    "step": "{arm} arm: grasp tea bag (tea bag)",
+    "when": "The tea bag sits between the open {arm} fingers, low enough to be gripped."
+   },
+   {
+    "step": "{arm} arm: lift tea bag (tea bag)",
+    "when": "The {arm} gripper is closed on the tea bag and it is still touching the blue plate."
+   },
+   {
+    "step": "{arm} arm: carry tea bag over teapot (black teapot)",
+    "when": "The {arm} arm holds the tea bag but has not moved it over the open black teapot yet."
+   },
+   {
+    "step": "{arm} arm: lower tea bag into teapot (black teapot)",
+    "when": "The tea bag is held directly above the opening of the black teapot."
+   },
+   {
+    "step": "{arm} arm: release tea bag (tea bag)",
+    "when": "The tea bag is positioned inside the black teapot and the {arm} gripper is still holding it."
+   },
+   {
+    "step": "{arm} arm: withdraw from teapot (black teapot)",
+    "when": "The tea bag is in the black teapot and the open {arm} gripper is still inside or near the rim."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to tea bag on plate (tea bag)",
+    "when": "The {arm} gripper is moving toward the teapot without the tea bag, which remains on the blue plate."
+   },
+   {
+    "step": "{arm} arm: nudge tea bag toward center of plate (tea bag)",
+    "when": "The tea bag is too close to the edge of the blue plate for a clean grasp."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (tea bag)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the tea bag is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (tea bag)",
+    "when": "The tea bag fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the tea bag in the teapot) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

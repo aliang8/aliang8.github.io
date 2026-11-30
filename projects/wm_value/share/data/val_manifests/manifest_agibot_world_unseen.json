@@ -1,0 +1,200 @@
+[
+ {
+  "name": "agibot_world_unseen_0",
+  "setup": "agibot_world",
+  "split": "unseen",
+  "repo_id": "agibot_RichInteraction_Home_task_4224_404567_454257",
+  "episode": 0,
+  "start_frame": 366,
+  "slot_texts": [
+   "At random, interact with any object in the field of view.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "agibot_world_unseen_1",
+  "setup": "agibot_world",
+  "split": "unseen",
+  "repo_id": "agibot_ImitationLearning_CommercialSpaces_task_3705_312820_313211",
+  "episode": 19,
+  "start_frame": 150,
+  "slot_texts": [
+   "The right arm pushes open the freezer door.",
+   "right arm: reach to sliding glass panel (freezer glass panel)",
+   "right arm: slide glass panel back (freezer glass panel)",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.0
+  ]
+ },
+ {
+  "name": "agibot_world_unseen_2",
+  "setup": "agibot_world",
+  "split": "unseen",
+  "repo_id": "agibot_RichInteraction_CommercialSpaces_task_4439_458713_458713",
+  "episode": 0,
+  "start_frame": 1314,
+  "slot_texts": [
+   "Interact with any object in the field of view at random with the robot arm.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.13799987344421835
+  ]
+ },
+ {
+  "name": "agibot_world_unseen_3",
+  "setup": "agibot_world",
+  "split": "unseen",
+  "repo_id": "agibot_RichInteraction_CommercialSpaces_task_4439_455282_458437",
+  "episode": 17,
+  "start_frame": 1076,
+  "slot_texts": [
+   "Randomly interact with any object in the field of view using the robot arm.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9539990421862606,
+   0.13499985546340137
+  ]
+ },
+ {
+  "name": "agibot_world_unseen_4",
+  "setup": "agibot_world",
+  "split": "unseen",
+  "repo_id": "agibot_RichInteraction_CommercialSpaces_task_4439_445758_455204",
+  "episode": 11,
+  "start_frame": 1121,
+  "slot_texts": [
+   "Use the robot arm to interact randomly with any object in the field of view.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.024000015324149068
+  ]
+ },
+ {
+  "name": "agibot_world_unseen_5",
+  "setup": "agibot_world",
+  "split": "unseen",
+  "repo_id": "agibot_RichInteraction_Home_task_4224_404567_454257",
+  "episode": 84,
+  "start_frame": 1735,
+  "slot_texts": [
+   "Randomly interact with any object in the field of view.",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.4329995951337972,
+   0.0030000100645830126
+  ]
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "name": "diverse_umi_val_0",
+  "setup": "diverse_umi",
+  "split": "val",
+  "repo_id": "DiverseUMI-1K",
+  "episode": 254,
+  "start_frame": 16684,
+  "slot_texts": [
+   "Unpack the kit and assemble the red-and-gold armored toy figure",
+   "place the red figurine on the bottom center of the surface with the left hand",
+   "shift the container on the surface with the left hand",
+   "move both hands back",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.3006819758053747,
+   0.0
+  ]
+ },
+ {
+  "name": "diverse_umi_val_1",
+  "setup": "diverse_umi",
+  "split": "val",
+  "repo_id": "DiverseUMI-1K",
+  "episode": 340,
+  "start_frame": 925,
+  "slot_texts": [
+   "Put a portion of the grains into the plastic bottle using the creased paper cup and screw on the blue cap.",
+   "pour the rice from the measuring cup into the cup with the right hand while holding the cup with the left hand",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.7007370140304421,
+   0.08279051548276181
+  ]
+ },
+ {
+  "name": "diverse_umi_val_2",
+  "setup": "diverse_umi",
+  "split": "val",
+  "repo_id": "DiverseUMI-1K",
+  "episode": 570,
+  "start_frame": 897,
+  "slot_texts": [
+   "Lay out the Wolverine figure separately and group its interchangeable accessories by type on the red table",
+   "separate the white and red parts of the toy with both hands",
+   "hold white block with right hand, place white block on table with left hand, pick up white block with left hand",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.16851739124937817,
+   0.12590622232223228
+  ]
+ }
+]

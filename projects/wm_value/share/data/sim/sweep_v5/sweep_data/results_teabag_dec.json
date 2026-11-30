@@ -1,0 +1,42 @@
+[
+ {
+  "task": "teabag",
+  "seed": 92,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 1,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 10.25461130659096,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "af203be4e8b2402897981e9d69a64445",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml"
+ },
+ {
+  "task": "teabag",
+  "seed": 93,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "decision_mode": true,
+  "median_s_per_plan": 10.337447153870016,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "70045d1b096a4159a911f6481346c4f7",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml"
+ }
+]

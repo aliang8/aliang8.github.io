@@ -1,0 +1,93 @@
+{
+ "task": "Put the cap on the sprinkler body.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:18:30-08:00",
+ "bank": {
+  "task": "Put the cap on the sprinkler body.",
+  "main_object": "black sprinkler body",
+  "arms": [
+   "both"
+  ],
+  "happy_path": [
+   {
+    "step": "right arm: approach sprinkler body (black sprinkler body)",
+    "when": "Both the black sprinkler body and black ring cap lie on the table, and the open right gripper is not above the black sprinkler body yet."
+   },
+   {
+    "step": "right arm: lower fingers around body (black sprinkler body)",
+    "when": "The black sprinkler body lies on the table with the open right gripper positioned above it, but the body is not between the right fingers yet."
+   },
+   {
+    "step": "right arm: grasp sprinkler body (black sprinkler body)",
+    "when": "The black sprinkler body lies on the table between the open fingers of the right gripper."
+   },
+   {
+    "step": "right arm: lift and turn body upright (black sprinkler body)",
+    "when": "The right gripper is closed on the black sprinkler body while the body is still on the table or held horizontally, and the black ring cap is on the table."
+   },
+   {
+    "step": "left arm: approach ring cap (black ring cap)",
+    "when": "The right gripper holds the lifted black sprinkler body upright with its open black end facing up, the black ring cap lies on the table, and the open left gripper is not above the cap yet."
+   },
+   {
+    "step": "left arm: lower fingers around cap (black ring cap)",
+    "when": "The right gripper holds the black sprinkler body upright and the open left gripper is directly above the black ring cap on the table, not yet down around its rim."
+   },
+   {
+    "step": "left arm: grasp ring cap (black ring cap)",
+    "when": "The right gripper holds the black sprinkler body upright and the black ring cap sits on the table between the open fingers of the left gripper."
+   },
+   {
+    "step": "left arm: lift and carry cap over body (black ring cap)",
+    "when": "The right gripper holds the black sprinkler body upright and the left gripper is closed on the black ring cap, which is not yet above the open top of the body."
+   },
+   {
+    "step": "left arm: lower cap onto body rim (black ring cap); right arm: steady body (black sprinkler body)",
+    "when": "The right gripper holds the black sprinkler body upright and the closed left gripper holds the black ring cap directly above the open black end with a visible gap still between them."
+   },
+   {
+    "step": "left arm: release ring cap (black ring cap)",
+    "when": "The black ring cap is seated flat onto the open black end of the held black sprinkler body while both the left gripper on the cap and the right gripper on the body remain closed."
+   },
+   {
+    "step": "left arm: withdraw from capped body (black ring cap)",
+    "when": "The black ring cap sits flat on the open top end of the held black sprinkler body and the open left gripper is still right around the cap."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "right arm: turn open end upward (black sprinkler body)",
+    "when": "The right gripper holds the lifted black sprinkler body with its narrow white end pointing upward instead of its open black end."
+   },
+   {
+    "step": "left arm: release stem and approach cap (black ring cap)",
+    "when": "The left gripper is closed around the cylindrical sprinkler stem while the round black ring cap still lies on the table."
+   },
+   {
+    "step": "left arm: press crooked cap onto rim (black ring cap)",
+    "when": "The black ring cap rests tilted or off-center on the top edge of the held black sprinkler body after the left gripper opened, rather than sitting flat on the rim."
+   },
+   {
+    "step": "left arm: open gripper and re-approach (black sprinkler body)",
+    "when": "The left grasp missed: its fingers closed on air or on the table, or the black sprinkler body is not between them."
+   },
+   {
+    "step": "right arm: open gripper and re-approach (black sprinkler body)",
+    "when": "The right grasp missed: its fingers closed on air or on the table, or the black sprinkler body is not between them."
+   },
+   {
+    "step": "left arm: pick up dropped (black sprinkler body)",
+    "when": "The black sprinkler body fell out of the left gripper and lies on the table within reach."
+   },
+   {
+    "step": "right arm: pick up dropped (black sprinkler body)",
+    "when": "The black sprinkler body fell out of the right gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Put the cap on the sprinkler body) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

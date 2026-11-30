@@ -1,0 +1,47 @@
+[
+ {
+  "holds": 0,
+  "decision_mode": true,
+  "task": "hang_mugs3",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 2,
+  "median_s_per_plan": 10.047240688931197,
+  "instruction": "hang the mugs on the mug tree",
+  "episode_id": "6082ddb2da6f474085931aa24dadb5c1"
+ },
+ {
+  "holds": 0,
+  "decision_mode": true,
+  "task": "hang_mugs3",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 0,
+  "median_s_per_plan": 9.758015270577744,
+  "instruction": "hang the mugs on the mug tree",
+  "episode_id": "cae3368dbaa34bd5b11deb08fc1344c6"
+ },
+ {
+  "holds": 0,
+  "decision_mode": true,
+  "task": "hang_mugs3",
+  "seed": 94,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 5,
+  "median_s_per_plan": 10.353988122660667,
+  "instruction": "hang the mugs on the mug tree",
+  "episode_id": "9a8440784ff9453789685c354c59b3d5"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "task": "sprinkler",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 1,
+  "decision_mode": true,
+  "median_s_per_plan": 12.362944814376533,
+  "instruction": "put the cap on the sprinkler body",
+  "episode_id": "a43da1416be74e668194484ea8ec4aff",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ },
+ {
+  "task": "sprinkler",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 2,
+  "decision_mode": true,
+  "median_s_per_plan": 12.362944814376533,
+  "instruction": "put the cap on the sprinkler body",
+  "episode_id": "71a7f8b44fd9450888217b7867ff1f59",
+  "sim": "raiden-sim",
+  "envs_per_process": 2
+ }
+]

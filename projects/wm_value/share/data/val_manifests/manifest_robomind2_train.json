@@ -1,0 +1,101 @@
+[
+ {
+  "name": "robomind2_train_0",
+  "setup": "robomind2",
+  "split": "train",
+  "repo_id": "RoboMIND2_AgileX_put_bread_in_oven",
+  "episode": 158,
+  "start_frame": 113,
+  "slot_texts": [
+   "open the oven door and put the bread into the oven",
+   "left arm: engage door handle (oven door)",
+   "left arm: pull door downward (oven door)",
+   "left arm: pull door downward (oven door); right arm: approach bread with open fingers (croissant-shaped bread item)",
+   "left arm: disengage from handle (oven door); right arm: approach bread with open fingers (croissant-shaped bread item)"
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   4,
+   4
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "name": "robomind2_train_1",
+  "setup": "robomind2",
+  "split": "train",
+  "repo_id": "RoboMIND2_Franka_wind_red_beetle_toy_and_store_in_blue_box_30.0fps",
+  "episode": 51,
+  "start_frame": 569,
+  "slot_texts": [
+   "move red carapace and pick up red carapace and place in red carapace",
+   "right arm: lift out of the bin and return to the home pose",
+   "both arms: hold stationary at home poses",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9999990000010001,
+   0.9999990000010001
+  ]
+ },
+ {
+  "name": "robomind2_train_2",
+  "setup": "robomind2",
+  "split": "train",
+  "repo_id": "RoboMIND2_AgileXMobile_grab_silver_tray_and_stack_on_right_shelf",
+  "episode": 44,
+  "start_frame": 69,
+  "slot_texts": [
+   "Grab the silver tray from the left shelf, move it to the right shelf, and stack it onto the tray on the shelf",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.5309225972054546,
+   0.0
+  ]
+ }
+]

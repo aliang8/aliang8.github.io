@@ -1,0 +1,70 @@
+{
+ "task": "Hang the hammer on the pegboard.",
+ "accepted": true,
+ "written_by": "gemini-4-carbon",
+ "written_at": "2026-11-22T18:31:39-08:00",
+ "bank": {
+  "task": "Hang the hammer on the pegboard.",
+  "main_object": "hammer",
+  "arms": [
+   "left",
+   "right"
+  ],
+  "happy_path": [
+   {
+    "step": "{arm} arm: approach hammer (hammer)",
+    "when": "The hammer is on the table, nearer the {arm} arm, and the {arm} gripper is not above it yet."
+   },
+   {
+    "step": "{arm} arm: lower fingers around hammer (hammer)",
+    "when": "The open {arm} gripper is above the hammer on the table, but the hammer is not between its fingers yet."
+   },
+   {
+    "step": "{arm} arm: grasp hammer (hammer)",
+    "when": "The hammer sits between the open {arm} fingers on the table, low enough to close on it."
+   },
+   {
+    "step": "{arm} arm: lift hammer off table (hammer)",
+    "when": "The {arm} gripper is closed with the hammer between its fingers while the hammer is still on the table."
+   },
+   {
+    "step": "{arm} arm: carry hammer toward pegboard pegs (white pegboard)",
+    "when": "The {arm} gripper holds the lifted hammer away from the white pegboard and not yet above its pegs."
+   },
+   {
+    "step": "{arm} arm: lower hammer onto pegs (hammer)",
+    "when": "The {arm} gripper holds the hammer in front of the white pegboard just above its pegs, not resting on them yet."
+   },
+   {
+    "step": "{arm} arm: release hammer (hammer)",
+    "when": "The hammer rests on the pegs of the white pegboard while the {arm} gripper is still closed on it."
+   },
+   {
+    "step": "{arm} arm: withdraw from pegboard (white pegboard)",
+    "when": "The hammer hangs on the pegs of the white pegboard and the open {arm} gripper is still close to it."
+   }
+  ],
+  "recovery": [
+   {
+    "step": "{arm} arm: return to hammer on table (hammer)",
+    "when": "The {arm} arm moved toward the white pegboard with an empty gripper while the hammer is still on the table."
+   },
+   {
+    "step": "{arm} arm: lift and realign hammer with pegs (hammer)",
+    "when": "The {arm} gripper holds the hammer against the white pegboard below or beside the pegs instead of resting on them."
+   },
+   {
+    "step": "{arm} arm: open gripper and re-approach (hammer)",
+    "when": "The {arm} grasp missed: its fingers closed on air or on the table, or the hammer is not between them."
+   },
+   {
+    "step": "{arm} arm: pick up dropped (hammer)",
+    "when": "The hammer fell out of the {arm} gripper and lies on the table within reach."
+   },
+   {
+    "step": "both arms: hold still (task done)",
+    "when": "The task is done (Hang the hammer on the pegboard) and both grippers are open and clear of the objects."
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "holds": 0,
+  "decision_mode": true,
+  "task": "pegboard",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 2,
+  "median_s_per_plan": 10.422309071524069,
+  "instruction": "hang the hammer on the pegboard",
+  "episode_id": "b2c79e811af94b24ac46fc83d4eba078"
+ },
+ {
+  "holds": 0,
+  "decision_mode": true,
+  "task": "pegboard",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 3,
+  "median_s_per_plan": 10.800109591102228,
+  "instruction": "hang the hammer on the pegboard",
+  "episode_id": "0c54c0841b0f4ea29f2fdff125b7cf77"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "task": "teabag",
+  "seed": 0,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 3,
+  "decision_mode": true,
+  "median_s_per_plan": 10.130126737058163,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "9a92011184054fe4977fa8f87a2df51e",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-01",
+  "ic_index": 0,
+  "ic_demo": "taro_2026-09-01T18-19-04.441433",
+  "ic_station": "taro",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "teapot_1",
+    "kind": "teapot",
+    "xy_m": [
+     0.32562,
+     -0.31429
+    ],
+    "yaw_deg": -157.54
+   },
+   {
+    "name": "lid_1",
+    "kind": "lid",
+    "xy_m": [
+     0.51616,
+     -0.0239
+    ],
+    "yaw_deg": -44.86
+   },
+   {
+    "name": "teabag_1",
+    "kind": "teabag",
+    "xy_m": [
+     0.26676,
+     -0.54678
+    ],
+    "yaw_deg": 158.86
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.30358,
+     -0.53334
+    ],
+    "yaw_deg": 8.56
+   }
+  ],
+  "ic_realised": {
+   "teapot": [
+    0.02342940152465636,
+    -0.26182581476801303
+   ],
+   "lid": [
+    -0.28090001825457533,
+    -0.06404001961781379
+   ],
+   "plate": [
+    0.22854058316360937,
+    -0.27662001116917356
+   ],
+   "teabag": [
+    0.24217923058250418,
+    -0.31299071573869347
+   ]
+  },
+  "ic_designated_world": {
+   "teapot": [
+    0.023429165124000062,
+    -0.261825771968
+   ],
+   "lid": [
+    -0.2809,
+    -0.06403999999999999
+   ],
+   "plate": [
+    0.22854000000000013,
+    -0.27662
+   ],
+   "teabag": [
+    0.24198000000000014,
+    -0.31344
+   ]
+  }
+ },
+ {
+  "task": "teabag",
+  "seed": 1,
+  "ic": "bank",
+  "success": false,
+  "success_tick": null,
+  "stage": 0,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "holds": 0,
+  "rejected": 0,
+  "decision_mode": true,
+  "median_s_per_plan": 9.705257310532033,
+  "instruction": "put the tea bag in the teapot",
+  "episode_id": "b0a00786acff4bb6a7053c13da1ce484",
+  "sim": "raiden-sim",
+  "envs_per_process": 1,
+  "ic_source": "task yaml",
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_config": "kde-id-02",
+  "ic_index": 1,
+  "ic_demo": "taro_2026-09-01T18-03-48.410419",
+  "ic_station": "taro",
+  "ic_distribution": "id",
+  "ic_objects": [
+   {
+    "name": "teapot_1",
+    "kind": "teapot",
+    "xy_m": [
+     0.4452,
+     -0.26746
+    ],
+    "yaw_deg": -131.19
+   },
+   {
+    "name": "lid_1",
+    "kind": "lid",
+    "xy_m": [
+     0.34587,
+     -0.0594
+    ],
+    "yaw_deg": -22.25
+   },
+   {
+    "name": "teabag_1",
+    "kind": "teabag",
+    "xy_m": [
+     0.35429,
+     -0.59364
+    ],
+    "yaw_deg": -109.74
+   },
+   {
+    "name": "plate_1",
+    "kind": "plate",
+    "xy_m": [
+     0.35071,
+     -0.57923
+    ],
+    "yaw_deg": 4.26
+   }
+  ],
+  "ic_realised": {
+   "teapot": [
+    -0.021639316706813575,
+    -0.1353118709951896
+   ],
+   "lid": [
+    -0.2454000155270249,
+    -0.23433003988801063
+   ],
+   "plate": [
+    0.2744306046983797,
+    -0.2294899649933687
+   ],
+   "teabag": [
+    0.28883866967254807,
+    -0.22590414276737927
+   ]
+  },
+  "ic_designated_world": {
+   "teapot": [
+    -0.02163954293999998,
+    -0.13531193925899998
+   ],
+   "lid": [
+    -0.2454,
+    -0.23432999999999998
+   ],
+   "plate": [
+    0.2744300000000001,
+    -0.22948999999999997
+   ],
+   "teabag": [
+    0.28884000000000004,
+    -0.22591
+   ]
+  }
+ }
+]

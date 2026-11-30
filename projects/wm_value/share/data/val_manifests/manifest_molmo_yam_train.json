@@ -1,0 +1,101 @@
+[
+ {
+  "name": "molmo_yam_train_0",
+  "setup": "molmo_yam",
+  "split": "train",
+  "repo_id": "molmo_yam",
+  "episode": 424,
+  "start_frame": 2351,
+  "slot_texts": [
+   "Push blocks into a horizontal line, then grasp and place additional blocks to complete the line.",
+   "both arms: square and tighten three-block row (apple block, S block, and dog block)",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.04361321513603147,
+   0.7261828670902958
+  ]
+ },
+ {
+  "name": "molmo_yam_train_1",
+  "setup": "molmo_yam",
+  "split": "train",
+  "repo_id": "molmo_yam",
+  "episode": 1950,
+  "start_frame": 3857,
+  "slot_texts": [
+   "Place all snacks into the black box and close it.",
+   "right arm: contact and fold lid downward (black box lid)",
+   "",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.9533967974576948,
+   0.01344998325984035
+  ]
+ },
+ {
+  "name": "molmo_yam_train_2",
+  "setup": "molmo_yam",
+  "split": "train",
+  "repo_id": "molmo_yam",
+  "episode": 7413,
+  "start_frame": 1172,
+  "slot_texts": [
+   "Fold the blue shirt neatly and place it in the container.",
+   "left arm: Approach and grasp left fabric edge (blue polo shirt)",
+   "left arm: Release and reposition grip (blue polo shirt)",
+   "",
+   ""
+  ],
+  "latent_text_slots": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "camera_present": [
+   true,
+   true,
+   true
+  ],
+  "state_grippers": [
+   0.1492363808291557,
+   0.4489512126355489
+  ]
+ }
+]

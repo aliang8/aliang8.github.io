@@ -1,0 +1,28 @@
+[
+ {
+  "task": "pick",
+  "seed": 92,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 0,
+  "median_s_per_plan": 5.785477819037624,
+  "instruction": "pick up the banana",
+  "episode_id": "993e1c2fb6e141faba6a6d448de405ed"
+ },
+ {
+  "task": "pick",
+  "seed": 93,
+  "success": false,
+  "success_tick": null,
+  "ticks": 810,
+  "planning_ticks": 630,
+  "plans": 14,
+  "rejected": 3,
+  "median_s_per_plan": 5.737117883516476,
+  "instruction": "pick up the banana",
+  "episode_id": "9eefcdd8e6f8405a8325dd8a2c313bd7"
+ }
+]
