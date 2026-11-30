@@ -7,5 +7,5 @@ ul.res { margin: 0 0 22px 18px; padding: 0; font-size: 15px; line-height: 1.55; 
 ul.res li { margin: 4px 0; }
 .embed { width: 100%; border: 0; display: block; height: var(--h, 900px); }
 </style></head><body><main><h1>Loong v2 runs from the YAM dashboard</h1><p class="verdict">His policy is a family on the Models page; the station&#x27;s Cosmos3 runner drives it through an adapter on the model host.</p><ul class="res"><li>The adapter turns one observation into Loong's block request and returns <b>30 joint rows at 30 Hz</b>; a new instruction opens a new context.</li><li>Not yet run on the arm: the first station run should be a dry run with his bring-up rules.</li></ul><iframe class="embed" src="artifacts/lcv-stack.html?clean=1" allow="fullscreen" allowfullscreen title="Loong v2 runs from the YAM dashboard"></iframe></main><script>
-window.addEventListener('message', e => { if (e.data && e.data.type === 'rt-height' && e.data.h > 40) { const f = document.querySelector('iframe.embed'); if (f) f.style.height = (e.data.h + 2) + 'px'; } });
+window.addEventListener('message', e => { if (e.data && e.data.type === 'rt-height' && e.data.h > 40) { const f = document.querySelector('iframe.embed'); if (!f) return; const cur = f.getBoundingClientRect().height, h = e.data.h + 2; if (Math.abs(h - cur) > 8) f.style.height = h + 'px'; } });
 </script></body></html>

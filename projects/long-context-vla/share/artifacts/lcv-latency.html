@@ -1120,7 +1120,7 @@ table.wm { font: 12.5px/1.4 var(--ui); border-collapse: collapse; margin: 8px 0 
 table.wm th, table.wm td { padding: 4px 8px; border-bottom: 1px solid var(--grid); text-align: left; vertical-align: top; }
 table.wm th { background: var(--panel); font-weight: 600; color: var(--ink-2); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
 .wmclips { display: grid; gap: 6px; margin: 6px 0 4px; }
-.wmclips .vid .frame { aspect-ratio: auto; cursor: default; } .wmclips .vid .frame video { height: auto; object-fit: contain; }
+.wmclips .vid .frame { aspect-ratio: 16 / 9; cursor: default; background: #000; } .wmclips .vid .frame video { width: 100%; height: 100%; object-fit: contain; display: block; }
 .wmclips .vid figcaption { font-size: 11.5px; }
 .vid:hover, .cliprow .vid:hover { transform: none !important; box-shadow: none !important; transition: none !important; z-index: auto !important; }
 .vid .frame .hint { display: none !important; } .vid .frame.nofs { cursor: default; } figcaption .rv-fs { margin-left: 8px; font: 11.5px var(--ui); padding: 2px 7px; border: 1px solid var(--grid); border-radius: 5px; background: #fff; cursor: pointer; }
