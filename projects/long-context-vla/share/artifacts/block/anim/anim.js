@@ -27,7 +27,7 @@
   const ck=ph(f,.84,.93);rows.childNodes.forEach((l,j)=>l.setAttribute('stroke',f>=.84&&j<ck*60?(j%2?'#b0aa9e':'#2c2c28'):'#e4dfd3'));
   $('o-after').setAttribute('href',f>=.93?b.after:b.img.scene);$('o-after').setAttribute('opacity',f>=.93?1:.35);
   const st=STAGE[b.stage]||STAGE[0];$('stage-chip').setAttribute('fill',st[0]);$('stage-lab').textContent=st[1];$('stage-lab').setAttribute('fill',b.stage>=2?'#fff':'#2c2c28');
-  $('o-time').textContent='policy '+b.t_policy.toFixed(2)+' s · Astra '+b.t_astra.toFixed(2)+' s · chunk span '+b.span.toFixed(2)+' rad'+(b.tick+30>=558?' · task done at tick 558':'');
+  $('o-time').textContent='policy '+b.t_policy.toFixed(2)+' s · Astra '+b.t_astra.toFixed(2)+' s · span '+b.span.toFixed(2)+' rad'+(b.tick+30>=558?' · done at tick 558':'');
   dots.childNodes.forEach((g,i)=>g.firstChild.setAttribute('fill',i<k?'#2c2c28':i===k?'#b26a00':'#dedbd2'));
   const caps=['the card forms: four frames per camera and the state at the anchor','the block slides into the model and joins the context','the model thinks (the twin pauses its clock)','it writes the sub-task sentence'+(b.model&&b.model!==b.goal?' (Astra’s is forced; the model’s own is shown beneath)':''),'then the motor sentence','then the 32 action codes, 16 per arm (their values are not logged; the squares are schematic)','codec v3 decodes them to 60 rows at 60 Hz','the robot plays every second row at 30 Hz: this is the next second'];
   const ci=f<.22?0:f<.36?1:f<.52?2:f<.63?3:f<.72?4:f<.84?5:f<.93?6:7;$('anim-cap').textContent='block '+k+' ('+(b.tick/30).toFixed(0)+' s): '+caps[ci];$('anim-pos').textContent='block '+k+' of '+(N-1);
