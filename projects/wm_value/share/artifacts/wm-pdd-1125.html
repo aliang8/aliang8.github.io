@@ -1,0 +1,1237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDD 1125 served</title>
+<style>/* rt-kit */
+/* rt-kit — the shared look of every embed on the Research Threads board.
+   Light only. Series colors are rliable's (seaborn "colorblind"). See STYLE.md. */
+:root {
+  --surface: #FAF9F4;      /* the frame the board draws the embed in */
+  --panel: #F2F0E8;        /* table headers, tiles, text cards */
+  --ink: #23221D;
+  --ink-2: #6F6B5D;        /* ticks, legends, secondary text: 5:1 on surface */
+  --ink-3: #A5A192;        /* decoration only, never information */
+  --grid: #E7E4D9;
+  --axis: #C6C1AE;
+
+  /* series, in this order; never cycled */
+  --c1: #0173B2;  --c2: #DE8F05;  --c3: #029E73;
+  --c4: #CC78BC;  --c5: #D55E00;  --c6: #56B4E9;
+  --base: #949494;         /* baselines and references: random, behavior policy, oracle */
+
+  --ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, Menlo, "SF Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--surface); }
+body {
+  font: 13px/1.45 var(--ui); color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+.rt-page { padding: 16px 18px 20px; max-width: 1100px; }
+
+/* ------------------------------------------------------------ words */
+.rt-h { font-size: 15px; font-weight: 600; margin: 0 0 2px; letter-spacing: -.005em; }
+.rt-sub { font-size: 12px; color: var(--ink-2); margin: 0 0 14px; }
+.rt-section { font-size: 11px; font-weight: 600; color: var(--ink-2); letter-spacing: .06em;
+  text-transform: uppercase; margin: 22px 0 8px; }
+
+/* ------------------------------------------------------------ layout */
+.rt-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.rt-stack > * + * { margin-top: 14px; }
+.rt-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; }
+
+/* ------------------------------------------------------------ card */
+.rt-card { position: relative; min-width: 0; }
+.rt-card-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.rt-card-title { font-size: 13px; font-weight: 600; }
+.rt-card-sub { font-size: 12px; color: var(--ink-2); margin: -4px 0 6px; }
+.rt-card-head .rt-spacer { flex: 1; }
+.rt-toggle { font: 10.5px var(--mono); color: var(--ink-3); background: none; border: 0;
+  padding: 2px 4px; border-radius: 4px; cursor: pointer; }
+.rt-toggle:hover { color: var(--ink); background: var(--panel); }
+
+/* ------------------------------------------------------------ legend */
+.rt-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink-2);
+  margin: 0 0 6px; }
+.rt-key { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.rt-key i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.rt-key i.dot { width: 9px; height: 9px; border-radius: 50%; }
+.rt-key i.box { width: 10px; height: 10px; border-radius: 2px; }
+
+/* ------------------------------------------------------------ charts */
+.rt-plot { position: relative; }
+.rt-plot svg { display: block; width: 100%; overflow: visible; }
+.rt-plot text { font: 11px var(--ui); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.rt-plot .lab { fill: var(--ink); font-size: 11.5px; }
+.rt-plot .axis-title { fill: var(--ink-2); font-size: 11.5px; }
+.rt-plot .grid { stroke: var(--grid); stroke-width: 1; shape-rendering: crispEdges; }
+.rt-plot .axis { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.rt-plot .ref { stroke: var(--ink-3); stroke-width: 1; }
+.rt-plot .cross { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.rt-plot .faded { opacity: .18; transition: opacity .15s; }
+
+.rt-tip { position: absolute; z-index: 5; pointer-events: none; display: none;
+  background: #fff; border: 1px solid var(--grid); border-radius: 7px;
+  box-shadow: 0 2px 10px rgba(60,50,20,.10); padding: 7px 9px;
+  font-size: 12px; white-space: nowrap; }
+.rt-tip b { font-weight: 600; display: block; margin-bottom: 3px; }
+.rt-tip .r { display: flex; align-items: center; gap: 7px; line-height: 1.6; }
+.rt-tip .r span:last-child { margin-left: auto; padding-left: 12px; font-variant-numeric: tabular-nums; }
+.rt-tip .r .ci { color: var(--ink-2); font-size: 11px; padding-left: 4px; margin-left: 0; }
+.rt-tip i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+/* ------------------------------------------------------------ table */
+.rt-table-wrap { overflow-x: auto; }
+.rt-table { border-collapse: collapse; font-size: 12.5px; min-width: 100%; }
+.rt-table th, .rt-table td { padding: 6px 10px; text-align: left; white-space: nowrap; }
+.rt-table th { font-weight: 600; font-size: 11.5px; color: var(--ink-2); background: var(--panel);
+  user-select: none; }
+.rt-table th:first-child { border-top-left-radius: 6px; }
+.rt-table th:last-child { border-top-right-radius: 6px; }
+.rt-table th.sortable { cursor: pointer; }
+.rt-table th.sortable:hover { color: var(--ink); }
+.rt-table th .arrow { color: var(--ink-3); font-size: 9px; padding-left: 3px; }
+.rt-table td { border-bottom: 1px solid var(--grid); }
+.rt-table tbody tr:hover td { background: #F6F4EE; }
+.rt-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.rt-table .ci { color: var(--ink-2); font-size: 11px; padding-left: 5px; }
+.rt-table .best { font-weight: 650; }
+.rt-table .base td { color: var(--ink-2); }
+.rt-table .sw { display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+  margin-right: 7px; vertical-align: 0; }
+.rt-table .bar { display: inline-block; height: 6px; border-radius: 0 3px 3px 0;
+  vertical-align: 1px; margin-left: 8px; background: var(--c1); opacity: .55; }
+
+/* ------------------------------------------------------------ stat tiles */
+.rt-stats { display: flex; flex-wrap: wrap; gap: 10px; }
+.rt-stat { background: var(--panel); border-radius: 9px; padding: 10px 14px 11px; min-width: 132px; flex: 0 1 auto; }
+.rt-stat .label { font-size: 12px; color: var(--ink-2); }
+.rt-stat .value { font-size: 24px; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; margin-top: 2px; }
+.rt-stat .delta { font-size: 12px; color: var(--ink-2); margin-top: 1px; font-variant-numeric: tabular-nums; }
+.rt-stat .delta b { color: var(--ink); font-weight: 600; }
+
+/* ------------------------------------------------------------ segmented filter */
+.rt-seg { display: inline-flex; background: var(--panel); border-radius: 8px; padding: 2px; gap: 2px; }
+.rt-seg button { font: 12px var(--ui); color: var(--ink-2); background: none; border: 0;
+  padding: 4px 10px; border-radius: 6px; cursor: pointer; }
+.rt-seg button:hover { color: var(--ink); }
+.rt-seg button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(60,50,20,.12); }
+.rt-seg-label { font-size: 12px; color: var(--ink-2); margin-right: 2px; }
+
+/* ------------------------------------------------------------ model text */
+.rt-texts { display: grid; gap: 10px; }
+.rt-text { background: #fff; border: 1px solid var(--grid); border-radius: 9px; padding: 10px 12px 11px; min-width: 0; }
+.rt-text-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.rt-text-label { font-size: 12px; font-weight: 600; }
+.rt-text-meta { font-size: 11.5px; color: var(--ink-2); }
+.rt-text-body { font-size: 13.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere;
+  max-width: 78ch; }
+.rt-text-body.mono { font: 12.5px/1.6 var(--mono); }
+.rt-text-body.clamped { max-height: calc(1.6em * 10); overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
+.rt-text-body mark { background: #FBE7B5; color: inherit; border-radius: 2px; padding: 0 1px; }
+.rt-turn + .rt-turn { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--grid); }
+.rt-role { font: 10.5px var(--mono); color: var(--ink-2); letter-spacing: .04em; text-transform: uppercase;
+  margin-bottom: 2px; }
+.rt-more { font: 11px var(--mono); color: var(--ink-2); background: none; border: 0; padding: 4px 0 0;
+  cursor: pointer; }
+.rt-more:hover { color: var(--ink); }
+.rt-pager { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2);
+  font-variant-numeric: tabular-nums; }
+.rt-pager button { font: 12px var(--ui); background: var(--panel); color: var(--ink); border: 0;
+  border-radius: 6px; padding: 3px 9px; cursor: pointer; }
+.rt-pager button:disabled { opacity: .35; cursor: default; }
+
+/* ------------------------------------------------------------ media grid */
+.rt-media { display: grid; gap: 10px; }
+.rt-media figure { margin: 0; min-width: 0; }
+.rt-media video, .rt-media img { display: block; width: 100%; border-radius: 7px; background: var(--panel); }
+.rt-media figcaption { display: flex; gap: 8px; align-items: baseline; font-size: 12px; margin-top: 4px;
+  white-space: nowrap; }
+.rt-media figcaption > span:first-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.rt-media figcaption .meta { color: var(--ink-2); margin-left: auto; font-variant-numeric: tabular-nums; }
+.rt-tag { font-size: 11px; color: var(--ink-2); background: var(--panel); border-radius: 9px; padding: 0 7px;
+  white-space: nowrap; }
+.rt-tag::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--tag, var(--ink-3)); margin-right: 5px; vertical-align: 1px; }
+
+.rt-warn { font: 11px var(--mono); color: #A8322B; margin: 4px 0; }
+</style>
+<script>
+/* rt-kit — chart, table and viewer components for Research Threads embeds.
+   Every component takes (element-or-selector, spec) and renders into it;
+   calling it again on the same element re-renders. See STYLE.md. */
+(function () {
+  "use strict";
+  const RT = (window.RT = {});
+
+  /* ============================================================ basics */
+  const token = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const r1 = v => Math.round(v * 10) / 10;
+  const ok = v => v != null && Number.isFinite(v);
+  const node = sel => (typeof sel === "string" ? document.querySelector(sel) : sel);
+  const div = (cls, html) => {
+    const d = document.createElement("div");
+    if (cls) d.className = cls;
+    if (html != null) d.innerHTML = html;
+    return d;
+  };
+
+  const ctx = document.createElement("canvas").getContext("2d");
+  function textW(s, size = 11, weight = 400) {
+    ctx.font = `${weight} ${size}px ${token("--ui") || "sans-serif"}`;
+    return ctx.measureText(String(s)).width;
+  }
+
+  /* ============================================================ color
+     Color follows the entity, never its rank: the first name seen on the
+     page takes slot 1, the next slot 2, and every later chart reuses them.
+     Call RT.colors([...]) first to fix the order yourself. */
+  const SLOTS = 6;
+  const owners = new Map();
+  function resolve(c) {
+    return /^(c[1-6]|base)$/.test(c) ? token("--" + c) : c;
+  }
+  function colorOf(s) {
+    if (s.color) return resolve(s.color);
+    if (s.base) return token("--base");
+    if (!owners.has(s.name)) {
+      if (owners.size >= SLOTS)
+        console.warn(`rt-kit: "${s.name}" is series ${owners.size + 1}; past ${SLOTS} use small multiples or a table`);
+      owners.set(s.name, owners.size < SLOTS ? "--c" + (owners.size + 1) : "--base");
+    }
+    return token(owners.get(s.name));
+  }
+  RT.colors = names => Object.fromEntries(names.map(n => [n, colorOf({ name: n })]));
+
+  // sequential: one hue (rliable blue), light to dark
+  const SEQ = ["#E4EEF3", "#AECCE2", "#78AAD0", "#3D88BE", "#0169A3", "#02517F", "#023A5C"];
+  // diverging: vermillion (below the midpoint) - neutral - blue (above)
+  const DIV = ["#A84A00", "#D55E00", "#E08E61", "#E6BAA0", "#E8E5DD", "#A6BFD1", "#649AC2", "#0173B2", "#02517F"];
+  RT.ramps = { seq: SEQ, div: DIV };
+
+  const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  function ramp(stops, t) {
+    t = Math.max(0, Math.min(1, t)) * (stops.length - 1);
+    const i = Math.min(Math.floor(t), stops.length - 2), f = t - i;
+    const a = rgb(stops[i]), b = rgb(stops[i + 1]);
+    return "#" + a.map((v, k) => Math.round(v + (b[k] - v) * f).toString(16).padStart(2, "0")).join("");
+  }
+  function inkOn(hex) {
+    const [r, g, b] = rgb(hex).map(c => { c /= 255; return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b < 0.33 ? "#fff" : token("--ink");
+  }
+
+  /* ============================================================ numbers */
+  function group(s) { return s.replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function fixed(v, d) {
+    const [i, f] = Math.abs(v).toFixed(d).split(".");
+    return (v < 0 && Number(Math.abs(v).toFixed(d)) !== 0 ? "−" : "") + group(i) + (f ? "." + f : "");
+  }
+  function compact(v) {
+    const a = Math.abs(v);
+    for (const [n, s] of [[1e9, "B"], [1e6, "M"], [1e3, "k"]])
+      if (a >= n) return fixed(v / n, a / n < 10 && v % n ? 1 : 0).replace(/\.0$/, "") + s;
+    return auto(v);
+  }
+  function auto(v) {
+    if (!ok(v)) return "–";
+    const a = Math.abs(v);
+    if (a >= 1e5) return compact(v);
+    if (Number.isInteger(v)) return fixed(v, 0);
+    if (a !== 0 && a < 1e-3) return v.toExponential(1).replace("-", "−");
+    return fixed(v, Math.max(0, 2 - Math.floor(Math.log10(a || 1)))).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, "");
+  }
+  const pct = (d = 1) => {
+    const f = v => (ok(v) ? fixed(v * 100, d) + "%" : "–");
+    f.bare = v => (ok(v) ? fixed(v * 100, d) : "–");
+    return f;
+  };
+  RT.fmt = { auto, compact, pct, fixed: d => v => (ok(v) ? fixed(v, d) : "–") };
+
+  function valueFmt(f) {
+    if (typeof f === "function") return f;
+    if (f === "pct") return pct(1);
+    if (f === "compact") return compact;
+    if (typeof f === "number") return RT.fmt.fixed(f);
+    return auto;
+  }
+  const bare = f => f.bare || f;
+
+  /* ============================================================ scales */
+  function niceTicks(lo, hi, n = 5) {
+    const span = hi - lo || 1;
+    let step = 10 ** Math.floor(Math.log10(span / n));
+    const err = span / n / step;
+    step *= err >= 7.5 ? 10 : err >= 3.5 ? 5 : err >= 1.5 ? 2 : 1;
+    const out = [];
+    for (let v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toPrecision(12));
+    return out;
+  }
+  function logTicks(lo, hi) {
+    const out = [];
+    for (let e = Math.floor(Math.log10(lo)); e <= Math.ceil(Math.log10(hi)); e++)
+      for (const m of [1, 2, 5]) { const v = m * 10 ** e; if (v >= lo * 0.999 && v <= hi * 1.001) out.push(v); }
+    const pow = out.filter(v => Number.isInteger(Math.log10(v)));
+    return pow.length >= 3 ? pow : out;
+  }
+  // axis: {min, max, zero, log, tight}
+  function domain(values, axis = {}, n = 5) {
+    const vals = values.filter(v => ok(v) && (!axis.log || v > 0));
+    let lo = axis.min ?? Math.min(...vals), hi = axis.max ?? Math.max(...vals);
+    if (!vals.length) { lo = 0; hi = 1; }
+    if (axis.zero && !axis.log) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+    if (lo === hi) { lo -= Math.abs(lo) * 0.1 || 1; hi += Math.abs(hi) * 0.1 || 1; }
+    if (axis.log) return { lo, hi, ticks: logTicks(lo, hi), step: null };
+    let t = niceTicks(lo, hi, n);
+    const step = t[1] - t[0];
+    if (!axis.tight) {
+      if (axis.min == null) lo = Math.floor(lo / step + 1e-9) * step;
+      if (axis.max == null) hi = Math.ceil(hi / step - 1e-9) * step;
+      t = niceTicks(lo, hi, n);
+    }
+    return { lo, hi, ticks: t.filter(v => v >= lo - 1e-9 && v <= hi + 1e-9), step };
+  }
+  function scale(d0, d1, p0, p1, log) {
+    const f0 = log ? Math.log10 : v => v;
+    const a = f0(d0), b = f0(d1) - a || 1;
+    const f = v => p0 + (f0(v) - a) / b * (p1 - p0);
+    f.inv = p => { const u = a + (p - p0) / (p1 - p0) * b; return log ? 10 ** u : u; };
+    return f;
+  }
+  function tickFmt(axis = {}, dom) {
+    if (typeof axis.fmt === "function") return axis.fmt;
+    const top = Math.max(Math.abs(dom.lo), Math.abs(dom.hi));
+    if (axis.log || axis.fmt === "compact" || top >= 1e4) return compact;
+    const dec = s => Math.max(0, Math.min(6, -Math.floor(Math.log10(s) + 1e-9)));
+    if (axis.fmt === "pct") return pct(dec(dom.step * 100));
+    return v => fixed(v, dec(dom.step));
+  }
+
+  /* ============================================================ card */
+  // A titled block: head (title + "table" toggle), one subtitle line,
+  // legend, the plot, and a table view of the same data.
+  function card(el, spec, { legend, table } = {}) {
+    el = node(el);
+    el.classList.add("rt-card");
+    el.innerHTML = "";
+    const c = { el };
+    if (spec.title || table) {
+      const head = div("rt-card-head",
+        `<span class="rt-card-title">${esc(spec.title || "")}</span><span class="rt-spacer"></span>`);
+      if (table) {
+        const btn = document.createElement("button");
+        btn.className = "rt-toggle";
+        btn.textContent = "table";
+        btn.onclick = () => {
+          const toTable = c.table.style.display === "none";
+          if (toTable && !c.table.firstChild) RT.table(c.table, { ...table(), embedded: true });
+          c.table.style.display = toTable ? "" : "none";
+          c.body.style.display = toTable ? "none" : "";
+          if (c.legend) c.legend.style.display = toTable ? "none" : "";
+          btn.textContent = toTable ? "chart" : "table";
+        };
+        head.appendChild(btn);
+      }
+      el.appendChild(head);
+    }
+    if (spec.sub) el.appendChild(div("rt-card-sub", esc(spec.sub)));
+    if (legend && legend.length > 1) {
+      c.legend = div("rt-legend");
+      legend.forEach((k, i) => {
+        const key = div("rt-key", `<i class="${k.kind || ""}" style="background:${k.color}"></i>${esc(k.name)}`);
+        key.onmouseenter = () => focus(c, i);
+        key.onmouseleave = () => focus(c, null);
+        c.legend.appendChild(key);
+      });
+      el.appendChild(c.legend);
+    }
+    c.body = div("rt-plot");
+    c.table = div("rt-table-wrap");
+    c.table.style.display = "none";
+    c.tip = div("rt-tip");
+    el.append(c.body, c.table, c.tip);
+    return c;
+  }
+  function focus(c, i) {
+    c.body.querySelectorAll("[data-s]").forEach(n =>
+      n.classList.toggle("faded", i != null && n.dataset.s !== String(i)));
+  }
+  function tipAt(c, e, html) {
+    const t = c.tip;
+    t.innerHTML = html;
+    t.style.display = "block";
+    const r = c.el.getBoundingClientRect();
+    let x = e.clientX - r.left + 14, y = e.clientY - r.top + 12;
+    if (x + t.offsetWidth > r.width) x = e.clientX - r.left - t.offsetWidth - 14;
+    t.style.left = Math.max(0, x) + "px";
+    t.style.top = Math.max(0, Math.min(y, r.height - t.offsetHeight)) + "px";
+  }
+  const hideTip = c => (c.tip.style.display = "none");
+  const tipRow = (color, name, val, ci) =>
+    `<div class="r"><i style="background:${color}"></i><span>${esc(name)}</span><span>${val}${ci ? `<span class="ci">${ci}</span>` : ""}</span></div>`;
+  const ciText = (f, lo, hi) => (ok(lo) && ok(hi) ? `[${bare(f)(lo)}, ${bare(f)(hi)}]` : "");
+
+  // Re-render whenever the width changes (never on height: the frame
+  // follows the page's height, and following it back would loop).
+  function mount(el, draw) {
+    let w = 0;
+    const run = () => {
+      const nw = Math.round(el.clientWidth);
+      if (nw && nw !== w) { w = nw; draw(w); }
+    };
+    el._rtObs = new ResizeObserver(run);
+    el._rtObs.observe(el);
+    run();
+  }
+  function pointerX(e, svg) { const r = svg.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+
+  // Shared axes: horizontal gridlines with y ticks, a baseline, x ticks, and
+  // axis titles written horizontally (the y title sits above its ticks).
+  function axes({ x, y, xd, yd, xf, yf, X, Y, left, right, top, W, H, bottom }) {
+    const out = [];
+    yd.ticks.forEach(t => {
+      const py = r1(y(t));
+      out.push(`<line class="grid" x1="${left}" x2="${W - right}" y1="${py}" y2="${py}"/>`,
+        `<text x="${left - 8}" y="${py}" dy=".32em" text-anchor="end">${esc(yf(t))}</text>`);
+    });
+    out.push(`<line class="axis" x1="${left}" x2="${W - right}" y1="${H - bottom}" y2="${H - bottom}"/>`);
+    if (xd) xd.ticks.forEach(t =>
+      out.push(`<text x="${r1(x(t))}" y="${H - bottom + 15}" text-anchor="middle">${esc(xf(t))}</text>`));
+    if (Y.label) out.push(`<text class="axis-title" x="0" y="${top - 12}">${esc(Y.label)}</text>`);
+    if (X.label) out.push(`<text class="axis-title" x="${r1((left + W - right) / 2)}" y="${H - 3}" text-anchor="middle">${esc(X.label)}</text>`);
+    return out.join("");
+  }
+  function refLines(refs, y, left, right, W) {
+    return (refs || []).map(r => {
+      const py = r1(y(r.y));
+      return `<line class="ref" x1="${left}" x2="${W - right}" y1="${py}" y2="${py}"${r.dash ? ' stroke-dasharray="4 3"' : ""}/>` +
+        (r.label ? `<text x="${W - right - 4}" y="${py - 5}" text-anchor="end">${esc(r.label)}</text>` : "");
+    }).join("");
+  }
+
+  /* ============================================================ line
+     Learning curves, sample-efficiency curves, performance profiles.
+     series: [{name, points: [[x, y, lo, hi], ...], color?, base?}] */
+  RT.line = function (el, spec) {
+    const X = spec.x || {}, Y = spec.y || {};
+    const series = spec.series.map((s, i) => ({ ...s, i, color: colorOf(s),
+      pts: s.points.map(p => (Array.isArray(p) ? p : [p.x, p.y, p.lo, p.hi])).sort((a, b) => a[0] - b[0]) }));
+    const vf = valueFmt(Y.fmt);
+    const xsAll = [...new Set(series.flatMap(s => s.pts.map(p => p[0])))].sort((a, b) => a - b);
+    const c = card(el, spec, {
+      legend: series.map(s => ({ name: s.name, color: s.color })),
+      table: () => lineTable(series, xsAll, X, vf),
+    });
+    const H = spec.height || 240;
+    const xd = domain(xsAll, { ...X, tight: true });
+    const yd = domain(series.flatMap(s => s.pts.flatMap(p => p.slice(1, 4))).concat((spec.ref || []).map(r => r.y)), Y);
+    const xf = tickFmt(X, xd), yf = tickFmt(Y, yd);
+
+    mount(c.body, W => {
+      const labelled = spec.labels !== false && series.length <= 6;
+      const left = Math.ceil(Math.max(...yd.ticks.map(t => textW(yf(t))))) + 12;
+      const right = labelled ? Math.ceil(Math.max(...series.map(s => textW(s.name, 11.5)))) + 24 : 14;
+      const top = Y.label ? 24 : 8, bottom = X.label ? 40 : 22;
+      const x = scale(xd.lo, xd.hi, left, W - right, X.log);
+      const y = scale(yd.lo, yd.hi, H - bottom, top, Y.log);
+      let svg = axes({ x, y, xd, yd, xf, yf, X, Y, left, right, top, W, H, bottom });
+      svg += refLines(spec.ref, y, left, right, W);
+      for (const s of series) {
+        const band = bandPath(s.pts, x, y, spec.step);
+        if (band) svg += `<path data-s="${s.i}" d="${band}" fill="${s.color}" fill-opacity=".16"/>`;
+      }
+      for (const s of series)
+        svg += `<path data-s="${s.i}" d="${linePath(s.pts, x, y, spec.step)}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+      if (labelled) svg += endLabels(series, x, y, top, H - bottom);
+      c.body.innerHTML = `<svg height="${H}">${svg}<g class="hover"></g><rect width="${W}" height="${H}" fill="transparent"/></svg>`;
+
+      const svgEl = c.body.querySelector("svg"), hover = svgEl.querySelector(".hover");
+      svgEl.lastChild.onmousemove = e => {
+        const [mx] = pointerX(e, svgEl);
+        const xv = nearest(xsAll, x.inv(mx));
+        const px = r1(x(xv));
+        let marks = `<line class="cross" x1="${px}" x2="${px}" y1="${top}" y2="${H - bottom}"/>`;
+        const rows = [];
+        for (const s of series) {
+          const p = s.pts.find(q => q[0] === xv);
+          if (!p || !ok(p[1])) continue;
+          marks += `<circle cx="${px}" cy="${r1(y(p[1]))}" r="4" fill="${s.color}" stroke="${token("--surface")}" stroke-width="2"/>`;
+          rows.push([p[1], tipRow(s.color, s.name, vf(p[1]), ciText(vf, p[2], p[3]))]);
+        }
+        hover.innerHTML = marks;
+        rows.sort((a, b) => b[0] - a[0]);
+        tipAt(c, e, `<b>${esc(X.label || "x")} ${esc(xf(xv))}</b>${rows.map(r => r[1]).join("")}`);
+      };
+      svgEl.lastChild.onmouseleave = () => { hover.innerHTML = ""; hideTip(c); };
+    });
+    return c;
+  };
+  function nearest(sorted, v) {
+    let lo = 0, hi = sorted.length - 1;
+    while (hi - lo > 1) { const m = (lo + hi) >> 1; if (sorted[m] < v) lo = m; else hi = m; }
+    return Math.abs(sorted[lo] - v) <= Math.abs(sorted[hi] - v) ? sorted[lo] : sorted[hi];
+  }
+  function linePath(pts, x, y, step) {
+    let d = "", pen = false;
+    for (const p of pts) {
+      if (!ok(p[1])) { pen = false; continue; }
+      const px = r1(x(p[0])), py = r1(y(p[1]));
+      d += !pen ? `M${px},${py}` : step ? `H${px}V${py}` : `L${px},${py}`;
+      pen = true;
+    }
+    return d;
+  }
+  function bandPath(pts, x, y, step) {
+    let d = "", run = [];
+    const flush = () => {
+      if (run.length > 1) {
+        const hi = run.map(p => [p[0], p[3]]), lo = run.map(p => [p[0], p[2]]).reverse();
+        d += linePath(hi.map(p => [p[0], p[1]]), x, y, step) +
+          linePath(lo, x, y, step).replace(/^M/, "L") + "Z";
+      }
+      run = [];
+    };
+    for (const p of pts) (ok(p[2]) && ok(p[3]) ? run.push(p) : flush());
+    flush();
+    return d;
+  }
+  // Labels ride the line ends; where ends converge they are spread apart and
+  // tied back to their line by a short leader, never left floating.
+  function endLabels(series, x, y, top, bottom) {
+    const ends = series.map(s => {
+      const p = [...s.pts].reverse().find(q => ok(q[1]));
+      return p && { s, px: x(p[0]), py: y(p[1]) };
+    }).filter(Boolean).sort((a, b) => a.py - b.py);
+    const pos = ends.map(e => e.py);
+    for (let i = 1; i < pos.length; i++) pos[i] = Math.max(pos[i], pos[i - 1] + 14);
+    if (pos.length && pos[pos.length - 1] > bottom) {
+      pos[pos.length - 1] = bottom;
+      for (let i = pos.length - 2; i >= 0; i--) pos[i] = Math.min(pos[i], pos[i + 1] - 14);
+    }
+    return ends.map((e, i) => {
+      const lx = r1(e.px + 12), ly = r1(pos[i]);
+      const lead = Math.abs(pos[i] - e.py) > 2
+        ? `<polyline points="${r1(e.px + 5)},${r1(e.py)} ${r1(e.px + 9)},${ly}" fill="none" stroke="${token("--axis")}"/>` : "";
+      return `<g data-s="${e.s.i}">${lead}<circle cx="${r1(e.px)}" cy="${r1(e.py)}" r="4" fill="${e.s.color}" stroke="${token("--surface")}" stroke-width="2"/>` +
+        `<text class="lab" x="${lx}" y="${ly}" dy=".32em">${esc(e.s.name)}</text></g>`;
+    }).join("");
+  }
+  function lineTable(series, xs, X, vf) {
+    const every = Math.ceil(xs.length / 30);
+    const shown = xs.filter((_, i) => i % every === 0 || i === xs.length - 1);
+    return {
+      sub: every > 1 ? `every ${every}th of ${xs.length} points` : "",
+      columns: [{ key: "x", label: X.label || "x", fmt: valueFmt(X.fmt) },
+        ...series.map(s => ({ key: "s" + s.i, label: s.name, fmt: vf }))],
+      rows: shown.map(xv => Object.fromEntries([["x", xv], ...series.map(s => {
+        const p = s.pts.find(q => q[0] === xv);
+        return ["s" + s.i, p ? (ok(p[2]) ? [p[1], p[2], p[3]] : p[1]) : null];
+      })])),
+    };
+  }
+
+  /* ============================================================ bars
+     Grouped columns with optional error whiskers.
+     groups: ["task A", ...]; series: [{name, values: [...], err: [[lo, hi], ...]}] */
+  RT.bars = function (el, spec) {
+    const Y = spec.y || {};
+    const one = spec.series.length === 1;
+    const series = spec.series.map((s, i) => ({ ...s, i,
+      color: one && !s.name && !s.color ? token("--c1") : colorOf(s) }));
+    const vf = valueFmt(Y.fmt);
+    const c = card(el, spec, {
+      legend: series.map(s => ({ name: s.name, color: s.color, kind: "box" })),
+      table: () => ({
+        columns: [{ key: "g", label: spec.x?.label || "" },
+          ...series.map(s => ({ key: "s" + s.i, label: s.name || Y.label || "value", fmt: vf, best: spec.best }))],
+        rows: spec.groups.map((g, gi) => Object.fromEntries([["g", g], ...series.map(s =>
+          ["s" + s.i, s.err?.[gi] ? [s.values[gi], ...s.err[gi]] : s.values[gi]])])),
+      }),
+    });
+    const H = spec.height || 240;
+    const yd = domain(series.flatMap(s => [...s.values, ...(s.err || []).flat()]), { ...Y, zero: true });
+    const yf = tickFmt(Y, yd);
+    const labelTips = spec.labels ?? (one && spec.groups.length <= 12);
+
+    mount(c.body, W => {
+      const left = Math.ceil(Math.max(...yd.ticks.map(t => textW(yf(t))))) + 12, right = 8;
+      const band = (W - left - right) / spec.groups.length;
+      const lines = spec.groups.map(g => wrap(g, band - 6));
+      const tall = lines.some(l => l.length > 1);
+      const top = (Y.label ? 24 : 8) + (labelTips ? 10 : 0);
+      const bottom = (tall ? 34 : 22) + (spec.x?.label ? 18 : 0);
+      const y = scale(yd.lo, yd.hi, H - bottom, top, false);
+      const n = series.length, gap = 2;
+      const bw = Math.max(3, Math.min(24, (band * 0.72 - gap * (n - 1)) / n));
+      const gw = n * bw + (n - 1) * gap;
+      let svg = axes({ y, yd, yf, X: spec.x || {}, Y, left, right, top, W, H, bottom });
+      svg += `<g class="hl"></g>`;
+      const base = r1(y(Math.max(yd.lo, Math.min(0, yd.hi))));
+      spec.groups.forEach((g, gi) => {
+        const x0 = left + band * gi + (band - gw) / 2;
+        series.forEach((s, si) => {
+          const v = s.values[gi];
+          if (!ok(v)) return;
+          const bx = r1(x0 + si * (bw + gap));
+          svg += `<path data-s="${s.i}" d="${barPath(bx, r1(bw), base, r1(y(v)), 4)}" fill="${s.color}"/>`;
+          const e = s.err?.[gi];
+          if (e) {
+            const cx = r1(bx + bw / 2), w = Math.min(6, bw / 2);
+            svg += `<path data-s="${s.i}" d="M${cx},${r1(y(e[0]))}V${r1(y(e[1]))}M${cx - w / 2},${r1(y(e[0]))}h${w}M${cx - w / 2},${r1(y(e[1]))}h${w}" stroke="${token("--ink")}" stroke-opacity=".55" stroke-width="1.25" fill="none"/>`;
+          }
+          if (labelTips) {
+            const tipY = y(Math.max(v, e ? e[1] : v));
+            svg += `<text class="lab" x="${r1(bx + bw / 2)}" y="${r1(v >= 0 ? tipY - 6 : y(v) + 13)}" text-anchor="middle">${esc(vf(v))}</text>`;
+          }
+        });
+        lines[gi].forEach((ln, li) =>
+          svg += `<text x="${r1(left + band * (gi + 0.5))}" y="${H - bottom + 15 + li * 12}" text-anchor="middle">${esc(ln)}</text>`);
+      });
+      c.body.innerHTML = `<svg height="${H}">${svg}<rect width="${W}" height="${H}" fill="transparent"/></svg>`;
+
+      const svgEl = c.body.querySelector("svg"), hl = svgEl.querySelector(".hl");
+      svgEl.lastChild.onmousemove = e => {
+        const [mx] = pointerX(e, svgEl);
+        const gi = Math.floor((mx - left) / band);
+        if (gi < 0 || gi >= spec.groups.length) { hl.innerHTML = ""; return hideTip(c); }
+        hl.innerHTML = `<rect x="${r1(left + band * gi + 2)}" y="${top}" width="${r1(band - 4)}" height="${H - bottom - top}" rx="4" fill="${token("--panel")}"/>`;
+        tipAt(c, e, `<b>${esc(spec.groups[gi])}</b>` + series.map(s =>
+          tipRow(s.color, s.name || Y.label || "value", vf(s.values[gi]), s.err?.[gi] ? ciText(vf, ...s.err[gi]) : "")).join(""));
+      };
+      svgEl.lastChild.onmouseleave = () => { hl.innerHTML = ""; hideTip(c); };
+    });
+    return c;
+  };
+  // rounded at the data end, square on the baseline
+  function barPath(x, w, y0, y1, r) {
+    r = Math.min(r, w / 2, Math.abs(y1 - y0));
+    const s = y1 <= y0 ? 1 : -1;
+    return `M${x},${y0}V${r1(y1 + s * r)}Q${x},${y1} ${r1(x + r)},${y1}H${r1(x + w - r)}Q${r1(x + w)},${y1} ${r1(x + w)},${r1(y1 + s * r)}V${y0}Z`;
+  }
+  function wrap(label, width) {
+    label = String(label);
+    if (textW(label) <= width) return [label];
+    const words = label.split(" ");
+    for (let k = words.length - 1; k > 0; k--) {
+      const a = words.slice(0, k).join(" "), b = words.slice(k).join(" ");
+      if (textW(a) <= width && textW(b) <= width) return [a, b];
+    }
+    let s = label;
+    while (s.length > 1 && textW(s + "…") > width) s = s.slice(0, -1);
+    return [s + "…"];
+  }
+
+  /* ============================================================ intervals
+     rliable's interval-estimate plot: one panel per metric, one row per
+     method, the CI as a bar and the point estimate as a tick.
+     metrics: ["Median", "IQM", ...] or [{name, ref, min, max, fmt}]
+     rows: [{name, values: [[point, lo, hi], ...one per metric], color?, base?}] */
+  RT.intervals = function (el, spec) {
+    const metrics = spec.metrics.map(m => (typeof m === "string" ? { name: m } : m));
+    const rows = spec.rows.map((r, i) => ({ ...r, i, color: colorOf(r) }));
+    const fmts = metrics.map(m => valueFmt(m.fmt ?? spec.x?.fmt));
+    const c = card(el, spec, {
+      table: () => ({
+        columns: [{ key: "n", label: "", swatch: true },
+          ...metrics.map((m, k) => ({ key: "m" + k, label: m.name, fmt: fmts[k] }))],
+        rows: rows.map(r => Object.fromEntries([["n", r.name], ["_color", r.color], ["_base", r.base],
+          ...metrics.map((_, k) => ["m" + k, r.values[k]])])),
+      }),
+    });
+    const rowH = 26, barH = 14, gap = 30;
+
+    mount(c.body, W => {
+      const labelW = Math.ceil(Math.max(...rows.map(r => textW(r.name, 12)))) + 14;
+      const per = Math.max(1, Math.min(metrics.length, Math.floor((W - labelW + gap) / (150 + gap))));
+      const lines = Math.ceil(metrics.length / per);
+      const pw = (W - labelW - gap * (per - 1)) / per;
+      const nt = Math.max(2, Math.min(5, Math.floor(pw / 50)));
+      const doms = metrics.map((m, k) => domain(rows.flatMap(r => r.values[k]).concat(ok(m.ref) ? [m.ref] : []), m, nt));
+      const tf = metrics.map((m, k) => tickFmt({ fmt: m.fmt ?? spec.x?.fmt }, doms[k]));
+      const blockH = 20 + rows.length * rowH + 22;
+      const H = lines * blockH + (spec.x?.label ? 18 : 0);
+      let svg = `<g class="hl"></g>`;
+      const panels = [];
+      metrics.forEach((m, k) => {
+        const line = Math.floor(k / per), col = k % per;
+        const x0 = labelW + col * (pw + gap), y0 = line * blockH + 20;
+        // inset, so the edge ticks of neighbouring panels never touch
+        const x = scale(doms[k].lo, doms[k].hi, x0 + 10, x0 + pw - 10, m.log);
+        panels.push({ x0, x });
+        svg += `<text class="lab" x="${r1(x0 + pw / 2)}" y="${y0 - 8}" text-anchor="middle" font-weight="600">${esc(m.name)}</text>`;
+        doms[k].ticks.forEach(t => {
+          const px = r1(x(t));
+          svg += `<line class="grid" x1="${px}" x2="${px}" y1="${y0}" y2="${y0 + rows.length * rowH}"/>` +
+            `<text x="${px}" y="${y0 + rows.length * rowH + 15}" text-anchor="middle">${esc(tf[k](t))}</text>`;
+        });
+        if (ok(m.ref)) {
+          const px = r1(x(m.ref));
+          svg += `<line class="ref" x1="${px}" x2="${px}" y1="${y0 - 2}" y2="${y0 + rows.length * rowH}" stroke-width="1.5"/>`;
+        }
+        rows.forEach((r, ri) => {
+          const v = r.values[k];
+          if (!v) return;
+          const cy = y0 + ri * rowH + rowH / 2;
+          if (ok(v[1]) && ok(v[2]))
+            svg += `<rect data-s="${r.i}" x="${r1(x(v[1]))}" y="${r1(cy - barH / 2)}" width="${r1(Math.max(2, x(v[2]) - x(v[1])))}" height="${barH}" rx="3" fill="${r.color}" fill-opacity=".75"/>`;
+          if (ok(v[0]))
+            svg += `<line data-s="${r.i}" x1="${r1(x(v[0]))}" x2="${r1(x(v[0]))}" y1="${r1(cy - barH / 2 - 3)}" y2="${r1(cy + barH / 2 + 3)}" stroke="${token("--ink")}" stroke-width="2"/>`;
+          if (col === 0)
+            svg += `<text class="lab" x="${labelW - 12}" y="${r1(cy)}" dy=".32em" text-anchor="end">${esc(r.name)}</text>`;
+        });
+      });
+      if (spec.x?.label)
+        svg += `<text class="axis-title" x="${r1(labelW + (W - labelW) / 2)}" y="${H - 3}" text-anchor="middle">${esc(spec.x.label)}</text>`;
+      c.body.innerHTML = `<svg height="${H}">${svg}<rect width="${W}" height="${H}" fill="transparent"/></svg>`;
+
+      const svgEl = c.body.querySelector("svg"), hl = svgEl.querySelector(".hl");
+      svgEl.lastChild.onmousemove = e => {
+        const [, my] = pointerX(e, svgEl);
+        const line = Math.floor(my / blockH), ri = Math.floor((my - line * blockH - 20) / rowH);
+        if (ri < 0 || ri >= rows.length) { hl.innerHTML = ""; return hideTip(c); }
+        const r = rows[ri];
+        hl.innerHTML = `<rect x="0" y="${line * blockH + 20 + ri * rowH}" width="${W}" height="${rowH}" rx="4" fill="${token("--panel")}"/>`;
+        tipAt(c, e, `<b>${esc(r.name)}</b>` + metrics.map((m, k) => r.values[k]
+          ? tipRow(r.color, m.name, fmts[k](r.values[k][0]), ciText(fmts[k], r.values[k][1], r.values[k][2])) : "").join(""));
+      };
+      svgEl.lastChild.onmouseleave = () => { hl.innerHTML = ""; hideTip(c); };
+    });
+    return c;
+  };
+
+  /* ============================================================ scatter
+     series: [{name, points: [[x, y, label?], ...]}]; diag: true draws y = x */
+  RT.scatter = function (el, spec) {
+    const X = spec.x || {}, Y = spec.y || {};
+    const series = spec.series.map((s, i) => ({ ...s, i,
+      color: spec.series.length === 1 && !s.name && !s.color ? token("--c1") : colorOf(s) }));
+    const xv = valueFmt(X.fmt), yv = valueFmt(Y.fmt);
+    const c = card(el, spec, {
+      legend: series.map(s => ({ name: s.name, color: s.color, kind: "dot" })),
+      table: () => ({
+        columns: [{ key: "s", label: "", swatch: series.length > 1 }, { key: "l", label: "" },
+          { key: "x", label: X.label || "x", fmt: xv }, { key: "y", label: Y.label || "y", fmt: yv }],
+        rows: series.flatMap(s => s.points.map(p => ({ s: s.name || "", _color: s.color, l: p[2] ?? "", x: p[0], y: p[1] }))),
+      }),
+    });
+    const H = spec.height || 260;
+    const all = series.flatMap(s => s.points);
+    let xd = domain(all.map(p => p[0]), X), yd = domain(all.map(p => p[1]), Y);
+    if (spec.diag && !X.log && !Y.log) {
+      const lo = Math.min(xd.lo, yd.lo), hi = Math.max(xd.hi, yd.hi);
+      xd = domain([lo, hi], X); yd = domain([lo, hi], Y);
+    }
+    const xf = tickFmt(X, xd), yf = tickFmt(Y, yd);
+
+    mount(c.body, W => {
+      const left = Math.ceil(Math.max(...yd.ticks.map(t => textW(yf(t))))) + 12, right = 12;
+      const top = Y.label ? 24 : 10, bottom = X.label ? 40 : 22;
+      const x = scale(xd.lo, xd.hi, left, W - right, X.log), y = scale(yd.lo, yd.hi, H - bottom, top, Y.log);
+      let svg = axes({ x, y, xd, yd, xf, yf, X, Y, left, right, top, W, H, bottom });
+      if (spec.diag) {
+        const lo = Math.max(xd.lo, yd.lo), hi = Math.min(xd.hi, yd.hi);
+        svg += `<line class="ref" x1="${r1(x(lo))}" y1="${r1(y(lo))}" x2="${r1(x(hi))}" y2="${r1(y(hi))}"/>` +
+          `<text x="${r1(x(hi)) - 4}" y="${r1(y(hi)) + 12}" text-anchor="end">y = x</text>`;
+      }
+      const ring = token("--surface"), dots = [];
+      for (const s of series) for (const p of s.points) {
+        if (!ok(p[0]) || !ok(p[1])) continue;
+        const d = { s, p, px: x(p[0]), py: y(p[1]) };
+        dots.push(d);
+        svg += `<circle data-s="${s.i}" cx="${r1(d.px)}" cy="${r1(d.py)}" r="4.5" fill="${s.color}" fill-opacity=".9" stroke="${ring}" stroke-width="2"/>`;
+      }
+      c.body.innerHTML = `<svg height="${H}">${svg}<g class="hover"></g><rect width="${W}" height="${H}" fill="transparent"/></svg>`;
+
+      const svgEl = c.body.querySelector("svg"), hover = svgEl.querySelector(".hover");
+      svgEl.lastChild.onmousemove = e => {
+        const [mx, my] = pointerX(e, svgEl);
+        let best = null, bd = 24 * 24;
+        for (const d of dots) { const dd = (d.px - mx) ** 2 + (d.py - my) ** 2; if (dd < bd) { bd = dd; best = d; } }
+        if (!best) { hover.innerHTML = ""; return hideTip(c); }
+        hover.innerHTML = `<circle cx="${r1(best.px)}" cy="${r1(best.py)}" r="7" fill="${best.s.color}" stroke="${ring}" stroke-width="2"/>`;
+        tipAt(c, e, `<b>${esc(best.p[2] ?? best.s.name ?? "")}</b>` +
+          (best.p[2] != null && best.s.name ? tipRow(best.s.color, best.s.name, "", "") : "") +
+          `<div class="r"><span>${esc(X.label || "x")}</span><span>${esc(xv(best.p[0]))}</span></div>` +
+          `<div class="r"><span>${esc(Y.label || "y")}</span><span>${esc(yv(best.p[1]))}</span></div>`);
+      };
+      svgEl.lastChild.onmouseleave = () => { hover.innerHTML = ""; hideTip(c); };
+    });
+    return c;
+  };
+
+  /* ============================================================ heatmap
+     Sweeps over two hyperparameters. values[row][col]; scale "seq" for a
+     magnitude, "div" for a signed difference around `mid` (default 0). */
+  let keys = 0;
+  RT.heatmap = function (el, spec) {
+    const X = spec.x || {}, Y = spec.y || {};
+    const vf = valueFmt(spec.fmt);
+    const c = card(el, spec, {
+      table: () => ({
+        columns: [{ key: "r", label: Y.label || "" },
+          ...spec.cols.map((col, j) => ({ key: "c" + j, label: String(col), fmt: vf }))],
+        rows: spec.rows.map((row, i) => Object.fromEntries([["r", row], ...spec.cols.map((_, j) => ["c" + j, spec.values[i][j]])])),
+      }),
+    });
+    const flat = spec.values.flat().filter(ok);
+    const div_ = spec.scale === "div", mid = spec.mid ?? 0;
+    const lo = spec.min ?? Math.min(...flat), hi = spec.max ?? Math.max(...flat);
+    const reach = Math.max(Math.abs(lo - mid), Math.abs(hi - mid)) || 1;
+    const fill = v => (div_ ? ramp(DIV, 0.5 + (v - mid) / (2 * reach)) : ramp(SEQ, (v - lo) / (hi - lo || 1)));
+    const gid = "rt-key-" + ++keys;
+    const target = spec.best === "max" ? Math.max(...flat) : spec.best === "min" ? Math.min(...flat) : null;
+
+    mount(c.body, W => {
+      const labelW = Math.ceil(Math.max(textW(Y.label || "", 11.5) - 8, ...spec.rows.map(r => textW(r)))) + 12;
+      const cw = (W - labelW) / spec.cols.length;
+      const ch = spec.cellHeight || Math.max(24, Math.min(40, cw * 0.62));
+      const top = 26, gridH = ch * spec.rows.length;
+      const H = top + gridH + 20 + (X.label ? 18 : 0);
+      let svg = Y.label ? `<text class="axis-title" x="0" y="12">${esc(Y.label)}</text>` : "";
+      // scale key, top right
+      const kw = 80, hiText = vf(div_ ? mid + reach : hi), kx = W - kw - textW(hiText) - 6;
+      const stops = (div_ ? DIV : SEQ).map((s, i, a) => `<stop offset="${i / (a.length - 1)}" stop-color="${s}"/>`).join("");
+      svg += `<defs><linearGradient id="${gid}">${stops}</linearGradient></defs>` +
+        `<rect x="${kx}" y="4" width="${kw}" height="7" rx="3.5" fill="url(#${gid})"/>` +
+        `<text x="${kx - 6}" y="11" text-anchor="end">${esc(vf(div_ ? mid - reach : lo))}</text>` +
+        `<text x="${W}" y="11" text-anchor="end">${esc(hiText)}</text>`;
+      spec.rows.forEach((row, i) => {
+        svg += `<text x="${labelW - 10}" y="${r1(top + ch * (i + 0.5))}" dy=".32em" text-anchor="end">${esc(row)}</text>`;
+        spec.cols.forEach((col, j) => {
+          const v = spec.values[i][j], cx = labelW + cw * j, cy = top + ch * i;
+          const f = ok(v) ? fill(v) : token("--panel");
+          svg += `<rect x="${r1(cx + 1)}" y="${r1(cy + 1)}" width="${r1(cw - 2)}" height="${r1(ch - 2)}" rx="3" fill="${f}"/>`;
+          if (ok(v) && v === target)
+            svg += `<rect x="${r1(cx + 2)}" y="${r1(cy + 2)}" width="${r1(cw - 4)}" height="${r1(ch - 4)}" rx="2.5" fill="none" stroke="${token("--ink")}" stroke-width="1.5"/>`;
+          const t = ok(v) ? vf(v) : "–";
+          if (spec.labels !== false && textW(t) + 10 <= cw)
+            svg += `<text x="${r1(cx + cw / 2)}" y="${r1(cy + ch / 2)}" dy=".32em" text-anchor="middle" style="fill:${ok(v) ? inkOn(f) : token("--ink-3")}">${esc(t)}</text>`;
+        });
+      });
+      spec.cols.forEach((col, j) =>
+        svg += `<text x="${r1(labelW + cw * (j + 0.5))}" y="${r1(top + gridH + 14)}" text-anchor="middle">${esc(wrap(col, cw - 4)[0])}</text>`);
+      if (X.label)
+        svg += `<text class="axis-title" x="${r1(labelW + (W - labelW) / 2)}" y="${H - 3}" text-anchor="middle">${esc(X.label)}</text>`;
+      c.body.innerHTML = `<svg height="${H}">${svg}<g class="hover"></g><rect width="${W}" height="${H}" fill="transparent"/></svg>`;
+
+      const svgEl = c.body.querySelector("svg"), hover = svgEl.querySelector(".hover");
+      svgEl.lastChild.onmousemove = e => {
+        const [mx, my] = pointerX(e, svgEl);
+        const j = Math.floor((mx - labelW) / cw), i = Math.floor((my - top) / ch);
+        if (i < 0 || j < 0 || i >= spec.rows.length || j >= spec.cols.length) { hover.innerHTML = ""; return hideTip(c); }
+        hover.innerHTML = `<rect x="${r1(labelW + cw * j + 1)}" y="${r1(top + ch * i + 1)}" width="${r1(cw - 2)}" height="${r1(ch - 2)}" rx="3" fill="none" stroke="${token("--ink")}" stroke-opacity=".5"/>`;
+        tipAt(c, e, `<b>${esc(vf(spec.values[i][j]))}</b>` +
+          `<div class="r"><span>${esc(Y.label || "row")}</span><span>${esc(spec.rows[i])}</span></div>` +
+          `<div class="r"><span>${esc(X.label || "column")}</span><span>${esc(spec.cols[j])}</span></div>`);
+      };
+      svgEl.lastChild.onmouseleave = () => { hover.innerHTML = ""; hideTip(c); };
+    });
+    return c;
+  };
+
+  /* ============================================================ table
+     columns: [{key, label, fmt, best: "max"|"min", bar, swatch, align}]
+     rows: [{...}]; a value may be a number, a string, or [point, lo, hi].
+     A row's _color / _base set its swatch and grey it as a baseline. */
+  RT.table = function (el, spec) {
+    el = node(el);
+    const cols = spec.columns.map(col => ({ ...col, f: valueFmt(col.fmt) }));
+    const pt = v => (Array.isArray(v) ? v[0] : v);
+    let order = spec.rows.map((_, i) => i), sortKey = spec.sort?.key, dir = spec.sort?.dir === "asc" ? 1 : -1;
+
+    const best = {};
+    for (const col of cols) {
+      if (!col.best) continue;
+      const vs = spec.rows.filter(r => !r._base).map(r => pt(r[col.key])).filter(ok);
+      best[col.key] = col.best === "min" ? Math.min(...vs) : Math.max(...vs);
+    }
+    const span = {};
+    for (const col of cols.filter(c => c.bar)) {
+      const vs = spec.rows.map(r => pt(r[col.key])).filter(ok);
+      span[col.key] = [Math.min(0, ...vs), Math.max(...vs)];
+    }
+
+    function cell(col, row) {
+      const v = row[col.key];
+      if (col.swatch) {
+        const color = row._color ? resolve(row._color) : colorOf({ name: v, base: row._base });
+        return `<td><span class="sw" style="background:${color}"></span>${esc(v ?? "")}</td>`;
+      }
+      const m = pt(v);
+      if (typeof m === "number") {
+        const cls = ["num", ok(best[col.key]) && m === best[col.key] ? "best" : ""].join(" ");
+        const ci = Array.isArray(v) ? `<span class="ci">${ciText(col.f, v[1], v[2])}</span>` : "";
+        const bar = span[col.key]
+          ? `<span class="bar" style="width:${r1(48 * (m - span[col.key][0]) / (span[col.key][1] - span[col.key][0] || 1))}px"></span>` : "";
+        return `<td class="${cls}">${esc(col.f(m))}${ci}${bar}</td>`;
+      }
+      return `<td class="${col.align === "right" ? "num" : ""}">${esc(v ?? "")}</td>`;
+    }
+    function draw() {
+      if (sortKey) {
+        order.sort((a, b) => {
+          const x = pt(spec.rows[a][sortKey]), y = pt(spec.rows[b][sortKey]);
+          if (x == null) return 1;
+          if (y == null) return -1;
+          return (typeof x === "number" ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true })) * dir;
+        });
+      }
+      const head = cols.map(col => {
+        const numeric = spec.rows.some(r => typeof pt(r[col.key]) === "number");
+        const arrow = col.key === sortKey ? `<span class="arrow">${dir > 0 ? "▲" : "▼"}</span>` : "";
+        return `<th class="sortable${numeric ? " num" : ""}" data-k="${esc(col.key)}">${esc(col.label ?? col.key)}${arrow}</th>`;
+      }).join("");
+      const body = order.map(i => {
+        const row = spec.rows[i];
+        return `<tr class="${row._base ? "base" : ""}">${cols.map(col => cell(col, row)).join("")}</tr>`;
+      }).join("");
+      tbl.innerHTML = `<thead><tr>${head}</tr></thead><tbody>${body}</tbody>`;
+      tbl.querySelectorAll("th").forEach(th => th.onclick = () => {
+        const k = th.dataset.k;
+        dir = k === sortKey ? -dir : -1;
+        sortKey = k;
+        draw();
+      });
+    }
+
+    let host = el;
+    if (!spec.embedded) {
+      const c = card(el, spec);
+      c.body.remove(); c.table.remove(); c.tip.remove();
+      host = div("rt-table-wrap");
+      el.appendChild(host);
+    } else if (spec.sub) {
+      el.appendChild(div("rt-card-sub", esc(spec.sub)));
+    }
+    const tbl = document.createElement("table");
+    tbl.className = "rt-table";
+    host.appendChild(tbl);
+    draw();
+    return tbl;
+  };
+
+  /* ============================================================ stat tiles
+     items: [{label, value, delta?, vs?}]; value and delta are shown as given */
+  RT.stats = function (el, items) {
+    el = node(el);
+    el.className = "rt-stats";
+    el.innerHTML = items.map(s => `<div class="rt-stat"><div class="label">${esc(s.label)}</div>` +
+      `<div class="value">${esc(s.value)}</div>` +
+      (s.delta != null ? `<div class="delta"><b>${esc(s.delta)}</b>${s.vs ? " vs " + esc(s.vs) : ""}</div>` : "") +
+      `</div>`).join("");
+    return el;
+  };
+
+  /* ============================================================ segmented filter
+     {label?, options: ["a", "b"] or [{value, label}], value, onChange} */
+  RT.seg = function (el, spec) {
+    el = node(el);
+    const opts = spec.options.map(o => (typeof o === "object" ? o : { value: o, label: String(o) }));
+    let value = spec.value ?? opts[0].value;
+    el.innerHTML = (spec.label ? `<span class="rt-seg-label">${esc(spec.label)}</span>` : "") + `<span class="rt-seg"></span>`;
+    const seg = el.querySelector(".rt-seg");
+    const draw = () => {
+      seg.innerHTML = opts.map((o, i) => `<button data-i="${i}" class="${o.value === value ? "on" : ""}">${esc(o.label)}</button>`).join("");
+      seg.querySelectorAll("button").forEach(b => b.onclick = () => {
+        value = opts[b.dataset.i].value;
+        draw();
+        spec.onChange && spec.onChange(value);
+      });
+    };
+    draw();
+    return { get value() { return value; } };
+  };
+
+  // the shared tag filter and pager of the text and media viewers
+  function browser(el, spec, drawItems) {
+    const c = card(el, spec);
+    c.body.className = "";
+    const tags = [...new Set(spec.items.map(i => i.tag).filter(t => t != null))];
+    let tag = null, page = 0;
+    const per = spec.perPage || 12;
+    const bar = div("rt-row");
+    const list = div(), pager = div("rt-pager");
+    if (tags.length > 1) {
+      const holder = div();
+      RT.seg(holder, {
+        options: [{ value: null, label: `all ${spec.items.length}` },
+          ...tags.map(t => ({ value: t, label: `${t} ${spec.items.filter(i => i.tag === t).length}` }))],
+        value: null, onChange: v => { tag = v; page = 0; draw(); },
+      });
+      bar.appendChild(holder);
+    }
+    c.body.append(bar, list, pager);
+    function draw() {
+      const items = spec.items.filter(i => tag == null || i.tag === tag);
+      const pages = Math.ceil(items.length / per);
+      drawItems(list, items.slice(page * per, page * per + per));
+      pager.innerHTML = pages > 1
+        ? `<button ${page ? "" : "disabled"}>←</button><span>${page * per + 1}–${Math.min(items.length, page * per + per)} of ${items.length}</span><button ${page < pages - 1 ? "" : "disabled"}>→</button>` : "";
+      const [prev, next] = pager.querySelectorAll("button");
+      if (prev) { prev.onclick = () => { page--; draw(); }; next.onclick = () => { page++; draw(); }; }
+      pager.style.marginTop = pages > 1 ? "10px" : "0";
+      if (!bar.firstChild) bar.style.display = "none";
+    }
+    draw();
+    return c;
+  }
+  const tagChip = t => (t != null ? `<span class="rt-tag">${esc(t)}</span>` : "");
+
+  /* ============================================================ model text
+     The one place long text belongs: the text under study, verbatim.
+     items: [{label, meta?, tag?, text} or {label, turns: [{role, text}]}]
+     cols: side-by-side columns; highlight: strings to mark; mono: code-like. */
+  RT.text = function (el, spec) {
+    const marks = (spec.highlight || []).map(h => esc(h).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean);
+    const re = marks.length ? new RegExp(marks.join("|"), "g") : null;
+    const body = t => { const s = esc(t ?? ""); return re ? s.replace(re, m => `<mark>${m}</mark>`) : s; };
+    return browser(el, { perPage: 6, ...spec }, (list, items) => {
+      list.className = "rt-texts";
+      const cols = spec.cols || 1;
+      list.style.gridTemplateColumns = list.clientWidth >= cols * 260 ? `repeat(${cols}, minmax(0, 1fr))` : "1fr";
+      list.innerHTML = items.map(it => {
+        const content = it.turns
+          ? it.turns.map(t => `<div class="rt-turn"><div class="rt-role">${esc(t.role)}</div><div class="rt-text-body${spec.mono ? " mono" : ""}">${body(t.text)}</div></div>`).join("")
+          : `<div class="rt-text-body${spec.mono ? " mono" : ""}">${body(it.text)}</div>`;
+        return `<div class="rt-text"><div class="rt-text-head"><span class="rt-text-label">${esc(it.label ?? "")}</span>${tagChip(it.tag)}` +
+          `<span class="rt-spacer" style="flex:1"></span><span class="rt-text-meta">${esc(it.meta ?? "")}</span></div>${content}</div>`;
+      }).join("");
+      // long text is folded, never cut: it is all in the page, one click away
+      if (spec.clamp !== false) list.querySelectorAll(".rt-text-body").forEach(b => {
+        b.classList.add("clamped");
+        if (b.scrollHeight <= b.clientHeight + 4) return b.classList.remove("clamped");
+        const more = document.createElement("button");
+        more.className = "rt-more";
+        more.textContent = "show all ↓";
+        more.onclick = () => { const open = b.classList.toggle("clamped"); more.textContent = open ? "show all ↓" : "fold ↑"; };
+        b.after(more);
+      });
+    });
+  };
+
+  /* ============================================================ media
+     Rollout grids. items: [{src, label, meta?, tag?}]; videos loop muted.
+     Double-click is full screen (the board adds that to every embed). */
+  RT.media = function (el, spec) {
+    return browser(el, { perPage: 24, ...spec }, (list, items) => {
+      list.className = "rt-media";
+      list.style.gridTemplateColumns = `repeat(auto-fill, minmax(${spec.minWidth || 180}px, 1fr))`;
+      list.innerHTML = items.map(it => {
+        const video = it.kind === "video" || /^data:video|\.(mp4|webm|mov)(\?|$)/i.test(it.src);
+        const media = video
+          ? `<video src="${esc(it.src)}" muted loop playsinline ${spec.autoplay === false ? "controls" : "autoplay"} preload="metadata"></video>`
+          : `<img src="${esc(it.src)}" alt="${esc(it.label ?? "")}" loading="lazy">`;
+        return `<figure>${media}<figcaption><span>${esc(it.label ?? "")}</span>${tagChip(it.tag)}<span class="meta">${esc(it.meta ?? "")}</span></figcaption></figure>`;
+      }).join("");
+    });
+  };
+})();
+</script>
+<style>
+.rt-sub, .rt-card-sub { display: none; }   /* no grey explanatory sub-text anywhere (Anthony 2026-11-27) */
+html, body { margin: 0; overflow: hidden; background: var(--surface); color: var(--ink); font: 13px/1.45 var(--ui); }
+.rt-page { width: 100%; max-width: none; padding: 12px 10px 14px; box-sizing: border-box; max-height: 100vh; overflow: auto; }   /* fills the frame; the frame spans the entry's content width */
+.rt-seg { flex-wrap: wrap; }   /* long pill rows wrap instead of running off the right edge */
+#pills .rt-seg button, #seg .rt-seg button { white-space: nowrap; }   /* fixed layout width = the log page's content width; the frame height is set by the page, so overflow scrolls inside */
+.rt-grid { grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 12px; }   /* four per row at desktop width */
+.rt-card { min-width: 0; overflow-wrap: anywhere; }
+.rt-legend .rt-key { white-space: normal; max-width: 100%; line-height: 1.25; }
+.rt-grid > .wide { grid-column: span 2; }
+.rt-grid.pick { grid-template-columns: minmax(0, 1fr); }   /* one task picked by its pill: the panel takes the full content width */
+.rt-grid.single { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* one task, no pills: eval and training cards split the full width */
+.rt-grid.three { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }   /* environment sections: ~220 px square panels, four per row (Anthony 2026-10-24) */
+.rt-grid.three .rt-card-title { font-size: 11px; } .rt-grid.three .rt-card-sub { font-size: 10px; line-height: 1.3; }
+.rt-grid.three .rt-legend { display: none; }   /* one shared legend line per section instead */
+.rt-grid.three svg text { font-size: 9.5px; }
+.rt-legend.shared { margin: -4px 0 8px; font-size: 11px; }
+.rt-legend.shared .rt-key i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; margin-right: 5px; vertical-align: 2px; }
+.envblock[hidden] { display: none; }
+.rt-grid.pick > div { grid-column: span 1; }
+.rollgrid.pick { grid-template-columns: minmax(0, 1fr); }   /* its rollout cards sit in one full-width row below */
+.rollgrid.pick .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rt-card-title { font-size: 12.5px; }
+.rt-card-sub { font-size: 11px; }
+.rt-row { display: flex; gap: 14px; align-items: center; margin: 4px 0 10px; }
+.rt-media video { width: 100%; aspect-ratio: 4/3; object-fit: cover; background: #000; border-radius: 6px; }
+.rollgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }   /* two tasks per row */
+.rolllab { font-size: 11.5px; color: var(--ink-2); margin: 2px 0 4px; font-family: var(--mono); }
+/* gallery cards: abc-sim pattern (hover pops the card to <= 1.8x via transform, click opens the viewer) */
+.gallery { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.vid { margin: 0; background: var(--panel); border: 1px solid var(--grid); border-radius: 6px; overflow: hidden; display: grid; position: relative; z-index: 0; }   /* no hover zoom (Anthony 2026-11-28): the Enlarge button opens an in-page window */
+.clips { margin: 4px 0 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; }   /* two tasks per line: six ~165 px cards */
+.cliprow { display: grid; gap: 5px; padding: 4px 0; border-top: 1px solid var(--grid); }   /* one tight row per task: cards fill their half exactly */
+.cliprow:nth-child(-n+2) { border-top: 0; padding-top: 0; }
+.cliprow .vid { margin: 0; border: 0; border-radius: 4px; }
+.cliprow .vid figcaption { padding: 2px 6px 3px; font-size: 10px; } .cliprow .vid .chip { font-size: 9px; padding: 1px 5px; left: 4px; top: 4px; }
+.vid .frame { position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: #000; }
+.vid .frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vid .chip { position: absolute; left: 6px; top: 6px; font: 500 10px var(--mono); letter-spacing: 0.04em; color: #fff; border-radius: 4px; padding: 2px 6px; pointer-events: none; }
+.vid .hint { position: absolute; right: 6px; bottom: 6px; font: 500 10px var(--mono); color: #fff; background: rgba(0, 0, 0, 0.45); border-radius: 4px; padding: 2px 6px; opacity: 0; transition: opacity 0.15s; pointer-events: none; }
+.vid .hint { display: none; }
+.vid figcaption { display: flex; align-items: center; gap: 8px; } .vid figcaption > span:first-child { flex: 1; min-width: 0; }
+.vid-big { font: 11px var(--ui); color: var(--ink-2); background: #fff; border: 1px solid var(--grid); border-radius: 5px; padding: 1px 7px; cursor: pointer; white-space: nowrap; margin-left: auto; } .vid-big:hover { background: var(--panel); }
+.vid figcaption { padding: 5px 8px 6px; font-size: 11.5px; color: var(--ink-2); }
+#lb { position: fixed; inset: 0; z-index: 10; background: rgba(8, 11, 10, 0.92); display: grid; grid-template-rows: auto 1fr auto; padding: 12px 16px; gap: 10px; }
+#lb[hidden] { display: none; }
+#lb .bar { display: flex; gap: 8px; align-items: center; color: #e4ebe8; font-size: 13px; }
+#lb .bar b { font-weight: 600; }
+#lb .bar span { color: #9aa6a1; font-size: 12px; flex: 1; min-width: 0; }
+#lb .stage { min-height: 0; display: grid; place-items: center; }
+#lb .stage video { width: 100%; height: 100%; object-fit: contain; border-radius: 6px; }   /* the clip fills the overlay */
+#lb .nav { display: flex; justify-content: center; gap: 10px; }
+#lb button { font: 12px var(--ui); background: #2a2f2d; color: #e4ebe8; border: 0; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+.roll .rt-media figcaption { font-size: 11.5px; }
+.roll .rt-media figcaption .meta, .roll .rt-media figcaption .rt-tag { display: none; }
+.roll .rt-pager { display: none; }
+i.sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.rt-media figure { margin: 0; }
+.rt-media figcaption { font-size: 11.5px; color: var(--ink-2); margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.rt-media figcaption .meta { overflow-wrap: anywhere; }
+.rt-sub a { color: inherit; }
+ul.rt-list { margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+ul.rt-list li { margin: 3px 0; }
+/* workshop figure style (2026-11-16): Palatino-family type, no gridlines, 1.5 px lines, faint SD band, one boxed legend on top */
+.rt-page { --ui: "TeX Gyre Pagella", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; }
+svg line.grid { display: none; } svg line.axis { stroke: var(--ink-2); }
+svg path[fill-opacity] { fill-opacity: .10; } svg path[stroke-width="2"][fill="none"] { stroke-width: 1.5; }
+.rt-legend.shared { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; margin: 0 auto 10px; padding: 6px 12px; width: max-content; max-width: 100%;
+  border: 1px solid #dddddd; border-radius: 6px; background: rgba(255,255,255,.92); }
+.rt-grid.three svg text { font-size: 10.5px; }
+.rt-grid.three .rt-card-head button { display: none; }   /* the per-card table toggle wraps at 220 px; the appendix holds the tables */
+@media (max-width: 800px) { .rt-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }   /* week pages are narrower: three squares per row */
+.rt-legend.shared .rt-key i.dash { height: 0; border-top: 2px dashed #2c2c28; background: none; }
+</style>
+</head>
+<body data-id="wm-pdd-1125">
+<div class="rt-page">
+  <div class="rt-h">PDD 1125 served</div>
+<style>
+.vid:hover, .cliprow .vid:hover { transform: none !important; box-shadow: none !important; transition: none !important; z-index: auto !important; }
+.vid .frame .hint { display: none !important; } .vid .frame.nofs { cursor: default; } figcaption .rv-fs { margin-left: 8px; font: 11.5px var(--ui); padding: 2px 7px; border: 1px solid var(--grid); border-radius: 5px; background: #fff; cursor: pointer; }
+.rt-page { width: 100%; }
+table.wm { font: 12.5px/1.4 var(--ui); border-collapse: collapse; width: 100%; margin: 8px 0 6px; }
+table.wm th, table.wm td { padding: 4px 8px; border-bottom: 1px solid var(--grid); text-align: left; vertical-align: top; }
+table.wm th { background: var(--panel); font-weight: 600; color: var(--ink-2); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+table.wm td.down { color: #b3261e; font-weight: 600; } .up { color: #0b7a4b; } .down { color: #b3261e; }
+table.wm code { font: 11.5px/1.3 var(--mono, ui-monospace, monospace); background: var(--panel); padding: 1px 5px; border-radius: 4px; white-space: nowrap; display: inline-block; margin: 1px 2px 1px 0; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 6px 0 10px; }
+.pair figure { margin: 0; } .pair img { width: 100%; display: block; border-radius: 6px; background: #000; }
+.pair figcaption { font: 12px/1.4 var(--ui); color: var(--ink-2); padding: 4px 2px; }
+.wmclips { display: grid; gap: 6px; margin: 6px 0 4px; }
+.wmclips .vid .frame { aspect-ratio: auto; } .wmclips .vid .frame video { height: auto; object-fit: contain; }
+.wmclips .vid figcaption { font-size: 11.5px; }
+.wmclips .vid .frame { cursor: pointer; } .wmclips .vid .frame .hint { font-size: 13px; }
+.wmchart { max-width: var(--w, 620px); }  /* chart width follows its categories, not the column (Anthony 2026-11-17) */
+.dstrip { display: flex; gap: 2px; align-items: center; margin: 3px 0; } .dstrip .lab { width: 92px; flex: none; font: 12.5px var(--ui); color: var(--ink-2); }
+.dchip { width: 36px; height: 18px; border-radius: 3px; font: 600 10px/18px var(--ui); color: #fff; text-align: center; flex: none; }
+.dleg { display: flex; flex-wrap: wrap; gap: 12px; font: 12.5px var(--ui); color: var(--ink-2); margin: 2px 0 6px; } .dleg i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+.bank-title { font: 600 14px var(--ui); margin: 10px 0 4px; } .bank .bh { display: flex; flex-wrap: wrap; gap: 4px; }
+.bchip { font: 13px/1.3 var(--ui); padding: 2px 7px; border: 1.5px solid; border-radius: 10px; color: var(--ink); background: var(--paper, #fff); }
+.bank .bf { font: 13px/1.45 var(--ui); color: var(--ink-2); margin-top: 5px; }
+.wmrow { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; } .wmrow > .wmchart { flex: 1 1 280px; }
+.vid .meta { font: 14px/1.35 var(--ui); color: var(--ink); padding: 0 8px 8px; display: grid; gap: 1px; }
+.vid .meta div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vid .meta .k { font: 600 11px/1 var(--ui); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2); margin-right: 5px; }
+ul.rt-list b { color: var(--ink); }
+.tgroup { margin: 16px 0 2px; padding-top: 10px; border-top: 1px solid var(--grid); }
+.tg-head { font: 600 11.5px/1.4 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--accent, #0173B2); margin: 0 0 6px; }
+.tg-head .sub { color: var(--ink-2); font-weight: 500; letter-spacing: .03em; text-transform: none; margin-left: 8px; }
+/* figure style after the real2sim2real log (Anthony 2026-11-21): serif ink, no gridlines, thin lines, hollow markers, boxed legend on top */
+.rt-card svg text { font-family: "TeX Gyre Pagella", "Palatino Linotype", Palatino, Georgia, serif; fill: #2c2c28; }
+.rt-card svg line.grid { display: none; } .rt-card svg line.axis { stroke: #2c2c28; }
+.rt-card svg path[data-s] { stroke-width: 1.5; }
+.rt-legend { justify-content: center; width: max-content; max-width: 100%; flex-wrap: wrap; row-gap: 2px; box-sizing: border-box; margin: 0 auto 8px; padding: 3px 12px; border: 1px solid #ddd; border-radius: 5px;
+  font-family: "TeX Gyre Pagella", "Palatino Linotype", Palatino, Georgia, serif; font-size: 14px; color: #2c2c28; }
+</style>
+<table class="wm"><tr><th></th><th>1107</th><th>PDD 1125</th></tr><tr><td>video model</td><td>LTX-2.5 DiT, 30 Euler steps, two guidance rows</td><td>distilled student of 1120, 4 passes, no guidance</td></tr><tr><td>action expert</td><td>Max's 2B MoT</td><td>Sreyas's own-motion expert, step 99999</td></tr><tr><td>prompt</td><td>adapter encodes it</td><td>server encodes it (request_prompt_only)</td></tr><tr><td>state history</td><td>1 row</td><td>15 rows</td></tr><tr><td>server time</td><td>6–8 s on one A100</td><td class="up">1.8–4.2 s on a shared A100</td></tr><tr><td>first-plan compile</td><td>5–7 min</td><td>~5 min (289 s)</td></tr><tr><td>where</td><td>dgx01 cards 0–2</td><td>dgx13 card 2 · watchdog</td></tr><tr><td>yam_eval card</td><td>LTX</td><td>LTX PDD 1125 (Sreyas)</td></tr></table>
+</div>
+<script>
+// ---- chart sizing rule (Anthony): width from content, never the frame; height 0.6-1.05 of width (0.68 when unset). drawLines sizes its own squares (data-rt-free).
+const CHART_MAX = 520;
+function chartW(kind, spec) {
+  if (kind === "bars") { const g = (spec.groups || []).length, n = Math.max(1, (spec.series || []).length); return Math.min(CHART_MAX, Math.max(260, 84 + g * (14 * n + 18))); }
+  return kind === "scatter" ? 460 : 480;
+}
+// A container of chart cells (rt-grid / chartrow) becomes one centred flex row: panel width from how many share it (1 -> 480, 2 -> 400, 3 -> 310, 4+ -> 240),
+// 20 px gap; a shared legend right above it is capped to the row's width. Laid out once, on the first chart drawn into it.
+function rowFit(node) {
+  const isRow = e => e.classList.contains("rt-grid") || e.classList.contains("chartrow");
+  const stop = e => !e || e === document.body || e.classList.contains("rt-page") || e.dataset.rtFree;
+  let cell = node, par = node.parentElement;
+  while (par && !stop(par) && !isRow(par) && par.children.length === 1) { cell = par; par = par.parentElement; }   // climb out of single-child wrappers to the real row
+  if (stop(par)) return 0;
+  if (!par.dataset.rtRow) {
+    const kids = [...par.children].filter(k => k.tagName === "DIV"), n = kids.length;
+    const W = n === 1 ? 480 : n === 2 ? 400 : n === 3 ? 310 : 240;
+    par.dataset.rtRow = W; par.style.display = "flex"; par.style.flexWrap = "wrap"; par.style.justifyContent = "center"; par.style.gap = "20px"; par.style.gridTemplateColumns = "";
+    kids.forEach(k => { k.style.width = W + "px"; k.style.maxWidth = "100%"; k.style.flex = "0 0 auto"; });
+    const lg = par.previousElementSibling, m = Math.min(n, 4);
+    if (lg && lg.classList.contains("rt-legend")) { lg.style.maxWidth = (m * W + (m - 1) * 20) + "px"; lg.style.marginLeft = lg.style.marginRight = "auto"; }
+  }
+  return +par.dataset.rtRow;
+}
+for (const kind of ["line", "bars", "scatter"]) {
+  const orig = RT[kind];
+  RT[kind] = function (el, spec) {
+    const node = typeof el === "string" ? document.querySelector(el) : el;
+    if (node && !node.dataset.rtFree) {
+      const rw = rowFit(node), w = rw ? (kind === "bars" ? Math.min(chartW(kind, spec), rw) : rw) : chartW(kind, spec);
+      const lo = Math.round(w * 0.6), hi = Math.round(w * 1.05);
+      node.style.maxWidth = w + "px"; if (!rw) node.style.marginLeft = node.style.marginRight = "auto";
+      spec = { ...spec, height: spec.height ? Math.min(hi, Math.max(lo, spec.height)) : Math.round(w * 0.68) };
+    }
+    return orig.call(this, node || el, spec);
+  };
+}
+// ---- card helpers: square learning-curve cards, dashed continuation / dotted head-only via CSS on the kit's data-s index
+function drawLines(gridEl, cards) {
+  gridEl.innerHTML = ""; gridEl.dataset.rtFree = "1";   // the square learning-curve grid keeps its own layout
+  const els = cards.map(spec => { const d = document.createElement("div"); if (spec.series.length > 6) d.classList.add("wide"); gridEl.appendChild(d); return d; });
+  const gw = gridEl.getBoundingClientRect().width || 996;
+  const pick = gridEl.classList.contains('pick'), single = gridEl.classList.contains('single'), three = gridEl.classList.contains('three');
+  const cols = three && gw < 800 ? 3 : 4;
+  const w = Math.min(CHART_MAX, pick ? gw : single ? (gw - 12) / 2 : three ? (gw - (cols - 1) * 10) / cols : (gw - 3 * 12) / 4);   // never depends on the frame height; a picked/single panel is capped like every chart
+  let H = (pick || single) ? Math.round(Math.min(w / 1.6, 640)) : three ? Math.round(w - 8) : Math.max(190, Math.min(320, Math.round(w - 8)));   // 'three' = ~220 px square panels, four per row
+  let wn = w; gridEl.style.display = gridEl.style.flexWrap = gridEl.style.justifyContent = gridEl.style.gap = "";   // reset: a pill switch may redraw with another count
+  if (!pick && !single && cards.length <= 3) {   // 1-3 panels: no lone panel at the left of an empty row; one centred row (squares keep their size, others take the per-count width)
+    if (!three) { wn = [480, 400, 310][cards.length - 1]; H = Math.round(wn * 0.68); }
+    gridEl.style.display = "flex"; gridEl.style.flexWrap = "wrap"; gridEl.style.justifyContent = "center"; gridEl.style.gap = three ? "10px" : "20px";
+    els.forEach(d => { d.style.width = wn + "px"; d.style.maxWidth = "100%"; d.style.flex = "0 0 auto"; });
+    const lg = gridEl.previousElementSibling; if (lg && lg.classList.contains("rt-legend")) { lg.style.maxWidth = (cards.length * wn + (cards.length - 1) * 20) + "px"; lg.style.marginLeft = lg.style.marginRight = "auto"; }
+  }
+  cards.forEach((spec, i) => {
+    const el = els[i]; el.id = el.id || ("c" + Math.random().toString(36).slice(2, 8)); el.dataset.rtFree = "1"; if (pick || single) { el.style.maxWidth = w + "px"; el.style.margin = "0 auto"; }
+    RT.line(el, { ...spec, height: H, series: spec.series.map(s => ({ name: s.name, color: s.color, points: s.points })) });
+    const rules = [];
+    spec.series.forEach((s, k) => {
+      if (s.dash) rules.push(`#${el.id} path[data-s="${k}"]{stroke-dasharray:${s.dash}}`);
+      if (s.dup) rules.push(`#${el.id} .rt-legend .rt-key:nth-child(${k + 1}){display:none}`);
+    });
+    if (rules.length) { const st = document.createElement("style"); st.textContent = rules.join("\n"); el.appendChild(st); }
+  });
+}
+// ---- vault-aware media: inside the report gate the artifact asks the top window for decrypted clips; standalone it uses paths
+const vaultGet = (() => { try { if (window.top !== window && window.top.__vaultGet) return n => window.top.__vaultGet(n); } catch (e) {} return n => Promise.resolve("../" + n); })();
+// ---- height: the page sets a measured height at build time (no flash); the artifact then reports its laid-out height whenever it changes,
+// because the frame is narrower or wider than the measuring width and images / card grids reflow with it. Pops are transforms: no reflow.
+let _ph = 0;
+function postHeight() {   // debounced to the next frame; skipped while hidden (a 0-height post would collapse the frame)
+  if (_ph) return; _ph = requestAnimationFrame(() => { _ph = 0;
+    const el = document.querySelector('.rt-page') || document.body; const h = el.scrollHeight;
+    if (h < 40) return; try { parent.postMessage({ type: 'rt-height', h: h + 2 }, '*'); } catch (e) {} });
+}
+addEventListener('load', postHeight);
+document.addEventListener('toggle', () => setTimeout(postHeight, 30), true);   // per-task folds open / close: re-report the laid-out height
+if (window.ResizeObserver) new ResizeObserver(postHeight).observe(document.querySelector('.rt-page') || document.body);
+
+
+if (window.self !== window.top) { const h = document.querySelector('.rt-h'); if (h) h.style.display = 'none'; }
+</script>
+</body>
+</html>
