@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>test · 20261209-163954-4222</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  body.yam-static { padding: 0.6rem 1rem 2rem; }
+  .yam-static .static-head { display: flex; gap: 0.8rem; align-items: baseline; flex-wrap: wrap; margin: 0.2rem 0 0.8rem; }
+  .yam-static .static-head a { color: var(--subtle); text-decoration: none; } .yam-static .static-head a:hover { text-decoration: underline; }
+  /* the record view renders into the History modal; here the page is the record */
+  .yam-static #hist-modal { position: static; inset: auto; background: none; display: block; z-index: auto; padding: 0; }
+  .yam-static .hist-modal-card { width: 100%; max-width: 92rem; max-height: none; overflow: visible; margin: 0 auto; box-shadow: none; }
+  .yam-static .hist-modal-actions { display: none; }
+</style>
+<script>window.YAM_STATIC_PAGE = true;</script>
+</head>
+<body class="yam-static">
+<div class="static-head"><a href="../">&larr; all rollouts</a><b>test</b><span class="subtle">PDD 1125 · Yukon (YAM) · Dec 09 2026 16:39 · failure</span></div>
+<script src="../assets/ui.js"></script>
+<script src="../assets/trace.js"></script>
+<script src="../assets/eval_plots.js"></script>
+<script src="../assets/app.js"></script>
+<script src="../assets/history.js"></script>
+<script src="../assets/export.js"></script>
+<script>YamStatic.boot("data.json").catch((e) => { document.body.insertAdjacentHTML("beforeend", `<pre>${e.message}</pre>`); });</script>
+</body></html>

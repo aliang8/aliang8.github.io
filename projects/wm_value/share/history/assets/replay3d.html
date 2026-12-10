@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAM · 3D replay</title>
+<style>
+  :root { --bg:#0b0e13; --txt:#e6edf3; --sub:#8595a6; --border:#26313d; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--txt); font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; overflow:hidden; }
+  #app { position:fixed; inset:0; }
+  canvas { display:block; }
+  #status { position:absolute; top:10px; left:10px; font-size:12px; color:var(--sub); }
+  /* the view starts inactive so the page keeps scrolling over it; a click arms orbit + zoom, Esc / "done" disarms */
+  #arm { position:absolute; inset:0; z-index:2; cursor:pointer; background:transparent; }
+  #done, #reset { position:absolute; top:8px; z-index:2; font-size:12px; color:var(--txt); background:rgba(11,14,19,.75); border:1px solid var(--border); border-radius:6px; padding:3px 9px; cursor:pointer; }
+  #done { right:10px; display:none; } #reset { right:62px; }
+  body.active #arm { display:none; } body.active #done { display:block; }
+</style>
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/build/three.module.js",
+    "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app"><div id="arm" title="orbit"></div><button id="done" type="button">done</button><button id="reset" type="button">reset view</button></div>
+<div id="status">loading…</div>
+<script type="module">
+// 3D replay of a recorded episode for the History views (?kind=vibe|rl&id=…&api=…; the old ?sid= is a vibe id). The
+// parent posts {type: "ltx3d:time", t} on every video tick and the arms follow:
+//  - the MEASURED joints of the recording (/api/<kind>/history/<id>/trajectory: robot_data.npz, 14 joints on the video
+//    clock), drawn solid, for any record whose rollout was recorded;
+//  - for a world-action model (ltx) also the COMMANDED trajectory: the chunk each plan answered with (45 rows at 30 Hz
+//    from the plan record's `actions`, held until the next plan as the stop-and-go loop does), drawn as a ghost when the
+//    measured arm is there, solid otherwise. Dots mark where the arm was when each plan was made.
+// Forward kinematics come from static/3d/yam_chain.json (raiden-sim's calibrated yam_default station); meshes are the
+// report's body-frame GLBs. When the record ran an IC with a captured 3D reference (snapshots reference3d.npz), that
+// cloud is placed in the scene, faint. With neither trajectory the page tells the parent (ltx3d:empty) and stops.
+const q = new URLSearchParams(location.search);
+const KIND = q.get('kind') || 'vibe', ID = q.get('id') || q.get('sid'), API = q.get('api') || '/api';
+const STATIC = q.get('static');   // an exported record's data.json (yam_eval.export_history): record, plans and trajectory from one file
+const HZ = 30;
+const status = document.getElementById('status');
+const tell = (type, extra) => { if (window.parent !== window) window.parent.postMessage({type, ...extra}, '*'); };
+const rec_url = `${API}/${KIND}/history/${encodeURIComponent(ID)}`;
+async function getJson(u, optional = false) {
+  const r = await fetch(u);
+  if (!r.ok) { if (optional) return null; throw new Error(`${u}: ${r.status}`); }
+  return r.json();
+}
+
+(async () => {
+  try {
+    const bundle = STATIC ? await getJson(STATIC) : null;
+    const [traj, plans, rec] = bundle ? [bundle.trajectory || null, {entries: bundle.plans || []}, bundle.record || {}]
+      : await Promise.all([getJson(`${rec_url}/trajectory`, true), KIND === 'vibe' ? getJson(`${rec_url}/plans`, true) : null,
+                           getJson(rec_url).catch(() => ({}))]);
+    const segs = commanded(plans ? plans.entries || [] : [], videoT0(rec));
+    if (!traj && !segs.length) { status.textContent = ''; tell('ltx3d:empty'); return; }
+    tell('ltx3d:ready');   // the parent shows the panel; the scene itself may still take a moment (meshes, three.js)
+    try { await build(traj, segs, rec); } catch (err) { throw new Error(`scene: ${err.message || err}`); }
+  } catch (err) {
+    status.textContent = `3D replay unavailable: ${err.message || err} · records via ${STATIC || API}`;
+  }
+})();
+
+// the video clock's origin, as trajectory.video_t0 puts the measured joints on it: the first frame's wall time
+// (video.*.t0) else the record's start (the plans' ts are wall times too; `started` is tens of seconds earlier)
+function videoT0(rec) {
+  const t0s = Object.values(rec.video || {}).map((v) => v && v.t0).filter((t) => typeof t === 'number');
+  return t0s.length ? Math.min(...t0s) : rec.started;
+}
+// the commanded trajectory: plan k's rows run from t_k at HZ, then hold until plan k+1 (stop-and-go)
+function commanded(entries, started) {
+  const E = entries.filter((e) => Array.isArray(e.actions) && e.actions.length && e.ts);
+  const t0 = started || (E[0] && E[0].ts) || 0;
+  return E.map((e) => ({t: e.ts - t0, rows: e.actions, state: e.state || null, held: !!e.held}));
+}
+function qCommanded(S, t) {
+  let k = -1; for (let i = 0; i < S.length; i++) { if (S[i].t <= t) k = i; else break; }
+  if (k < 0) return S[0].state || S[0].rows[0];
+  const rows = S[k].rows, r = Math.max(0, Math.min(rows.length - 1, (t - S[k].t) * HZ)), i = Math.floor(r), f = r - i, j = Math.min(rows.length - 1, i + 1);
+  return rows[i].map((v, c) => v + (rows[j][c] - v) * f);
+}
+// the measured trajectory: linear between samples, clamped at the ends
+function qMeasured(traj, t) {
+  const T = traj.t, Q = traj.q;
+  if (t <= T[0]) return Q[0];
+  if (t >= T[T.length - 1]) return Q[Q.length - 1];
+  let lo = 0, hi = T.length - 1;
+  while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (T[mid] <= t) lo = mid; else hi = mid; }
+  const f = (t - T[lo]) / Math.max(1e-6, T[hi] - T[lo]);
+  return Q[lo].map((v, c) => v + (Q[hi][c] - v) * f);
+}
+
+async function build(traj, segs, rec) {
+  const THREE = await import('three');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+
+  // Chrome caps live WebGL contexts (~16 per page) and refuses one with hardware acceleration off: try, wait for freed
+  // contexts (the parent disposes replaced iframes), try once more, then say so. three 0.160 has no software renderer.
+  const makeRenderer = async () => { const opts = {antialias: true, powerPreference: 'high-performance', failIfMajorPerformanceCaveat: false};
+    try { return new THREE.WebGLRenderer(opts); } catch (e1) { await new Promise((ok) => setTimeout(ok, 300)); }
+    try { return new THREE.WebGLRenderer(opts); } catch (e2) { throw new Error('WebGL unavailable in this browser (hardware acceleration off or too many 3D views open): reload the tab'); } };
+  const renderer = await makeRenderer();
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  document.getElementById('app').appendChild(renderer.domElement);
+  let alive = true;
+  const dispose = () => { if (!alive) return; alive = false; try { controls.dispose(); } catch {} try { renderer.dispose(); renderer.forceContextLoss(); } catch {} if (renderer.domElement.parentNode) renderer.domElement.remove(); };
+  addEventListener('pagehide', dispose); addEventListener('beforeunload', dispose);
+  addEventListener('message', (e) => { if (e.data && e.data.type === 'ltx3d:dispose') dispose(); });
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0b0e13);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x3a4250, 1.4));
+  const sun = new THREE.DirectionalLight(0xffffff, 1.2); sun.position.set(1, 2.5, 2); scene.add(sun);
+  const root = new THREE.Group(); root.rotation.x = -Math.PI / 2; scene.add(root);   // MuJoCo Z-up -> three Y-up
+  const zup = (x, y, z) => new THREE.Vector3(x, z, -y);
+  const camera = new THREE.PerspectiveCamera(45, 16 / 9, 0.05, 20);
+  camera.position.copy(zup(1.4, -1.9, 1.75));
+  const controls = new OrbitControls(camera, renderer.domElement); controls.target.copy(zup(0, -0.25, 0.85)); controls.enablePan = false; controls.update();
+  // Inactive by default: OrbitControls would swallow the wheel and the History modal could not scroll past the view.
+  // Click inside to orbit/zoom ("done" or Esc to leave); while inactive, wheel deltas go to the parent page to scroll.
+  controls.enabled = false;
+  const armEl = document.getElementById('arm'), doneEl = document.getElementById('done');
+  const setActive = (on) => { controls.enabled = on; document.body.classList.toggle('active', on); };
+  armEl.addEventListener('click', () => setActive(true)); doneEl.addEventListener('click', () => setActive(false));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') setActive(false); });
+  addEventListener('message', (e) => { if (e.data && e.data.type === 'ltx3d:deactivate') setActive(false); });
+  addEventListener('wheel', (e) => { if (!controls.enabled) tell('ltx3d:wheel', {dy: e.deltaY}); }, {passive: true});
+  // Default view fitted to the data: target = the arms' workspace centre, camera behind-and-above the robot looking forward
+  // over the arms (the ego view), at the distance that frames the bases and every grasp-point path. Re-fitted on resize
+  // and by "reset view".
+  let fitBox = null;   // THREE.Box3 in the three frame (bases + paths), set once the trajectories are built
+  function fitView() {
+    if (!fitBox) return;
+    const c = fitBox.getCenter(new THREE.Vector3()), sz = fitBox.getSize(new THREE.Vector3());
+    const radius = Math.max(0.35, 0.5 * Math.hypot(sz.x, sz.y, sz.z));
+    const vfov = camera.fov * Math.PI / 180, hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
+    const dist = 1.15 * radius / Math.sin(Math.min(vfov, hfov) / 2);
+    controls.target.copy(c);
+    camera.position.copy(c).add(new THREE.Vector3(0, dist * Math.sin(0.62), dist * Math.cos(0.62)));   // behind = +z, above = +y
+    camera.near = 0.02; camera.far = Math.max(20, dist * 4); camera.updateProjectionMatrix(); controls.update();
+  }
+  // setSize styles the canvas w x h: with pixelRatio 2 the buffer is 2w x 2h and an unstyled canvas showed its top-left quarter
+  function size() { const w = innerWidth || 640, h = innerHeight || 360; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); fitView(); }
+  addEventListener('resize', size); size();
+  document.getElementById('reset').addEventListener('click', fitView);
+
+  // bodies -> Object3D tree: body node (MuJoCo pos/quat in the parent frame) > joint node (hinge rotation or slide
+  // translation about the body's axis) > mesh + child bodies. Joint anchors are all at the body origin in this model.
+  // `ghost` builds a second, translucent copy of the arms (no station) for the commanded trajectory.
+  function buildChain(chain, meshes, ghost = false) {
+    const nodes = {}, joints = [];
+    for (const b of chain.bodies) {
+      if (ghost && b.parent === 'world' && !b.joint && !/\barm$/.test(b.name)) continue;   // the station once is enough
+      const node = new THREE.Group(); node.name = b.name;
+      node.position.set(...b.pos);
+      const [w, x, y, z] = b.quat_wxyz; node.quaternion.set(x, y, z, w);
+      const jn = new THREE.Group(); node.add(jn);
+      if (b.joint) joints.push({...b.joint, node: jn, axis: new THREE.Vector3(...b.joint.axis).normalize()});   // the Vector3 axis must win over the JSON array
+      if (b.mesh && meshes[b.mesh]) {
+        const m = meshes[b.mesh].clone();
+        if (ghost) m.traverse((n) => { if (n.isMesh) { n.material = n.material.clone(); n.material.transparent = true; n.material.opacity = 0.3; n.material.depthWrite = false; } });
+        jn.add(m);
+      }
+      (b.parent === 'world' ? root : nodes[b.parent].children[0]).add(node);
+      nodes[b.name] = node;
+    }
+    return {nodes, joints};
+  }
+  function pose(chain, qv) {   // qv: the 14-D station vector [l1..l6, lgrip, r1..r6, rgrip]
+    for (const j of chain.joints) {
+      const v = qv[j.q] ?? 0;
+      if (j.type === 'hinge') j.node.quaternion.setFromAxisAngle(j.axis, v);
+      else j.node.position.copy(j.axis).multiplyScalar(v * j.scale);   // gripper 0 closed .. 1 open -> slide travel
+    }
+    root.updateMatrixWorld(true);
+  }
+  function graspPoints(chain, meta) {   // world positions (three frame) of the two grasp sites for the current pose
+    const out = {};
+    for (const side of ['left', 'right']) {
+      const link = chain.nodes[`${side}/link_6`], g = meta.grasp_site[`${side}/link_6`] || [0, 0, 0.14465];
+      out[side] = link.children[0].localToWorld(new THREE.Vector3(...g));
+    }
+    return out;
+  }
+  const line = (pts, color, opacity) => new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({color, transparent: true, opacity}));
+
+  const meta = await getJson('3d/yam_chain.json');
+  const loader = new GLTFLoader(); const meshes = {};
+  await Promise.all(meta.bodies.filter((b) => b.mesh).map((b) => new Promise((ok) => loader.load(`3d/${b.mesh}`, (g) => {
+    g.scene.traverse((n) => { if (n.isMesh) { n.material.side = THREE.DoubleSide; n.material.metalness = 0; n.material.roughness = 0.75; } });
+    meshes[b.mesh] = g.scene; ok();
+  }, undefined, () => ok()))));
+  // the measured arm is the solid one; the commanded arm is solid only when there is no measured one (old ltx records)
+  const solid = buildChain(meta, meshes);
+  const ghost = traj && segs.length ? buildChain(meta, meshes, true) : null;
+  const cmdChain = ghost || (traj ? null : solid);
+  fitBox = new THREE.Box3();
+  const grow = (pts) => pts.forEach((p) => fitBox.expandByPoint(p));
+  if (traj) {   // measured grasp-point paths, one polyline per arm
+    const pts = {left: [], right: []};
+    for (const row of traj.q) { pose(solid, row); const g = graspPoints(solid, meta); pts.left.push(g.left); pts.right.push(g.right); }
+    for (const side of ['left', 'right']) { scene.add(line(pts[side], side === 'left' ? 0x4f8cff : 0x3ec47a, 0.75)); grow(pts[side]); }
+  }
+  if (cmdChain) {   // commanded grasp-point paths (light) and the measured joints at each plan (dots)
+    const pts = {left: [], right: []}, dots = {left: [], right: []};
+    for (const s of segs) {
+      for (const row of s.rows) { pose(cmdChain, row); const g = graspPoints(cmdChain, meta); pts.left.push(g.left); pts.right.push(g.right); }
+      if (s.state) { pose(cmdChain, s.state); const g = graspPoints(cmdChain, meta); dots.left.push(g.left); dots.right.push(g.right); }
+    }
+    for (const side of ['left', 'right']) {
+      scene.add(line(pts[side], side === 'left' ? 0x8da2c0 : 0xa8c3a0, 0.8)); grow(pts[side]); grow(dots[side]);
+      scene.add(new THREE.Points(new THREE.BufferGeometry().setFromPoints(dots[side]), new THREE.PointsMaterial({color: 0xe8b23a, size: 0.012})));
+    }
+  }
+  const mounts = (meta.calibration || {}).mounts || {};   // {left: [x, y, z], right: [x, y, z]} in the station frame
+  for (const side of ['left', 'right']) { const m = mounts[side]; if (m) { fitBox.expandByPoint(zup(m[0], m[1], m[2])); fitBox.expandByPoint(zup(m[0], m[1], m[2] + 0.3)); } }
+  fitView();
+  placeReference(rec, solid).catch(() => {});
+
+  // the IC's captured 3D reference (its point cloud, table-framed): back into the left arm's base frame, then the scene
+  async function placeReference(r, chain) {
+    const ic = ((r.launch_body || {}).ic || ''), station = (r.station || {}).id;
+    const [task, name] = ic.split('/');
+    if (!task || !name || !station || STATIC) return;   // an exported page has no station API
+    const ref = await getJson(`${API}/stations/${encodeURIComponent(station)}/snapshots/${encodeURIComponent(task)}/${encodeURIComponent(name)}/reference3d`, true);
+    if (!ref || !ref.cloud || !ref.cloud.points.length) return;
+    const Rz = ref.Rz, off = ref.off, base = chain.nodes['left/arm'];   // p_base = (p + off) @ Rz  (pointcloud.to_table_frame inverted)
+    const pos = new Float32Array(ref.cloud.points.length * 3);
+    ref.cloud.points.forEach((p, i) => {
+      const a = p[0] + off[0], b = p[1] + off[1], c = p[2] + off[2];
+      const v = base.localToWorld(new THREE.Vector3(a * Rz[0][0] + b * Rz[1][0] + c * Rz[2][0], a * Rz[0][1] + b * Rz[1][1] + c * Rz[2][1], a * Rz[0][2] + b * Rz[1][2] + c * Rz[2][2]));
+      pos.set([v.x, v.y, v.z], i * 3);
+    });
+    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const coloured = ref.cloud.rgb && ref.cloud.rgb.length === ref.cloud.points.length;
+    if (coloured) geo.setAttribute('color', new THREE.BufferAttribute(new Float32Array(ref.cloud.rgb.flat()), 3));
+    scene.add(new THREE.Points(geo, new THREE.PointsMaterial({size: 0.004, sizeAttenuation: true, transparent: true, opacity: 0.45, vertexColors: coloured, color: coloured ? 0xffffff : 0x8fa3b8})));
+  }
+
+  let t = 0, lastT = null;
+  addEventListener('message', (e) => { if (e.data && e.data.type === 'ltx3d:time' && typeof e.data.t === 'number') t = e.data.t; });
+  status.textContent = '';
+  function render() {
+    if (t !== lastT) {
+      lastT = t;
+      if (traj) pose(solid, qMeasured(traj, t));
+      if (cmdChain && segs.length) pose(cmdChain, qCommanded(segs, t));
+    }
+    if (!alive) return;
+    controls.update(); renderer.render(scene, camera); requestAnimationFrame(render);
+  }
+  render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,891 @@
+[
+ {
+  "task": "hang_mugs",
+  "sim": "raiden-sim splat-rooms, fast splat room (russet3), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "mug_tree": [
+    -0.00038743248324313886,
+    -0.24521636944494696
+   ],
+   "mug_red": [
+    -0.5196692144228893,
+    -0.192311224300097
+   ],
+   "mug_white": [
+    -0.0021745065113089176,
+    -0.30835198601348934
+   ],
+   "mug_white_2": [
+    0.0,
+    -0.23420000000000007
+   ],
+   "mug_brown": [
+    0.06477929230689386,
+    -0.22769634997992386
+   ]
+  },
+  "stage": 0,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 0,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 108,
+  "ticks": 108,
+  "run_s": 3.0,
+  "s_per_plan": null,
+  "planner_s": null,
+  "policy_s": null,
+  "instruction": "hang the mugs on the mug tree",
+  "motions": "",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/hang_mugs_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/hang_mugs_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 3,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "hang_mugs",
+  "sim": "raiden-sim splat-rooms, fast splat room (russet3), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "mug_tree": [
+    -0.04241629915668589,
+    -0.24279547663728304
+   ],
+   "mug_red": [
+    -0.11917167452728222,
+    -0.23381101776488242
+   ],
+   "mug_white": [
+    -0.03384008751819651,
+    -0.306767788157897
+   ],
+   "mug_white_2": [
+    0.0,
+    -0.23420000000000007
+   ],
+   "mug_brown": [
+    0.24209966993973306,
+    -0.24013915968636515
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 11,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 1197,
+  "ticks": 1197,
+  "run_s": 39.3,
+  "s_per_plan": 0.97,
+  "planner_s": 0.79,
+  "policy_s": 0.18,
+  "instruction": "hang the mugs on the mug tree",
+  "motions": "Now: Pick up the black mug from the table with the right arm. Next: Hang the black mug on the mug tree with the right arm. \u00d711",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/hang_mugs_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/hang_mugs_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.6667,
+  "rubric_done": [
+   "grasp_mug__1",
+   "lift_mug__1"
+  ],
+  "rubric_success": false,
+  "rubric_n": 3,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "teabag",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "teapot": [
+    0.023429178957634682,
+    -0.2618257731550734
+   ],
+   "lid": [
+    -0.2809000182549109,
+    -0.06404001961948226
+   ],
+   "plate": [
+    0.22854053091524829,
+    -0.2766157160517918
+   ],
+   "teabag": [
+    0.23908397669816128,
+    -0.3162525251157605
+   ]
+  },
+  "stage": 4,
+  "success": false,
+  "success_ladder": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 25,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 2663,
+  "ticks": 2663,
+  "run_s": 88.17,
+  "s_per_plan": 1.27,
+  "planner_s": 1.1,
+  "policy_s": 0.17,
+  "instruction": "put the tea bag in the teapot",
+  "motions": "Now: Pick up the tea bag from the blue plate with the right arm. Next: Put the tea bag into the teapot with the right arm. \u00d75 \u00b7 Now: Grasp the tea bag on the blue plate with the right arm. Next: Put the tea bag into the teapot with the right arm. \u00b7 Now: Put the tea bag into the teapot with the right arm. Next: Return both arms to their resting positions. \u00d73 \u00b7 Now: Release the tea bag into the teap",
+  "end": "the trial ended",
+  "video": "/tmp/ltx_rs_opt/teabag_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/teabag_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.4,
+  "rubric_done": [
+   "pick_teabag",
+   "teabag_in_pot"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "teabag",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "teapot": [
+    -0.021639529711679092,
+    -0.13531193419488194
+   ],
+   "lid": [
+    -0.2454000155317666,
+    -0.23433003988600923
+   ],
+   "plate": [
+    0.2744276061020797,
+    -0.22949248831948532
+   ],
+   "teabag": [
+    0.29200158247301705,
+    -0.22849059601189955
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 9,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 2157,
+  "ticks": 2157,
+  "run_s": 70.9,
+  "s_per_plan": 4.76,
+  "planner_s": 4.17,
+  "policy_s": 0.59,
+  "instruction": "put the tea bag in the teapot",
+  "motions": "Now: Pick up the tea bag from the blue plate with the right arm. Next: Put the tea bag into the teapot with the right arm. \u00d74 \u00b7 Now: Put the tea bag into the teapot with the right arm. Next: Return both arms to their resting positions. \u00d74 \u00b7 Now: Return both arms to their resting positions.",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/teabag_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/teabag_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_teabag"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "sweep",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "mat": [
+    -0.032159999999999966,
+    -0.20501999999999992
+   ],
+   "dustpan": [
+    0.1744249596779994,
+    -0.25364823028362443
+   ],
+   "brush": [
+    -0.2685587918706105,
+    -0.2181712047051252
+   ],
+   "bean_1": [
+    -0.018893170745812017,
+    -0.13110775859104803
+   ],
+   "bean_2": [
+    -0.027882347739958867,
+    -0.13180657438715637
+   ],
+   "bean_3": [
+    -0.04027161022593506,
+    -0.13163646539844592
+   ]
+  },
+  "stage": 2,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 35,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 3441,
+  "ticks": 3441,
+  "run_s": 114.1,
+  "s_per_plan": 0.8300000000000001,
+  "planner_s": 0.68,
+  "policy_s": 0.15,
+  "instruction": "sweep the beans into the dustpan",
+  "motions": "Now: Pick up the brush from the table with the left arm. Next: Pick up the dustpan from the table with the right arm. \u00d75 \u00b7 Now: Pick up the dustpan from the table with the right arm. Next: Sweep the beans into the dustpan with the brush in the left arm. \u00d75 \u00b7 Now: Grasp the dustpan handle with the right arm. Next: Sweep the beans into the dustpan with the brush in the left arm. \u00d72 \u00b7 Now: Sweep the ",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/sweep_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/sweep_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_brush"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "sweep",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "mat": [
+    -0.032159999999999966,
+    -0.20501999999999992
+   ],
+   "dustpan": [
+    -0.24737655589722038,
+    -0.09684284463987333
+   ],
+   "brush": [
+    0.18266874636045355,
+    -0.18631468634218096
+   ],
+   "bean_1": [
+    -0.01759171729054321,
+    -0.23827259776716028
+   ],
+   "bean_2": [
+    -0.007668258327721177,
+    -0.2217387289360053
+   ],
+   "bean_3": [
+    -0.022835105991389496,
+    -0.2219115762072661
+   ]
+  },
+  "stage": 2,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 16,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 1713,
+  "ticks": 1713,
+  "run_s": 56.5,
+  "s_per_plan": 0.88,
+  "planner_s": 0.73,
+  "policy_s": 0.15,
+  "instruction": "sweep the beans into the dustpan",
+  "motions": "Now: Pick up the brush from the table with the right arm. Next: Pick up the dustpan from the table with the left arm. \u00d75 \u00b7 Now: Grasp the dustpan handle with the left arm and grasp the brush with the right arm. Next: Sweep the beans into the dustpan with the brush in the right arm while the left arm holds the dustpan. \u00b7 Now: Grasp the brush with the right arm. Next: Sweep the beans into the dustpa",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/sweep_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/sweep_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_brush"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "toast",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "toaster": [
+    -0.012974656870430422,
+    -0.09060713663584445
+   ],
+   "board": [
+    0.34356737388040187,
+    -0.07070739423733424
+   ],
+   "plate": [
+    -0.2666499466507705,
+    -0.1768500345170058
+   ],
+   "bread": [
+    0.3463620777326761,
+    -0.023748528978158674
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 70,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 6921,
+  "ticks": 6921,
+  "run_s": 230.1,
+  "s_per_plan": 0.83,
+  "planner_s": 0.7,
+  "policy_s": 0.13,
+  "instruction": "put the bread in the toaster",
+  "motions": "Now: Pick up the bread from the cutting board with the right arm. Next: Put the bread into the toaster with the right arm. \u00d713 \u00b7 Now: Open the gripper and grasp the slice of bread on the white cutting board with the right arm. Next: Put the bread into the toaster with the right arm. \u00d75 \u00b7 Now: Grasp the edge of the slice of bread on the cutting board with the right arm. Next: Put the bread into the",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/toast_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/toast_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_bread"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "toast",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "toaster": [
+    -0.05705263930942501,
+    -0.09734016180885947
+   ],
+   "board": [
+    0.40909452698603227,
+    -0.1004441897329515
+   ],
+   "plate": [
+    -0.367020035868894,
+    -0.1767999475501608
+   ],
+   "bread": [
+    0.30986708328210794,
+    -0.1230547928141971
+   ]
+  },
+  "stage": 0,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 10,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 1191,
+  "ticks": 1191,
+  "run_s": 39.1,
+  "s_per_plan": 1.2400000000000002,
+  "planner_s": 1.1,
+  "policy_s": 0.14,
+  "instruction": "put the bread in the toaster",
+  "motions": "Now: Pick up the slice of bread from the table with the right arm. Next: Put the slice of bread into the toaster with the right arm. \u00d73 \u00b7 Now: Pick up the slice of bread from the tray with the right arm. Next: Put the slice of bread into the toaster with the right arm. \u00d72 \u00b7 Now: Put the slice of bread into the toaster with the right arm. Next: Return both arms to their resting positions. \u00d74 \u00b7 Now:",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/toast_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/toast_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "spill",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "mat": [
+    -0.03846999999999995,
+    -0.20254999999999995
+   ],
+   "mug": [
+    0.10270971237116533,
+    -0.31544960608963246
+   ],
+   "towel": [
+    0.49948823098142175,
+    -0.1410280200679044
+   ]
+  },
+  "stage": 0,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 0,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 288,
+  "ticks": 288,
+  "run_s": 8.9,
+  "s_per_plan": null,
+  "planner_s": null,
+  "policy_s": null,
+  "instruction": "wipe the spill with the towel",
+  "motions": "",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/spill_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/spill_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "spill",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "mat": [
+    -0.03846999999999995,
+    -0.20254999999999995
+   ],
+   "mug": [
+    0.02547504617984637,
+    -0.10133421537491763
+   ],
+   "towel": [
+    0.48779083400779016,
+    -0.1884283198550928
+   ]
+  },
+  "stage": 1,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 18,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 5505,
+  "ticks": 5505,
+  "run_s": 182.1,
+  "s_per_plan": 7.02,
+  "planner_s": 4.64,
+  "policy_s": 2.38,
+  "instruction": "wipe the spill with the towel",
+  "motions": "Now: Pick up the towel from the table with the right arm. Next: Wipe the spill on the table with the towel using the right arm. \u00d79 \u00b7 Now: Open the right gripper and move the right arm above the towel. Next: Pick up the towel from the table with the right arm. \u00b7 Now: Pick up the towel from the table with the right arm. Next: Wipe the spill on the table with the towel using the right arm. \u00d75 \u00b7 Now: ",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/spill_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/spill_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "coffee",
+  "sim": "raiden-sim splat-rooms, fast splat room (russet3), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "keurig": [
+    0.11142574676824363,
+    -0.1875774641884075
+   ],
+   "pod": [
+    -0.15998989858520637,
+    -0.2995697849965329
+   ],
+   "mug": [
+    0.017097646781638186,
+    -0.37790510703719027
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 38,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 10867,
+  "ticks": 10867,
+  "run_s": 360.93,
+  "s_per_plan": 6.88,
+  "planner_s": 5.29,
+  "policy_s": 1.59,
+  "instruction": "put the coffee pod in the machine",
+  "motions": "Now: Pick up the coffee pod from the table with the left arm. Next: Put the coffee pod into the coffee machine with the left arm. \u00d73 \u00b7 Now: Put the coffee pod into the coffee machine with the left arm. Next: Return both arms to their resting positions. \u00d73 \u00b7 Now: Put the coffee pod into the coffee machine's pod holder with the left arm. Next: Return both arms to their resting positions. \u00b7 Now: Inse",
+  "end": "the trial ended",
+  "video": "/tmp/ltx_rs_opt/coffee_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/coffee_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "coffee",
+  "sim": "raiden-sim splat-rooms, fast splat room (russet3), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "keurig": [
+    0.18962017951438107,
+    -0.1535695531392204
+   ],
+   "pod": [
+    0.028240218475986272,
+    -0.274170093700034
+   ],
+   "mug": [
+    -0.3462120185993284,
+    -0.11843200431395225
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 92,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 10818,
+  "ticks": 10818,
+  "run_s": 360.0,
+  "s_per_plan": 1.39,
+  "planner_s": 1.22,
+  "policy_s": 0.17,
+  "instruction": "put the coffee pod in the machine",
+  "motions": "Now: Pick up the coffee pod from the table with the right arm. Next: Put the coffee pod into the coffee machine with the right arm. \u00d73 \u00b7 Now: Put the coffee pod into the coffee machine with the right arm. Next: Close the lid of the coffee machine with the right arm. \u00d74 \u00b7 Now: Lift the coffee pod up from the table with the right arm. Next: Put the coffee pod into the coffee machine with the right a",
+  "end": "the trial ended",
+  "video": "/tmp/ltx_rs_opt/coffee_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/coffee_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.0,
+  "rubric_done": [],
+  "rubric_success": false,
+  "rubric_n": 6,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "sprinkler",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "body": [
+    0.12017516860676977,
+    -0.2878799295356173
+   ],
+   "riser": [
+    -0.09479298840049073,
+    -0.33991515975459685
+   ],
+   "cap": [
+    -0.029351703456960802,
+    -0.21641008883554258
+   ]
+  },
+  "stage": 4,
+  "success": false,
+  "success_ladder": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 7,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 816,
+  "ticks": 816,
+  "run_s": 26.6,
+  "s_per_plan": 1.18,
+  "planner_s": 1.02,
+  "policy_s": 0.16,
+  "instruction": "put the cap on the sprinkler body",
+  "motions": "Now: Pick up the black cap from the table with the right arm. Next: Put the black cap onto the sprinkler body with the right arm. \u00d74 \u00b7 Now: Grasp the black cap on the table with the right arm. Next: Put the black cap onto the sprinkler body with the right arm. \u00d73",
+  "end": "the trial ended",
+  "video": "/tmp/ltx_rs_opt/sprinkler_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/sprinkler_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.3333,
+  "rubric_done": [
+   "place_cap",
+   "seat_cap"
+  ],
+  "rubric_success": false,
+  "rubric_n": 6,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "sprinkler",
+  "sim": "raiden-sim splat-rooms, fast splat room (taro), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "taro",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "body": [
+    -0.2280892267646713,
+    -0.1976572562551681
+   ],
+   "riser": [
+    0.10602288664266077,
+    -0.20407691229027808
+   ],
+   "cap": [
+    -0.0212228160126276,
+    -0.3127212283863066
+   ]
+  },
+  "stage": 4,
+  "success": false,
+  "success_ladder": true,
+  "renderer": "filament_room",
+  "room": "taro",
+  "asset_version": "0.6.1",
+  "plans": 32,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 3221,
+  "ticks": 3221,
+  "run_s": 106.77,
+  "s_per_plan": 1.06,
+  "planner_s": 0.92,
+  "policy_s": 0.14,
+  "instruction": "put the cap on the sprinkler body",
+  "motions": "Now: Pick up the black cap from the table with the left arm. Next: Put the black cap on the sprinkler body with the left arm. \u00d75 \u00b7 Now: Put the black cap on the sprinkler body with the left arm. Next: Return both arms to their resting positions. \u00d72 \u00b7 Now: Pick up the black cap from the table with the left arm. Next: Put the black cap on the sprinkler body with the left arm. \u00d72 \u00b7 Now: Pick up the b",
+  "end": "the trial ended",
+  "video": "/tmp/ltx_rs_opt/sprinkler_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/sprinkler_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.5,
+  "rubric_done": [
+   "hold_body",
+   "place_cap",
+   "seat_cap"
+  ],
+  "rubric_success": false,
+  "rubric_n": 6,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "rotor",
+  "sim": "raiden-sim splat-rooms, fast splat room (russet3), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 0,
+  "seed": 0,
+  "ic_config": "kde-id-01",
+  "ic_station": "russet",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "wheel": [
+    0.2577633240698021,
+    -0.1495336011733142
+   ],
+   "tool": [
+    -0.3782774965384393,
+    -0.142898934585393
+   ]
+  },
+  "stage": 4,
+  "success": false,
+  "success_ladder": true,
+  "renderer": "filament_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 43,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 4440,
+  "ticks": 4440,
+  "run_s": 147.4,
+  "s_per_plan": 0.9700000000000001,
+  "planner_s": 0.81,
+  "policy_s": 0.16,
+  "instruction": "place the tool on the rotor",
+  "motions": "Now: Pick up the tool from the table with the left arm. Next: Place the tool on the rotor with the left arm. \u00d73 \u00b7 Now: Place the tool on the rotor with the left arm. Next: Return both arms to their resting positions. \u00d75 \u00b7 Now: Place the tool on the brake rotor of the wheel with the left arm. Next: Return both arms to their resting positions. \u00b7 Now: Place the tool on the rotor with the left arm. Ne",
+  "end": "the trial ended",
+  "video": "/tmp/ltx_rs_opt/rotor_opt/kde-id-01/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/rotor_opt/kde-id-01/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_up_tool"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ },
+ {
+  "task": "rotor",
+  "sim": "raiden-sim splat-rooms, fast splat room (russet3), assets 0.6.1, Max's planner harness (Opus 5.5 low \u00b7 flora \u00b7 PDD 1125 \u00b7 N=1)",
+  "episode": 1,
+  "seed": 1,
+  "ic_config": "kde-id-02",
+  "ic_station": "russet",
+  "ic_demo": null,
+  "ic_bank_commit": "4582db6614f2122728d3ebfc0e764ec48ee7b459",
+  "ic_objects": null,
+  "ic_dev_cm": null,
+  "ic_realised": {
+   "wheel": [
+    0.30596446223193313,
+    -0.12818488006838472
+   ],
+   "tool": [
+    -0.3022442714809412,
+    -0.1430761688221383
+   ]
+  },
+  "stage": 3,
+  "success": false,
+  "success_ladder": false,
+  "renderer": "filament_room",
+  "room": "russet3",
+  "asset_version": "0.6.1",
+  "plans": 13,
+  "holds": 0,
+  "rejected": null,
+  "ticks_run": 1413,
+  "ticks": 1413,
+  "run_s": 46.5,
+  "s_per_plan": 1.06,
+  "planner_s": 0.9,
+  "policy_s": 0.16,
+  "instruction": "place the tool on the rotor",
+  "motions": "Now: Pick up the silver tool from the table with the left arm. Next: Place the silver tool on the rotor with the left arm. \u00d77 \u00b7 Now: Place the silver tool on the rotor with the left arm. Next: Return both arms to their resting positions. \u00d76",
+  "end": "the planner ended the episode",
+  "video": "/tmp/ltx_rs_opt/rotor_opt/kde-id-02/rollout.mp4",
+  "ticks_npz": "/tmp/ltx_rs_opt/rotor_opt/kde-id-02/ticks.npz",
+  "rubric_progress": 0.2,
+  "rubric_done": [
+   "pick_up_tool"
+  ],
+  "rubric_success": false,
+  "rubric_n": 5,
+  "verdict_source": "rubric from ticks"
+ }
+]

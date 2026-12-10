@@ -1,0 +1,712 @@
+{
+ "source": "raiden-sim yam_default + yam_pro_finray (TRI-ML/raiden-sim-assets )",
+ "calibration": {
+  "right_base_in_left_base_m": [
+   0.0,
+   -0.61,
+   0.0
+  ],
+  "grasp_point_in_flange_m": [
+   0.0,
+   0.0,
+   0.14465
+  ],
+  "mounts": {
+   "left": [
+    -0.3048,
+    -0.5802,
+    0.755
+   ],
+   "right": [
+    0.3052,
+    -0.5802,
+    0.755
+   ]
+  }
+ },
+ "bodies": [
+  {
+   "name": "station/station",
+   "parent": "world",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "station_station.glb",
+   "joint": null
+  },
+  {
+   "name": "left/arm",
+   "parent": "world",
+   "pos": [
+    -0.3048,
+    -0.5802,
+    0.755001
+   ],
+   "quat_wxyz": [
+    0.707107,
+    0.0,
+    0.0,
+    0.707107
+   ],
+   "mesh": "left_arm.glb",
+   "joint": null
+  },
+  {
+   "name": "left/link_1",
+   "parent": "left/arm",
+   "pos": [
+    0.0,
+    0.0,
+    0.068
+   ],
+   "quat_wxyz": [
+    0.0,
+    -0.707107,
+    0.0,
+    0.707107
+   ],
+   "mesh": "left_link_1.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 0
+   }
+  },
+  {
+   "name": "left/link_2",
+   "parent": "left/link_1",
+   "pos": [
+    -0.0455,
+    -0.0329,
+    -0.02
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "left_link_2.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 1
+   }
+  },
+  {
+   "name": "left/link_3",
+   "parent": "left/link_2",
+   "pos": [
+    0.0,
+    -0.00205,
+    0.264
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "left_link_3.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 2
+   }
+  },
+  {
+   "name": "left/link_4",
+   "parent": "left/link_3",
+   "pos": [
+    -0.06,
+    0.0688,
+    -0.244999
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "left_link_4.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 3
+   }
+  },
+  {
+   "name": "left/link_5",
+   "parent": "left/link_4",
+   "pos": [
+    -0.0403,
+    -0.033851,
+    -0.073999
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "left_link_5.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 4
+   }
+  },
+  {
+   "name": "left/link_6",
+   "parent": "left/link_5",
+   "pos": [
+    0.0405,
+    0.0,
+    -0.0356
+   ],
+   "quat_wxyz": [
+    0.0,
+    0.707107,
+    0.707107,
+    0.0
+   ],
+   "mesh": "left_link_6.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 5
+   }
+  },
+  {
+   "name": "left/link_left_finger",
+   "parent": "left/link_6",
+   "pos": [
+    0.045062,
+    -0.023898,
+    0.05456
+   ],
+   "quat_wxyz": [
+    0.707107,
+    -3e-06,
+    0.707107,
+    0.0
+   ],
+   "mesh": "left_link_left_finger.glb",
+   "joint": {
+    "type": "slide",
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 6,
+    "scale": 0.0475
+   }
+  },
+  {
+   "name": "left/lf_rot",
+   "parent": "left/link_left_finger",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "left/lf_down",
+   "parent": "left/lf_rot",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "left/link_right_finger",
+   "parent": "left/link_6",
+   "pos": [
+    -0.045062,
+    0.023898,
+    0.05456
+   ],
+   "quat_wxyz": [
+    0.500001,
+    -0.499999,
+    -0.499999,
+    0.500001
+   ],
+   "mesh": "left_link_right_finger.glb",
+   "joint": {
+    "type": "slide",
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 6,
+    "scale": -0.0475
+   }
+  },
+  {
+   "name": "left/rf_rot",
+   "parent": "left/link_right_finger",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "left/rf_down",
+   "parent": "left/rf_rot",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "right/arm",
+   "parent": "world",
+   "pos": [
+    0.3052,
+    -0.5802,
+    0.755001
+   ],
+   "quat_wxyz": [
+    0.707107,
+    0.0,
+    0.0,
+    0.707107
+   ],
+   "mesh": "right_arm.glb",
+   "joint": null
+  },
+  {
+   "name": "right/link_1",
+   "parent": "right/arm",
+   "pos": [
+    0.0,
+    0.0,
+    0.068
+   ],
+   "quat_wxyz": [
+    0.0,
+    -0.707107,
+    0.0,
+    0.707107
+   ],
+   "mesh": "right_link_1.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 7
+   }
+  },
+  {
+   "name": "right/link_2",
+   "parent": "right/link_1",
+   "pos": [
+    -0.0455,
+    -0.0329,
+    -0.02
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "right_link_2.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 8
+   }
+  },
+  {
+   "name": "right/link_3",
+   "parent": "right/link_2",
+   "pos": [
+    0.0,
+    -0.00205,
+    0.264
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "right_link_3.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 9
+   }
+  },
+  {
+   "name": "right/link_4",
+   "parent": "right/link_3",
+   "pos": [
+    -0.06,
+    0.0688,
+    -0.244999
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "right_link_4.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 10
+   }
+  },
+  {
+   "name": "right/link_5",
+   "parent": "right/link_4",
+   "pos": [
+    -0.0403,
+    -0.033851,
+    -0.073999
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": "right_link_5.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 11
+   }
+  },
+  {
+   "name": "right/link_6",
+   "parent": "right/link_5",
+   "pos": [
+    0.0405,
+    0.0,
+    -0.0356
+   ],
+   "quat_wxyz": [
+    0.0,
+    0.707107,
+    0.707107,
+    0.0
+   ],
+   "mesh": "right_link_6.glb",
+   "joint": {
+    "type": "hinge",
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 12
+   }
+  },
+  {
+   "name": "right/link_left_finger",
+   "parent": "right/link_6",
+   "pos": [
+    0.045062,
+    -0.023898,
+    0.05456
+   ],
+   "quat_wxyz": [
+    0.707107,
+    -3e-06,
+    0.707107,
+    0.0
+   ],
+   "mesh": "right_link_left_finger.glb",
+   "joint": {
+    "type": "slide",
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 13,
+    "scale": 0.0475
+   }
+  },
+  {
+   "name": "right/lf_rot",
+   "parent": "right/link_left_finger",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "right/lf_down",
+   "parent": "right/lf_rot",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "right/link_right_finger",
+   "parent": "right/link_6",
+   "pos": [
+    -0.045062,
+    0.023898,
+    0.05456
+   ],
+   "quat_wxyz": [
+    0.500001,
+    -0.499999,
+    -0.499999,
+    0.500001
+   ],
+   "mesh": "right_link_right_finger.glb",
+   "joint": {
+    "type": "slide",
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": 13,
+    "scale": -0.0475
+   }
+  },
+  {
+   "name": "right/rf_rot",
+   "parent": "right/link_right_finger",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  },
+  {
+   "name": "right/rf_down",
+   "parent": "right/rf_rot",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mesh": null,
+   "joint": null
+  }
+ ],
+ "grasp_site": {
+  "left/link_6": [
+   4e-05,
+   0.0001,
+   0.14465
+  ],
+  "right/link_6": [
+   4e-05,
+   0.0001,
+   0.14465
+  ]
+ }
+}
