@@ -1,1 +1,0 @@
-# one session id per line: the next sync removes it from the share (tools/publish_history_share.sh)
