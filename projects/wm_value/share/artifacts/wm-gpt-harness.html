@@ -1261,6 +1261,53 @@ if (window.ResizeObserver) new ResizeObserver(postHeight).observe(document.query
 (function(){const el=document.getElementById('gh0'); if(!el) return; const d=document.createElement('div'); el.appendChild(d); RT.bars(d, {"title": "Seconds per stage, median of the afternoon runs", "groups": ["planner", "check", "policy", "request \u2192 chunk", "plan \u2192 plan"], "height": 220, "labels": true, "y": {"label": "seconds", "min": 0, "max": 9}, "series": [{"name": "", "color": "#2a78d6", "values": [2.1, 1.0, 0.7, 5.5, 8.0]}]});d.querySelectorAll('path[data-s="0"]').forEach((p,i)=>p.setAttribute('fill',["#2a78d6", "#eb6834", "#6A3FB5", "#6F6B5D", "#6F6B5D"][i]));const l=d.querySelector('.rt-legend'); if(l) l.remove();})();
 (function(){const el=document.getElementById('gh1'); if(!el) return; const d=document.createElement('div'); el.appendChild(d); RT.bars(d, {"title": "Chunks per run: executed vs rejected", "groups": ["banana 14:09", "utensils 14:25", "towel 17:47", "towel 18:01"], "height": 220, "labels": true, "y": {"label": "chunks", "min": 0}, "series": [{"name": "executed", "color": "#128a5e", "values": [29, 8, 11, 3]}, {"name": "rejected before motion", "color": "#b3261e", "values": [2, 9, 12, 7]}]});})();
 
+document.querySelectorAll('img[data-vault-src]').forEach(i => vaultGet(i.dataset.vaultSrc).then(u => { i.src = u; }));
+
+// Rollout gallery (research-log skill): vault-resolved muted loops; hover zoom 1.3x via transform (no layout change); no viewer.
+
+(function () {   // Enlarge: a button on every clip card opens the clip (and its 3D pane, if any) in a larger in-page window; Esc / backdrop / Close puts it back.
+  // Inside an embedded artifact the window is hosted by the top document (same origin) so it is not clipped by the iframe.
+  let host = document; try { if (window.top !== window && window.top.document) host = window.top.document; } catch (e) {}
+  let win = null, hole = null, node = null, saved = [];
+  const S = { win: 'position:fixed;inset:0;z-index:50;background:rgba(40,38,35,.55);display:grid;place-items:center;padding:24px',
+    panel: 'background:#FAF8F3;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.35);padding:12px 14px 14px;width:min(94vw,1500px);max-height:94vh;display:grid;grid-template-rows:auto 1fr;gap:8px',
+    bar: 'display:flex;align-items:center;gap:10px;font:14px system-ui,sans-serif;color:#3A3934', cap: 'flex:1;min-width:0',
+    btn: 'font:12px system-ui,sans-serif;background:#fff;border:1px solid #D9D4C8;border-radius:6px;padding:3px 10px;cursor:pointer', stage: 'min-height:0;overflow:hidden;display:grid' };
+  function close() { if (node && hole) { saved.forEach(([e, css]) => { e.style.cssText = css; }); saved = []; document.adoptNode(node); hole.replaceWith(node); const v = node.querySelector('video'); if (v) v.play().catch(() => {}); } node = hole = null; if (win) win.hidden = true; }
+  function open(card) {
+    if (!win) { win = host.createElement('div'); win.id = 'vwin'; win.style.cssText = S.win;
+      win.innerHTML = `<div style="${S.panel}"><div style="${S.bar}"><span style="${S.cap}"></span><button type="button" style="${S.btn}">Close ✕</button></div><div class="stage" style="${S.stage}"></div></div>`;
+      host.body.appendChild(win); win.addEventListener('click', e => { if (e.target === win) close(); }); win.querySelector('button').addEventListener('click', close);
+      host.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }); document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }); }
+    close();
+    node = card.querySelector('.rv-sbs') || card.querySelector('.frame'); if (!node) return;
+    const cap = card.querySelector('.rv-instr, figcaption > span:first-child, figcaption'); win.querySelector('span').textContent = cap ? cap.textContent.replace(/⤢.*$/, '').trim() : '';
+    hole = document.createElement('div'); hole.style.cssText = 'aspect-ratio:' + (node.style.aspectRatio || '16/9'); node.replaceWith(hole);
+    const stage = win.querySelector('.stage'); stage.replaceChildren(host.adoptNode(node));
+    // the host page may lack the card's stylesheet: restate the layout inline (saved and restored on close)
+    saved = [[node, node.style.cssText], ...[...node.querySelectorAll('video, .rv3d, .rv3d canvas, .frame')].map(e => [e, e.style.cssText])];
+    const three = node.querySelector('.rv3d'); const H = 'calc(94vh - 80px)';
+    if (node.classList.contains('rv-sbs')) node.style.cssText += ';display:grid;grid-template-columns:' + (three ? '1fr 1fr' : '1fr') + ';gap:6px;align-items:stretch;max-height:' + H;
+    node.querySelectorAll('.frame').forEach(f => f.style.cssText += ';position:relative;overflow:hidden;background:#000;border-radius:8px;max-height:' + H);
+    node.querySelectorAll('video').forEach(v => { v.style.cssText += ';display:block;width:100%;height:auto;max-height:' + H + ';object-fit:contain'; v.play().catch(() => {}); });
+    if (three) { three.style.cssText += ';position:relative;aspect-ratio:640/360;overflow:hidden;border-radius:8px;background:#FAF8F3;border:1px solid #E6E2D8;max-height:' + H; three.querySelectorAll('canvas').forEach(c => c.style.cssText += ';display:block;width:100%;height:100%'); }
+    win.hidden = false;
+  }
+  function label() { document.querySelectorAll('.vid').forEach(card => {
+    let b = card.querySelector('.rv-fs, .vid-big');
+    if (!b) { let fc = card.querySelector('figcaption'); if (!fc) { fc = document.createElement('figcaption'); card.appendChild(fc); }
+      if (!fc.querySelector('span')) { const sp = document.createElement('span'); sp.innerHTML = fc.innerHTML; fc.replaceChildren(sp); }
+      b = document.createElement('button'); b.type = 'button'; b.className = 'vid-big'; fc.appendChild(b); }
+    b.textContent = '⤢ Enlarge'; }); }
+  label(); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', label);
+  document.addEventListener('click', e => { const b = e.target.closest('.rv-fs, .vid-big'); if (!b) return; const card = b.closest('.vid'); if (card) { e.stopPropagation(); open(card); } });   // delegated: works for cards added later
+})();
+
+(function () { const q = [...document.querySelectorAll('video[data-vault-src]')].filter(v => !v.closest('.rv-ep[hidden]')); let n = 0;
+  function next() { while (n < 3 && q.length) { const v = q.shift(); n++;
+    vaultGet(v.dataset.vaultSrc).then(u => { v.src = u; v.play().catch(() => {}); }).catch(() => {}).finally(() => { n--; next(); }); } }
+  next(); })();
+
 if (window.self !== window.top) { const h = document.querySelector('.rt-h'); if (h) h.style.display = 'none'; }
 </script>
 </body>
