@@ -1,19 +1,19 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{max-width:1140px;padding:0 4%;margin:auto;font:16px/1.5 system-ui,sans-serif;color:#13253b}
+body{max-width:1190px;padding:0 4%;margin:auto;font:16px/1.5 system-ui,sans-serif;color:#142338;font-family:Manrope,system-ui,sans-serif}
 header,header strong,.row,figcaption,.field{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header{height:88px;border-bottom:1px solid #dee5ec}
-header strong{letter-spacing:-.04em;font-size:18px}
+header{height:78px;border-bottom:1px solid #dee5ec}
+header strong{letter-spacing:-.04em;font-size:18px;font-weight:800}
 header span,figcaption,label,#plot{color:#526479;font-size:14px}
-.hero{display:grid;grid-template-columns:1fr 1.16fr;gap:6%;align-items:center;margin:clamp(45px,12vh,140px) 0}
-.hero:has(#gate[hidden]){margin:44px 0}
-small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:750}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7%;align-items:center;margin:clamp(45px,12vh,140px) 0}
+.hero:has(#gate[hidden]){margin:clamp(48px,10vh,104px) 0}
+small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
 small,h1 span,button{color:#2258db}
 h1,h2{letter-spacing:-.055em;line-height:1.08;margin:14px 0}
-h1{font-size:clamp(36px,4.6vw,60px)}
+h1{font-size:clamp(40px,5vw,66px);font-weight:800;letter-spacing:-.064em;outline:none}
 h2{font-size:28px}
 p{font-size:20px;line-height:1.45;max-width:34ch;color:#41556c;text-wrap:pretty}
-#count{font-size:14px;color:#067969}
+#count{font-size:14px;color:#067969;margin-right:auto}
 form{margin-top:44px;max-width:375px}
 label{font-weight:600}
 .field{margin-top:8px;gap:8px}
@@ -24,15 +24,25 @@ button:hover{text-decoration:underline}
 #submit{background:#2258db;color:white;padding:0 20px;align-self:stretch;white-space:nowrap}
 #submit:hover{background:#163eab;text-decoration:none}
 #error{min-height:24px;margin-top:6px;color:#a32c19;font-size:14px}
-figure{margin:0;background:#f1f5f8;border-radius:18px;overflow:hidden}
-canvas{display:block;width:100%;height:350px;touch-action:none;outline-offset:-4px}
+figure{margin:0;background:#f1f5f8;border-radius:16px;overflow:hidden}
+canvas{display:block;width:100%;height:clamp(290px,29vw,395px);touch-action:none;outline-offset:-4px}
 figcaption{padding:0 20px 9px;font-size:13px}
 #report{border-top:1px solid #dee5ec;padding:18px 0 64px}
 .row{margin-bottom:14px}
-#heading.sample{color:#995100}
+@font-face{font-family:Manrope;src:url(Manrope.ttf) format('truetype');font-weight:200 800;font-display:swap}
+header span,#lock{font-weight:650}
+#question{font-size:clamp(20px,2vw,26px);line-height:1.38;color:#263c56;letter-spacing:-.032em;font-weight:600;margin:18px 0 30px}
+dl{margin:0;display:grid;grid-template-columns:64px 1fr;font-size:16px;line-height:1.6}
+dt,dd{margin:0;border-top:1px solid #dfe5ed;padding:15px 0}
+dt{font-weight:800}
+dt:last-of-type{color:#146858}
+dd{color:#465972;text-wrap:pretty}
+#key{font-family:system-ui,sans-serif}
+:focus-visible:not(h1){outline:3px solid #628bfa;outline-offset:2px}
 @media(max-width:740px){
-body{padding:0 6%}header{height:70px}header span{font-size:12px}
-.hero,.hero:has(#gate[hidden]){grid-template-columns:100%;margin:36px 0;gap:20px}
-form{margin-top:26px}h1{font-size:42px}canvas{height:260px}figcaption{padding:0 14px 6px}
-h2{font-size:23px}.row button{max-width:120px}p{font-size:18px}
+.hero,.hero:has(#gate[hidden]){grid-template-columns:100%;margin:32px 0;gap:16px}
+header{height:66px}header strong{font-size:16px}header span,#lock{font-size:12px}
+dl{grid-template-columns:50px 1fr;font-size:15px}dt,dd{padding:12px 0}
+canvas{height:235px}#question{margin:14px 0 22px}
+.row{flex-wrap:wrap}
 }

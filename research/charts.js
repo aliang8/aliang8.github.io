@@ -27,7 +27,7 @@
     svg.setAttribute('width', '100%');
     svg.setAttribute('height', '164');
     svg.setAttribute('aria-hidden', 'true');
-    svg.style.cssText = 'display:block;font:12px system-ui,sans-serif;fill:#536477';
+    svg.style.cssText = 'display:block;font:12px Manrope,system-ui,sans-serif;fill:#536477';
     host.append(svg);
     function mark(tag, attrs, text = '', parent = svg) {
       const el = document.createElementNS(svg.namespaceURI, tag);

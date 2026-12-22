@@ -23,24 +23,18 @@ async function unlock(password, files) {
   }
 }
 
-function show({name, question, rows}) {
+function show({name, question, plan, next, rows}) {
   el('gate').hidden = el('brand').hidden = true;
   el('project').hidden = el('report').hidden = el('lock').hidden = false;
   el('name').textContent = name;
   el('name').focus({preventScroll:true});
   el('question').textContent = question;
+  el('plan').textContent = plan || '';
+  el('next').textContent = next || '';
+  document.querySelector('dl').hidden = !plan;
+  el('report').hidden = !rows.length;
   el('count').textContent = rows.length + ' verified ' + (rows.length === 1 ? 'run' : 'runs');
-  function render(sample) {
-    el('heading').textContent = sample ? 'Sample data' : 'Results';
-    el('heading').classList.toggle('sample', sample);
-    el('preview').textContent = sample ? 'Back to results' : 'Preview sample charts';
-    el('preview').onclick = () => render(!sample);
-    const examples = [52,60,58,69,73,78].map((success_pct,i) =>
-      ({success_pct, latency_ms:[42,39,40,35,34,31][i]}));
-    if (sample || rows.length) plotMetrics(el('plot'), sample ? examples : rows);
-    else el('plot').textContent = 'Awaiting the first verified result.';
-  }
-  render(false);
+  if (rows.length) plotMetrics(el('plot'), rows);
 }
 
 document.querySelector('form').onsubmit = async event => {
@@ -49,12 +43,22 @@ document.querySelector('form').onsubmit = async event => {
   el('submit').disabled = true;
   el('error').textContent = '';
   const password = el('key').value;
-  el('key').value = '';
   try {
     const res = await fetch('data.json', {cache:'no-store'});
     if (!res.ok) throw Error();
     const data = await unlock(password, await res.json());
-    if (data) show(data);
+    if (data) {
+      el('account').value = data.name;
+      if (window.PasswordCredential && navigator.credentials?.store) {
+        try {
+          const login = new PasswordCredential({id:data.name, password});
+          navigator.credentials.store(login).catch(() => {});
+        } catch {
+          // Native autofill remains available when browser policy blocks storage.
+        }
+      }
+      show(data);
+    }
     else {
       el('error').textContent = 'Incorrect project password.';
       el('key').focus();
@@ -62,6 +66,7 @@ document.querySelector('form').onsubmit = async event => {
   } catch {
     el('error').textContent = 'Report unavailable. Reload and try again.';
   } finally {
+    el('key').value = '';
     el('submit').disabled = false;
   }
 };

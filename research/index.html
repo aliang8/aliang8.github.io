@@ -6,28 +6,28 @@
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Robotics research · Anthony Liang</title>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2">
 <script defer src="robot.js"></script>
-<script defer src="charts.js"></script>
-<script defer src="app.js"></script>
+<script defer src="charts.js?v=2"></script>
+<script defer src="app.js?v=2"></script>
 </head>
 <body>
-<header><strong><svg width="29" height="29" viewBox="0 0 30 30" aria-hidden="true"><path fill="#2258db" d="M0 26 12 4h6L6 26zm10 0L20 8l10 18h-7l-3-6-3 6z"/></svg>Anthony Liang</strong><button hidden id="lock">Lock report</button><span id="brand">Research / Robotics</span></header>
+<header><strong><svg width="29" height="29" viewBox="0 0 30 30" aria-hidden="true"><path fill="#2258db" d="M0 26 12 4h6L6 26zm10 0L20 8l10 18h-7l-3-6-3 6z"/></svg>Anthony Liang</strong><button hidden id="lock">Switch project</button><span id="brand">Research notebook</span></header>
 <main>
 <section class="hero">
 <div id="gate">
-<small>Research notebook</small>
+<small>Robotics research</small>
 <h1>Robot learning<span>.</span></h1>
-<form><label for="key">Project password</label><div class="field"><input type="password" required id="key" autocomplete="off"><button id="submit">Open <span aria-hidden="true">↗</span></button></div><div role="alert" id="error"></div></form>
+<form method="post" autocomplete="on"><input id="account" type="hidden" name="username" autocomplete="username"><label for="key">Project password</label><div class="field"><input type="password" required id="key" name="password" autocomplete="current-password"><button id="submit">Open <span aria-hidden="true">↗</span></button></div><div role="alert" id="error"></div></form>
 </div>
-<div id="project" hidden><small>Research question</small><h1 id="name" tabindex="-1"></h1><p id="question"></p><strong id="count"></strong></div>
+<div id="project" hidden><small>Project overview</small><h1 id="name" tabindex="-1"></h1><p id="question"></p><dl><dt>Plan</dt><dd id="plan"></dd><dt>Next</dt><dd id="next"></dd></dl></div>
 <figure>
 <canvas tabindex="0" aria-label="Illustrative 3D robot arm. Drag or use arrow keys to rotate. Home resets the view."></canvas>
-<figcaption>3D illustration · Drag to rotate <button id="reset">Reset view</button></figcaption>
+<figcaption>Drag to rotate <button id="reset">Reset view</button></figcaption>
 </figure>
 </section>
 <section hidden id="report">
-<div class="row"><h2 id="heading">Results</h2><button id="preview">Preview sample charts</button></div>
+<div class="row"><h2 id="heading">Results</h2><strong id="count"></strong></div>
 <div id="plot"></div>
 </section>
 </main>
