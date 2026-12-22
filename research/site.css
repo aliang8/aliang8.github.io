@@ -46,3 +46,38 @@ dl{grid-template-columns:50px 1fr;font-size:15px}dt,dd{padding:12px 0}
 canvas{height:235px}#question{margin:14px 0 22px}
 .row{flex-wrap:wrap}
 }
+
+/* A short project brief and one primary comparison above the evidence. */
+.study header{height:62px}
+.study .hero:has(#gate[hidden]){grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:6%;margin:26px 0 18px}
+.study #name{font-size:clamp(34px,4vw,48px);margin:6px 0}
+.study #question{font-size:19px;margin:10px 0 16px;max-width:52ch}
+.study #project dl{font-size:15px;line-height:1.45}
+.study #project dt,.study #project dd{padding:9px 0}
+.study canvas{height:230px}
+.study figcaption{font-size:12px}
+#notebook{margin-bottom:60px}
+#notebook .bsp{font-family:inherit}
+#notebook .bsp section{margin:0;padding:18px 0 0}
+#notebook .bsp .tiles{margin:12px 0 20px;gap:12px}
+#notebook .bsp .tiles>div{padding:14px;font-size:13px;line-height:1.4}
+#notebook .bsp .tiles b{font-size:25px;letter-spacing:-.04em}
+#notebook .bsp h3{margin:20px 0 4px;font-size:18px;letter-spacing:-.025em}
+#notebook .bsp p{font-size:15px;line-height:1.55;max-width:82ch}
+#notebook .bsp details.fold{margin:0;border:0;border-top:1px solid #dce4ec;padding:0;background:none;border-radius:0}
+#notebook .fold>summary{display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;color:#20354b;font-size:16px;font-weight:700;letter-spacing:-.018em;list-style:none;padding:15px 4px}
+#notebook .fold>summary::-webkit-details-marker{display:none}
+#notebook .fold>summary::after{content:"+";color:#2258db;font-size:20px;font-weight:500}
+#notebook .fold[open]>summary::after{content:"−"}
+#notebook .fold[open]>summary,#notebook .fold>summary:hover{color:#2258db}
+#notebook .bsp .fold>section{padding:0 0 20px;border:none;margin:0}
+#notebook .bsp details.fold[open]{padding-bottom:16px}
+@media(max-width:740px){
+ .study .hero:has(#gate[hidden]){grid-template-columns:100%;margin:20px 0 12px}
+ .study .hero>figure{display:none}
+ .study #question{font-size:17px}
+ #notebook .bsp .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #notebook .bsp .tiles>div{padding:10px;font-size:12px;overflow-wrap:anywhere}
+ #notebook .bsp .tiles b{font-size:21px}
+ #notebook .bsp p{font-size:14px}
+}

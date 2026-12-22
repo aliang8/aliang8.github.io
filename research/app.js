@@ -33,7 +33,11 @@ function show({name, question, plan, next, rows, page}) {
   el('next').textContent = next || '';
   document.querySelector('dl').hidden = !plan;
   el('notebook').hidden = !page;
-  if (page) el('notebook').innerHTML = page;
+  if (page) {
+    el('notebook').innerHTML = page;
+    compactNotebook(el('notebook'));
+    document.body.classList.add('study');
+  }
   el('report').hidden = !rows.length;
   el('count').textContent = rows.length + ' verified ' + (rows.length === 1 ? 'run' : 'runs');
   if (rows.length) plotMetrics(el('plot'), rows);
@@ -72,3 +76,49 @@ document.querySelector('form').onsubmit = async event => {
     el('submit').disabled = false;
   }
 };
+
+// Keep each figure with its caption, legend and evidence when it moves.
+function fold(label, nodes) {
+  const details = document.createElement('details');
+  details.className = 'fold';
+  const summary = document.createElement('summary');
+  summary.textContent = label;
+  nodes[0].before(details);
+  details.append(summary, ...nodes);
+  return details;
+}
+
+function compactNotebook(container) {
+  const sections = [...container.querySelectorAll(':scope > .bsp > section')];
+  const results = sections.find(s => s.querySelector(':scope > .tiles') && s.querySelector('figure'));
+  if (!results) return;
+  const overview = sections.find(s => s.querySelector(':scope > h1'));
+  if (overview) {
+    const method = fold('Study design and protocol', [overview]);
+    overview.querySelectorAll(':scope > small, :scope > h1').forEach(node => node.hidden = true);
+    results.after(method);
+  }
+  const headings = [...results.querySelectorAll(':scope > h3')];
+  for (const heading of headings.slice(1).reverse()) {
+    const nodes = [heading];
+    let next = heading.nextSibling;
+    while (next && !next.matches?.('h3, details.fold')) {
+      nodes.push(next);
+      next = next.nextSibling;
+    }
+    fold(heading.textContent, nodes);
+    heading.hidden = true;
+  }
+  const title = results.querySelector(':scope > h2');
+  if (title) title.hidden = true;
+  for (const section of sections) {
+    if (section === overview || section === results) continue;
+    const heading = section.querySelector(':scope > h2');
+    if (!heading) continue;
+    const label = section.classList.contains('log') ? 'Experiment notes' : heading.textContent;
+    fold(label, [section]);
+    heading.hidden = true;
+    const category = section.querySelector(':scope > small');
+    if (category) category.hidden = true;
+  }
+}
