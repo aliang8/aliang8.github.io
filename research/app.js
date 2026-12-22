@@ -36,6 +36,8 @@ function show({name, question, plan, next, rows, page}) {
   if (page) {
     el('notebook').innerHTML = page;
     compactNotebook(el('notebook'));
+    const appendix = el('notebook').querySelector(':scope > .bsp');
+    if (appendix) fold('Figures and experiment notes', [appendix]);
     document.body.classList.add('study');
   }
   el('report').hidden = !rows.length;
