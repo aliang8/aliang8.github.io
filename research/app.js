@@ -23,7 +23,7 @@ async function unlock(password, files) {
   }
 }
 
-function show({name, question, plan, next, rows, page}) {
+function show({name, question, plan, next, rows, page, notebook}) {
   el('gate').hidden = el('brand').hidden = true;
   el('project').hidden = el('report').hidden = el('lock').hidden = false;
   el('name').textContent = name;
@@ -43,6 +43,7 @@ function show({name, question, plan, next, rows, page}) {
     const appendix = el('notebook').querySelector(':scope > .bsp');
     if (!result && appendix) fold('Figures and experiment notes', [appendix]);
     document.body.classList.add('study');
+    if (result && notebook) renderNotebook(result, notebook);
   }
   el('report').hidden = !rows.length;
   el('count').textContent = rows.length + ' verified ' + (rows.length === 1 ? 'run' : 'runs');

@@ -164,3 +164,55 @@ min-width:0;padding:14px 0;border-bottom:1px solid #dfe5ea;font-variant-numeric:
 .study:has(.outcome) #name{margin:0 0 3px}
 .study:has(.outcome) #project :is(dl,p){display:none}
 .study:has(.outcome) #notebook>.fold{margin-top:24px}
+body.journal{max-width:1040px}
+.journal .hero:has(#gate[hidden]){margin:22px 0 12px}
+.journal #project{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.journal #name{font-size:24px;margin:0}
+.journal #project :is(dl,p),.journal .hero>figure{display:none}
+.journal .context,.journal footer,.sheet small{font-size:14px;color:#52687b;letter-spacing:0;text-transform:none;font-weight:500}
+.journal nav{display:flex;gap:26px;border-bottom:1px solid #dde5ea;margin-bottom:24px}
+.journal nav button{font-size:15px;border-radius:0;color:#57697c;padding:10px 0}
+.journal nav [aria-current]{color:#00765f;border-bottom:2px solid}
+.sheet{color:#182d39;font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.sheet h2,.sheet .conclusion{font-size:clamp(23px,3vw,30px);line-height:1.25;letter-spacing:-.035em;font-weight:730;margin:0 0 8px;color:inherit}
+.sheet h3{font-size:16px;letter-spacing:-.01em;margin:18px 0 8px}
+.sheet p{font-size:16px;max-width:78ch;margin:4px 0 18px}
+.sheet .pair{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:34px;margin:10px 0 20px}
+.sheet .pair>div:only-child{grid-column:1/-1;max-width:610px}
+.sheet figure{margin:0;background:none;border-radius:0}
+.sheet video{display:block;width:100%;border-radius:9px;background:#122532}
+.sheet figcaption{display:block;padding:8px 0;font-size:14px}
+.sheet .scale{margin:22px 52px 6px 34%;display:flex;justify-content:space-between;color:#607586;font-size:12px}
+.sheet .measure{display:grid;grid-template-columns:34% 1fr 52px;align-items:center;color:inherit;width:100%;text-align:left;padding:17px 0;font-size:14px;font-weight:550}
+.sheet .measure:hover{background:#f3f8f9;text-decoration:none}
+.sheet .measure strong{text-align:right;font-variant-numeric:tabular-nums}
+.sheet .meter{display:block;height:5px;background:linear-gradient(90deg,currentColor var(--rate),#eaf0f3 var(--rate));color:#087d68;position:relative}
+.sheet .measure:first-of-type .meter{color:#8095a9}
+.sheet .meter:after{content:"";position:absolute;top:-4px;left:var(--rate);transform:translateX(-50%);background:currentColor;width:13px;height:13px;border-radius:50%}
+.sheet .jump{color:#08745e}
+.sheet details{border-top:1px solid #dce4ea}
+.sheet summary{cursor:pointer;font-weight:600;padding:14px 26px 14px 0;list-style:none;position:relative}
+.sheet summary::-webkit-details-marker{display:none}
+.sheet summary:after{content:"+";position:absolute;right:4px;top:14px;color:#08745e}
+.sheet details[open]>summary:after{content:"−"}
+.sheet small{display:block;margin-bottom:4px}
+.sheet .setup>div{margin:12px 0}
+.sheet .setup strong{display:block}
+.sheet table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0}
+.sheet :is(td,th){text-align:right;padding:9px 4px;border-bottom:1px solid #e1e8ec}
+.sheet tr>:first-child{text-align:left}
+.sheet th{color:#52687b;font-weight:600}
+.sheet td button{padding:0}
+.journal footer{padding:18px 0;border-top:1px solid #dce4ea}
+@media(max-width:740px){
+.journal nav{gap:0;justify-content:space-between}
+.journal nav button,.sheet table{font-size:14px}
+.journal #project{gap:4px 12px}
+.sheet .pair{display:block}
+.sheet .measure{padding:10px 0}
+.sheet .scale{margin-top:10px}
+.sheet .pair h3{margin-top:14px}
+}
+
+.sheet .training{font-size:14px;color:#53677b;margin:6px 0 10px}
+.sheet .meter{background:linear-gradient(90deg,currentColor 0 var(--rate),#eaf0f3 var(--rate) 100%)}
