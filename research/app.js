@@ -23,7 +23,7 @@ async function unlock(password, files) {
   }
 }
 
-function show({name, question, plan, next, rows}) {
+function show({name, question, plan, next, rows, page}) {
   el('gate').hidden = el('brand').hidden = true;
   el('project').hidden = el('report').hidden = el('lock').hidden = false;
   el('name').textContent = name;
@@ -32,6 +32,8 @@ function show({name, question, plan, next, rows}) {
   el('plan').textContent = plan || '';
   el('next').textContent = next || '';
   document.querySelector('dl').hidden = !plan;
+  el('notebook').hidden = !page;
+  if (page) el('notebook').innerHTML = page;
   el('report').hidden = !rows.length;
   el('count').textContent = rows.length + ' verified ' + (rows.length === 1 ? 'run' : 'runs');
   if (rows.length) plotMetrics(el('plot'), rows);
