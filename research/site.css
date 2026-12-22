@@ -216,3 +216,20 @@ body.journal{max-width:1040px}
 
 .sheet .training{font-size:14px;color:#53677b;margin:6px 0 10px}
 .sheet .meter{background:linear-gradient(90deg,currentColor 0 var(--rate),#eaf0f3 var(--rate) 100%)}
+.journal #project .timestamp{display:block;margin-left:auto;font-size:12px;letter-spacing:0;text-transform:none;font-weight:500;color:#586e80}
+.journal .hero:has(#gate[hidden]){margin-bottom:18px}
+.journal nav[hidden]+.sheet{border-top:1px solid #dce4ea;padding-top:24px}
+.sheet .inventory{height:18px;display:flex;gap:3px;border-radius:5px;overflow:hidden;max-width:680px}
+.sheet .inventory div{background:#087d68}
+.sheet .inventory div+div{background:#8399ae}
+.sheet .legend{display:flex;justify-content:space-between;max-width:680px;margin:10px 0 16px;font-size:14px;font-weight:650}
+.sheet .legend span:first-child{color:#08745e}
+.sheet div.measure:hover{background:none}
+.sheet .measure small{font-size:13px;margin:2px 0 0}
+.sheet .training{margin:8px 0 12px}
+@media(max-width:740px){.journal #project .timestamp{margin-left:0;width:100%}}
+.sheet .frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.sheet .frames button{display:block;background:none;color:#52687b;padding:0;font:inherit;font-size:12px}
+.sheet .frames canvas{display:block;width:100%;height:auto;border-radius:5px;margin-bottom:4px;cursor:pointer}
+.sheet .frames button:hover canvas{outline:2px solid #00765f}
+.sheet .chart .measure:first-of-type .meter{--ink:#8197ac}

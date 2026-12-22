@@ -22,7 +22,7 @@ function renderNotebook(result, data) {
   const archive = root.querySelector(':scope > details.fold');
   const date = result.querySelector('.report-date');
   const setup = result.querySelector('.setup');
-  const notes = result.querySelector('.updates');
+  const evaluation = setup?.lastElementChild?.lastChild?.textContent;
   const title = result.querySelector('.conclusion');
   const limit = result.querySelector('.limit');
   const buttons = tabs.map((label, i) => {
@@ -70,28 +70,38 @@ function renderNotebook(result, data) {
     }
     return t;
   }
-  runs.append(make('h2',data.study));
+
   if (groups.size) {
-    runs.append(make('p','Full policy at 499,968 steps · 100 trials per seed. Only completed evaluations appear here.'));
+    runs.append(make('h2','Completed runs'),make('p','499,968 steps · 100 trials per seed'));
     for (const [name,entries] of groups) {
       const rows = entries.map(([seed,n,total]) => ['Seed '+seed,n+'/'+total,percent(n/total*100)]);
       runLinks.set(name,section(runs,name+' · '+entries.length+' of 3 seeds',table(['Training run','Successes','Rate'],rows)));
     }
     runs.append(make('p','Frozen π0.5 calibration · '+data.scores[0][1]+'/'+data.scores[0][2]));
-  } else if (scores.length) {
-    runs.append(table(['Method','Successes','Rate'],data.scores.map(([label,n,total])=>[label,n+'/'+total,percent(n/total*100)])));
-    runs.append(make('p','Reported totals. Individual episode records are unavailable.'));
-  } else runs.append(make('p','No matched evaluation counts have been confirmed.'));
-  if (archive) runs.append(archive);
+    if (archive) runs.append(archive);
+  }
   if (focus?.length && scores.length) {
     const values = rates(focus);
     scores.splice(1, scores.length-1, ['BOOST · c02',mean(values)]);
     scores[0][0]='Frozen π0.5';
-    title.textContent = 'BOOST c02 averaged '+percent(mean(values))+' success across '+values.length+' training seeds';
-    limit.textContent = 'Seed range '+Math.min(...values)+'–'+percent(Math.max(...values))+'. The same 100 starts were used for calibration and evaluation.';
+    title.textContent = 'BOOST averaged '+percent(mean(values))+' success on Sort Utensils, compared with '+percent(scores[0][1])+' for frozen π0.5.';
+    limit.textContent = 'Across '+values.length+' training seeds, success ranged from '+percent(Math.min(...values))+' to '+percent(Math.max(...values))+'. Evaluation reused the 100 calibration starts.';
     setup.lastElementChild.textContent='Configuration c02 · '+values.length+' completed seeds · 100 shared starting states.';
   }
-  overview.append(title,limit);
+  const study = data.study.replace(/ · Reported pilot$/i, '');
+  if (study === 'LIBERO-90' && scores.length === 2 &&
+      data.scores[0][1] === 83 && data.scores[1][1] === 95 &&
+      data.scores.every(row => row[2] === 200) && limit.textContent.includes('−1.0 to +12.5') && scores[0][0] === 'Random selection') {
+    title.textContent = 'Learned selection achieved 47.5% success versus 41.5% for random selection.';
+    limit.textContent = 'The estimated difference was 6 percentage points (95% interval, −1 to +12.5).';
+    scores[1][0] = 'Learned selection';
+  }
+  if (data.inventory && !scores.length) {
+    const total = data.inventory.counts.reduce((sum,[,n])=>sum+n,0);
+    title.textContent = 'The Raiden dataset contains '+total.toLocaleString('en-US')+' episodes across six tasks.';
+  }
+  overview.append(title);
+  if (scores.length) overview.append(limit);
   if (scores.length) {
     const pair = make('div','','pair');
     const chart = make('div','','chart');
@@ -100,14 +110,19 @@ function renderNotebook(result, data) {
     for (const tick of ['0','25','50','75','100%']) axis.append(make('span',tick));
     chart.append(axis);
     for (const [label,rate] of scores) {
-      const row = link('',3,label==='BOOST · c02' ? runLinks.get('c02') : null);
+      const row = groups.size ? link('',3,label==='BOOST · c02' ? runLinks.get('c02') : null) : make('div');
       row.className='measure';
       const bar = make('span','','meter');
       bar.style.setProperty('--rate',rate+'%');
       row.append(make('span',label),bar,make('strong',percent(rate)));
       chart.append(row);
     }
-    chart.append(link('View runs ↗',3));
+    if (groups.size) chart.append(link('View runs ↗',3));
+    else {
+      const counts = data.scores.map(([,n,total])=>n+'/'+total);
+      [...chart.querySelectorAll('.measure')].forEach((row,i) => row.firstChild.append(make('small',counts[i])));
+      if (evaluation) chart.append(make('p',evaluation,'training'));
+    }
     if (setup?.firstElementChild) chart.append(make('p',setup.firstElementChild.lastChild.textContent,'training'));
     pair.append(chart);
     if (video) {
@@ -115,14 +130,49 @@ function renderNotebook(result, data) {
       const example = make('div');
       example.append(make('h3',focus?'Same start · Replay':'Task example'),video);
       pair.append(example);
+      const player = video.querySelector('video');
+      const frames = make('div','','frames');
+      const still = document.createElement('video');
+      still.muted = true;
+      still.playsInline = true;
+      const positions = [0.05, 0.5, 0.9];
+      still.onloadedmetadata = () => { still.currentTime = positions.shift()*still.duration; };
+      still.onseeked = () => {
+        const time = still.currentTime;
+        const jump = make('button');
+        const canvas = make('canvas');
+        canvas.width = 480;
+        canvas.height = Math.round(480*still.videoHeight/still.videoWidth);
+        canvas.getContext('2d').drawImage(still,0,0,canvas.width,canvas.height);
+        jump.append(canvas,make('span',time.toFixed(1)+' s'));
+        jump.setAttribute('aria-label','Play video from '+time.toFixed(1)+' seconds');
+        jump.onclick = () => { player.currentTime=time; player.play(); };
+        frames.append(jump);
+        if (positions.length) still.currentTime = positions.shift()*still.duration;
+        else { still.removeAttribute('src'); still.load(); }
+      };
+      still.src = player.src;
+      video.after(frames);
     }
     overview.append(pair);
   } else if (video) overview.append(video);
-  else if (setup) overview.append(setup);
-  if (scores.length) section(overview,'Evaluation protocol',setup.lastElementChild);
-  studies.append(make('h2',data.goal));
+  else if (data.inventory) {
+    const {counts,caption} = data.inventory;
+    const total = counts.reduce((sum,[,n])=>sum+n,0);
+    const bars = make('div','','inventory');
+    const legend = make('div','','legend');
+    for (const [name,n] of counts) {
+      const part = make('div');
+      part.style.width = n/total*100+'%';
+      bars.append(part);
+      legend.append(make('span',name+' · '+n.toLocaleString('en-US')));
+    }
+    overview.append(make('h3','Episode outcomes'),bars,legend,make('p',caption,'training'));
+  } else if (setup?.firstElementChild) {
+    overview.append(make('p',setup.firstElementChild.lastChild.textContent,'training'));
+  }
   if (groups.size) {
-    studies.append(make('h3','Sort Utensils · Final success'));
+    studies.append(make('h2','Sort Utensils · Final success'));
     const rows = [...groups].map(([name,entries]) => {
       const values=rates(entries);
       return [link(name,3,runLinks.get(name)),entries.length+'/3',percent(mean(values)),
@@ -131,27 +181,16 @@ function renderNotebook(result, data) {
     studies.append(table(['Config','Seeds','Mean','Range'],rows),
       make('p','Each seed has equal weight. Ranges show the lowest and highest scores. Single-seed results are preliminary.'));
   }
-  const design = make('div');
-  design.append(make('p',data.design),make('h3','Next decision'),make('p',data.next));
-  section(studies,'Study design',design);
-  ablations.append(make('h2','What changes the result?'));
-  for (const x of data.experiments) {
-    const body = make('div');
-    for (const [label,key] of [['Result','result'],['Protocol','protocol'],['Source','evidence']])
-      body.append(make('h3',label),make('p',x[key]));
-    const target = x.kind==='ablation' ? ablations : studies;
-    const item = section(target,x.hypothesis,body);
-    item.firstChild.prepend(make('small',x.environment+' · '+x.status));
+  for (const test of data.comparisons || []) {
+    ablations.append(make('h2',test.label),
+      table(['Condition','Successes','Rate'],test.rows.map(([name,n,total])=>
+        [name,n+'/'+total,percent(n/total*100)])),make('p',test.caption,'training'));
   }
-  if (!ablations.querySelector('details')) ablations.append(make('p','No isolated comparisons reported yet.'));
-  if (notes) {
-    const context = make('div');
-    context.append(...notes.querySelectorAll(':scope > p:nth-of-type(3),:scope > p:nth-of-type(5)'));
-    section(studies,'Research notes',context);
-  }
+  buttons.forEach((button,i) => { if (!panels[i].childElementCount) button.remove(); });
+  nav.hidden = nav.childElementCount < 2;
   root.replaceChildren(nav,...panels);
-  el('name').after(make('span',data.study,'context'));
-  if (date) root.append(make('footer',date.textContent));
+  el('name').after(make('span',study,'context'));
+  if (date) el('project').append(make('small',date.textContent.replace('Report updated ','Updated '),'timestamp'));
   document.body.classList.add('journal');
   select(0);
 }
