@@ -89,6 +89,13 @@ function fold(label, nodes) {
 }
 
 function compactNotebook(container) {
+  for (const scroll of container.querySelectorAll(".bsp .scroll")) {
+    const table = scroll.querySelector("table");
+    if (table?.tHead && table.rows.length > 8 && !scroll.closest("details")) {
+      const label = table.tHead.rows[0]?.cells[0]?.textContent.trim() || "Breakdown";
+      fold(label + " · " + (table.rows.length - table.tHead.rows.length) + " rows", [scroll]);
+    }
+  }
   const sections = [...container.querySelectorAll(':scope > .bsp > section')];
   const results = sections.find(s => s.querySelector(':scope > .tiles') && s.querySelector('figure'));
   if (!results) return;
