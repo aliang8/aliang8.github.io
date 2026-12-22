@@ -35,9 +35,13 @@ function show({name, question, plan, next, rows, page}) {
   el('notebook').hidden = !page;
   if (page) {
     el('notebook').innerHTML = page;
-    compactNotebook(el('notebook'));
+    const result = el('notebook').querySelector('.outcome');
+    if (result) {
+      const older = [...el('notebook').children].filter(node => node !== result && node.tagName !== 'STYLE');
+      if (older.length) fold('Earlier studies', older);
+    } else compactNotebook(el('notebook'));
     const appendix = el('notebook').querySelector(':scope > .bsp');
-    if (appendix) fold('Figures and experiment notes', [appendix]);
+    if (!result && appendix) fold('Figures and experiment notes', [appendix]);
     document.body.classList.add('study');
   }
   el('report').hidden = !rows.length;

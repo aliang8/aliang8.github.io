@@ -128,3 +128,39 @@ min-width:0;padding:14px 0;border-bottom:1px solid #dfe5ea;font-variant-numeric:
 .study #notebook>.fold{border-top:1px solid #dfe5ea}
 .study #notebook>.fold>summary{padding:16px 0;color:#324d75;font-weight:600;letter-spacing:0}
 @media(max-width:620px){.study{padding:0 20px}.study #project dl{display:block}.study #project dt{margin-top:12px}.study .hero:has(#gate[hidden]){margin-top:24px}}
+
+.outcome{font:16px/1.5 Manrope,system-ui,sans-serif;color:#162e43;overflow:visible}
+.outcome .study-title{font-weight:650;color:#43617b;margin:0 0 14px}
+.outcome p{max-width:none;font:inherit;margin:0;color:inherit}
+.outcome .conclusion{font-size:20px;font-weight:650;letter-spacing:-.025em;line-height:1.4}
+.outcome .limit{font-size:14px;color:#53677b;margin:12px 0}
+.outcome table{table-layout:fixed;width:100%;border-collapse:collapse;margin:22px 0 0;font-variant-numeric:tabular-nums}
+.outcome table tr{background:none}
+.outcome table tr>:is(th,td){font:inherit;text-align:left;padding:11px 0;border-bottom:1px solid #dfe6eb;color:inherit;vertical-align:middle;min-width:0;white-space:normal}
+.outcome table tr>:first-child{width:32%;padding-right:10px}
+.outcome table tr>:last-child{width:20%;text-align:right}
+.outcome table thead tr>th{color:#52697b;font-size:14px;font-weight:600}
+.outcome table td:nth-child(2){text-align:right;white-space:nowrap}
+.outcome b{display:inline-block;font-size:16px;width:4em}
+.outcome .track{display:inline-block;width:calc(100% - 4.4em);background:#eaf0f4;height:10px;border-radius:4px;overflow:hidden}
+.outcome .track i{display:block;background:#14796e;height:100%}
+.outcome tbody tr:first-child i{background:#8399ae}
+.outcome .setup{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:22px 0;color:#3a5368}
+.outcome .setup strong{display:block;color:#172e43;margin-bottom:4px}
+.outcome figure{background:none;border-radius:0;margin:24px auto;max-width:760px}
+.outcome video{width:100%;display:block;border-radius:10px;background:#142434}
+.outcome figcaption{display:block;color:#53677b;font-size:14px;line-height:1.5;padding:10px 0}
+@media(max-width:620px){
+.outcome .setup{grid-template-columns:1fr;gap:12px}
+.outcome table tr>:first-child{width:39%}
+.outcome table tr>:last-child{width:25%}
+.outcome table tr>:is(td,th){font-size:14px}
+.outcome .track{display:block;width:100%;height:6px;margin:5px 0}
+.outcome b{font-size:14px}
+}
+
+.study:has(.outcome){max-width:868px}
+.study:has(.outcome) .hero{margin:28px 0 0}
+.study:has(.outcome) #name{margin:0 0 3px}
+.study:has(.outcome) #project :is(dl,p){display:none}
+.study:has(.outcome) #notebook>.fold{margin-top:24px}
